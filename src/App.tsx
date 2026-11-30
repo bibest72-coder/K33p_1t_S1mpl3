@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_lu_4' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -43,10 +43,10 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     view: 'doc_01_ev_3',
   },
    {
-    id: '01_lu_4',
-    cmd: '01_LU_4',
-    title: '01_LU_4 (一個樂天派)',
-    view: 'doc_01_lu_4',
+    id: '01_205_4',
+    cmd: '01_205_4',
+    title: '01_205_4 (一個樂天派)',
+    view: 'doc_01_205_4',
   },
   {
     id: 'help_67',
@@ -162,7 +162,7 @@ export default function App() {
     else if (currentView === 'doc_01_gr_1') recordLetterUnlock('01_gr_1');
     else if (currentView === 'doc_01_lo_25') recordLetterUnlock('01_lo_25');
     else if (currentView === 'doc_01_ev_3') recordLetterUnlock('01_ev_3');
-    else if (currentView === 'doc_01_lu_4') recordLetterUnlock('01_lu_4');
+    else if (currentView === 'doc_01_205_4') recordLetterUnlock('01_205_4');
     else if (currentView === 'doc_help_67') recordLetterUnlock('help_67');
     else if (currentView === 'letter_ridge_lodge') recordLetterUnlock('inspect_ri');
     else if (currentView === 'letter_promise_date') recordLetterUnlock('inspect_pr');
@@ -880,10 +880,10 @@ const playDoorSequence = async () => {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_01_ev_3');
       setHintMessage(null);
-     } else if (cmd === '01_lu_4') {
+     } else if (cmd === '01_205_4') {
       // 劇情文件指令：導向 01_LO_25 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_01_lu_4');
+      setCurrentView('doc_01_205_4');
       setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
@@ -1762,7 +1762,7 @@ const playDoorSequence = async () => {
       )}
 
       {/* VIEW 01_LUUU_4 */}
-      {currentView === 'doc_01_lu_4' && (
+      {currentView === 'doc_01_205_4' && (
         <div 
           className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
           onClick={(e) => e.stopPropagation()}
@@ -1791,7 +1791,7 @@ const playDoorSequence = async () => {
           >
             {/* Top Postage / Stamp Accent */}
             <div className="flex items-center justify-between border-b pb-4 mb-6">
-              <span className="text-xl sm:text-2xl font-bold tracking-wider">01_LU_4</span>
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">01_205_4</span>
             </div>
 
             {/* Letter Content Area */}
@@ -1822,7 +1822,7 @@ const playDoorSequence = async () => {
                   只是……她其實也不知道父母究竟什麼時候才會來。在她的記憶中，爸爸媽媽總是那麼忙碌，忙到似乎連{' '}
                   <span
                     onClick={() => {
-                      setPreviousView('doc_01_lu_4');
+                      setPreviousView('doc_01_205_4');
                       setCurrentView('letter_promise_date');
                     }}
                     className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
