@@ -793,7 +793,7 @@ const playDoorSequence = async () => {
   }, [currentView, previousView, introPhase]);
 
   // Terminal command submission handler
-  const isChapterPattern = (cmd: string) => /^\d+_[A-Za-z]+_\d+$/.test(cmd);
+  const isChapterPattern = (cmd: string) => /^\d+_[A-Za-z0-9]+_\d+$/.test(cmd);
 
   // 指令核心處理函式 (供主終端機與目錄小輸入欄共用)
   const processCommand = (rawCommand: string) => {
