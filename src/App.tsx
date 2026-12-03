@@ -2152,7 +2152,7 @@ const playDoorSequence = async () => {
           So… 遇到有房號的路徑，請幫我統一使用以下格式輸入：
           <br />
           <code className="readme-command-frame font-bold px-1.5 py-0.5 border tracking-wider ml-1 inline-block">
-            <strong className="italic">章節_房號_角色編號</strong>
+            章節_房號_角色編號
           </code>
           <br />
           範例 (Example)： <strong className="italic">03_103_1</strong> )
