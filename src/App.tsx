@@ -940,8 +940,8 @@ const playDoorSequence = async () => {
 
       if (!target) {
         setHintMessage('格式錯誤。格式為: inspect_<物件英文前兩字> (例如: inspect_ri)');
-      } else if (target.length !== 2 || !/^[a-z]{2}$/.test(target)) {
-        setHintMessage('代號格式錯誤。請輸入物件英文名稱的前兩個字母 (例如: inspect_ri)');
+      } else if (!/^(?:[a-z]{2}|\d{3})$/.test(target)) {
+        setHintMessage('代號格式錯誤。請輸入物件英文名稱的前兩個字母 (例如: inspect_ri) 或者 房號 (例如: inspect_103)');
       } else if (target === 'ri') {
         // 成功調查「山脊旅店 (Ridge Lodge)」
         setPreviousView(currentView);
