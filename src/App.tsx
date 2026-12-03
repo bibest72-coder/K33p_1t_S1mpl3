@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -47,6 +47,18 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     cmd: '01_205_4',
     title: '01_205_4 (一個樂天派)',
     view: 'doc_01_205_4',
+  },
+   {
+    id: '02_lo_15',
+    cmd: '02_LO_15',
+    title: '02_LO_15 (新客人)',
+    view: 'doc_02_lo_15',
+  },
+   {
+    id: '02_tr_234',
+    cmd: '02_TR_234',
+    title: '02_TR_234 (廁所裡的相遇)',
+    view: 'doc_02_tr_234',
   },
   {
     id: 'help_67',
@@ -163,6 +175,8 @@ export default function App() {
     else if (currentView === 'doc_01_lo_25') recordLetterUnlock('01_lo_25');
     else if (currentView === 'doc_01_ev_3') recordLetterUnlock('01_ev_3');
     else if (currentView === 'doc_01_205_4') recordLetterUnlock('01_205_4');
+    else if (currentView === 'doc_02_lo_15') recordLetterUnlock('02_lo_15')
+    else if (currentView === 'doc_02_tr_234') recordLetterUnlock('02_tr_234')
     else if (currentView === 'doc_help_67') recordLetterUnlock('help_67');
     else if (currentView === 'letter_ridge_lodge') recordLetterUnlock('inspect_ri');
     else if (currentView === 'letter_promise_date') recordLetterUnlock('inspect_pr');
