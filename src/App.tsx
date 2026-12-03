@@ -2012,24 +2012,6 @@ const playDoorSequence = async () => {
 
               <p>Mara 離開了大廳。</p>
               <p>不久後，Iris 也離開了。</p>
-              <p>
-                裡面的{' '}
-                <span
-                  onClick={() => {
-                    setPreviousView('doc_02_lo_15');
-                    setCurrentView('letter_room_103');
-                  }}
-                  className={`inline-block font-bold cursor-pointer underline decoration-dotted underline-offset-4 ${
-                    isDark
-                      ? 'text-[#fef08a] hover:text-[#fffbeb]'
-                      : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60'
-                  }`}
-                  title="可調查物件：點擊或輸入 inspect_103 進行互動"
-                >
-                  103房間（Room 103）
-                </span>{' '}
-                是可 INSPECT 物件
-              </p>
             </div>
 
             <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
