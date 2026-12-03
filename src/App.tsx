@@ -2151,7 +2151,11 @@ const playDoorSequence = async () => {
           <br />
           So… 遇到有房號的路徑，請幫我統一使用以下格式輸入：
           <br />
-          <code className="readme-command-frame font-bold px-1.5 py-0.5 border tracking-wider ml-1 inline-block">
+          <code
+            className={`font-mono font-bold italic px-1.5 py-0.5 border tracking-wider mx-1 inline-block ${
+              isDark ? 'border-white text-white' : 'border-black text-black'
+            }`}
+          >
             章節_房號_角色編號
           </code>
           <br />
