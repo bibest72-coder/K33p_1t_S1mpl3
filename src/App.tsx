@@ -2101,10 +2101,10 @@ const playDoorSequence = async () => {
 
       {/* VIEW: 103 Room Inspect Letter */}
 {currentView === 'letter_room_103' && (
-  <div
-    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
-    onClick={(e) => e.stopPropagation()}
-  >
+   <div 
+        className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+        onClick={(e) => e.stopPropagation()}
+      >
     {/* Minimalist Return Button */}
     <div className="w-full flex justify-start mb-4">
       <button
@@ -2137,9 +2137,7 @@ const playDoorSequence = async () => {
       {/* Letter Content */}
       <div className="min-h-[220px] sm:min-h-[280px] font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
         <p>
-          「這間房間裡藏著瑪拉的過往……呃、呃啊！
-          <br />
-          我……只能告訴你這麼多了……」
+          <strong className="italic">「這間房間裡藏著瑪拉的過往……呃、呃啊！我……只能告訴你這麼多了……」</strong>
         </p>
 
         <p className="text-right">
@@ -2153,7 +2151,9 @@ const playDoorSequence = async () => {
           <br />
           So… 遇到有房號的路徑，請幫我統一使用以下格式輸入：
           <br />
-          <strong className="italic">章節_房號_角色編號</strong>
+          <code className="readme-command-frame font-bold px-1.5 py-0.5 border tracking-wider ml-1 inline-block">
+            <strong className="italic">章節_房號_角色編號</strong>
+          </code>
           <br />
           範例 (Example)： <strong className="italic">03_103_1</strong> )
         </p>
