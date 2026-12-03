@@ -2145,7 +2145,7 @@ const playDoorSequence = async () => {
         </p>
 
         <p>
-          ( 旅行者你好！這是一個特殊、卻也不是那麼特殊的路徑 XDD
+          ( 旅行者你好！這是一個特殊、卻也不是那麼特殊的Letter XDD
           <br />
           它是專門為處理「房號」而創作的 :&gt;
           <br />
