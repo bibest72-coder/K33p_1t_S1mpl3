@@ -190,19 +190,17 @@ export default function App() {
     else if (currentView === 'letter_room_103') recordLetterUnlock('inspect_103');
   }, [currentView]);
 
-  const handleBack = () => {
-    stopStoryAudio();
-    if (previousView === 'list') {
-      setCurrentView('list');
-    } else if (currentView === 'letter_ridge_lodge' && previousView === 'doc_01_gr_1') {
-      setCurrentView('doc_01_gr_1');
-    } else if (currentView === 'letter_shiminaseo' && previousView === 'doc_help_67') {
-      setCurrentView('doc_help_67');
-    } else {
-      setCurrentView('terminal');
-    }
-    setHintMessage(null);
-  };
+      const handleBack = () => {
+      stopStoryAudio();
+    
+      if (currentView === 'list') {
+        setCurrentView('terminal');
+      } else {
+        setCurrentView('list');
+      }
+    
+      setHintMessage(null);
+    };
 
   // User name state with localStorage persistence (已初始化為預設值 'User')
   const [userName, setUserName] = useState<string>(() => {
