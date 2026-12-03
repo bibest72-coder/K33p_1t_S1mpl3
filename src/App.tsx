@@ -1336,7 +1336,7 @@ const playDoorSequence = async () => {
           <div className="w-full flex justify-start mb-4">
             <button
               type="button"
-              onClick={() => setCurrentView('terminal')}
+              onClick={handleBack}
               className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
                 isDark
                   ? 'border-white hover:bg-white hover:text-black bg-black text-white'
@@ -1434,7 +1434,7 @@ const playDoorSequence = async () => {
           <div className="w-full flex justify-start mb-4">
             <button
               type="button"
-              onClick={() => setCurrentView('terminal')}
+              onClick={handleBack}
               className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
                 isDark
                   ? 'border-white hover:bg-white hover:text-black bg-black text-white'
@@ -1480,7 +1480,7 @@ const playDoorSequence = async () => {
           <div className="w-full flex justify-start mb-4">
             <button
               type="button"
-              onClick={() => setCurrentView('terminal')}
+              onClick={handleBack}
               className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
                 isDark
                   ? 'border-white hover:bg-white hover:text-black bg-black text-white'
@@ -1563,7 +1563,7 @@ const playDoorSequence = async () => {
           <div className="w-full flex justify-start mb-4">
             <button
               type="button"
-              onClick={() => setCurrentView('terminal')}
+              onClick={handleBack}
               className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
                 isDark
                   ? 'border-white hover:bg-white hover:text-black bg-black text-white'
@@ -1722,7 +1722,7 @@ const playDoorSequence = async () => {
           <div className="w-full flex justify-start mb-4">
             <button
               type="button"
-              onClick={() => setCurrentView('terminal')}
+              onClick={handleBack}
               className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
                 isDark
                   ? 'border-white hover:bg-white hover:text-black bg-black text-white'
@@ -1804,7 +1804,7 @@ const playDoorSequence = async () => {
           <div className="w-full flex justify-start mb-4">
             <button
               type="button"
-              onClick={() => setCurrentView('terminal')}
+              onClick={handleBack}
               className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
                 isDark
                   ? 'border-white hover:bg-white hover:text-black bg-black text-white'
@@ -1887,7 +1887,7 @@ const playDoorSequence = async () => {
           <div className="w-full flex justify-start mb-4">
             <button
               type="button"
-              onClick={() => setCurrentView('terminal')}
+              onClick={handleBack}
               className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
                 isDark
                   ? 'border-white hover:bg-white hover:text-black bg-black text-white'
