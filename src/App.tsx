@@ -899,6 +899,16 @@ const playDoorSequence = async () => {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_01_205_4');
       setHintMessage(null);
+    } else if (cmd === '02_lo_15') {
+      // 劇情文件指令：導向 02_LO_15 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_02_lo_15');
+      setHintMessage(null);
+    } else if (cmd === '02_tr_234') {
+      // 劇情文件指令：導向 02_TR_234 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_02_tr_234');
+      setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
