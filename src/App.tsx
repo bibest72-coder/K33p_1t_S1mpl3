@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -83,6 +83,12 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     cmd: 'inspect_pr',
     title: '承諾的日期 (Promise Date)',
     view: 'letter_promise_date',
+  },
+  {
+    id: 'inspect_103',
+    cmd: 'inspect_103',
+    title: '103 號房間 (Room 103)',
+    view: 'letter_room_103',
   },
 ];
 
@@ -181,6 +187,7 @@ export default function App() {
     else if (currentView === 'letter_ridge_lodge') recordLetterUnlock('inspect_ri');
     else if (currentView === 'letter_promise_date') recordLetterUnlock('inspect_pr');
     else if (currentView === 'letter_shiminaseo') recordLetterUnlock('inspect_sh');
+    else if (currentView === 'letter_room_103') recordLetterUnlock('inspect_103');
   }, [currentView]);
 
   const handleBack = () => {
@@ -939,6 +946,10 @@ const playDoorSequence = async () => {
         // 成功調查「山脊旅店 (Ridge Lodge)」
         setPreviousView(currentView);
         setCurrentView('letter_ridge_lodge');
+        setHintMessage(null);
+      } else if (target === '103') {
+        setPreviousView(currentView);
+        setCurrentView('letter_room_103');
         setHintMessage(null);
       } else if (target === 'sh') {
         // 成功調查「尸米那誰喔 (Shiminaseo)」
