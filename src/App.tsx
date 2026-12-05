@@ -1938,7 +1938,7 @@ const playDoorSequence = async () => {
   <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
     {name5}：
   </span>
-  <span className="min-w-0">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong。」</span>
+  <span className="min-w-0">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong>。」</span>
 </div>
 
               <p>一邊說著，<strong><em>Iris</em></strong> 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。</p>
