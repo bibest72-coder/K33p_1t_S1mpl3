@@ -1595,7 +1595,7 @@ const playDoorSequence = async () => {
                   {name2}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「這裡是哪裡？為什麼房間裡會有那些東西……你到底是誰？！」
                 </span>
               </div>
@@ -1611,7 +1611,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「親愛的<strong className="font-bold">小艾</strong>，請妳先冷靜下來，不要激動。」
                 </span>
               </div>
@@ -1627,7 +1627,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「我現在還沒辦法把一切都解釋清楚，但請妳相信，我真的沒有惡意……我了解妳的心情，也很同情妳過去所遭遇的那些……」
                 </span>
               </div>
@@ -1638,7 +1638,7 @@ const playDoorSequence = async () => {
                   {name2}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「滾！我不需要妳的同情！少在這邊假惺惺……我現在就要離開這個鬼地方！」
                 </span>
               </div>
@@ -1657,7 +1657,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「對不起……但這一次，絕對不會了……外面現在雨下得很大，等雨停了再走，好嗎？」
                 </span>
               </div>
@@ -1674,7 +1674,7 @@ const playDoorSequence = async () => {
                   {name2}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「滾。」
                 </span>
               </div>
@@ -1695,7 +1695,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「人終於到齊了……」
                 </span>
               </div>
@@ -1777,7 +1777,7 @@ const playDoorSequence = async () => {
                   {name3}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「到底是哪個天才設計師？哪有旅店房間不設廁所的，這完全不符合人體工學和現代邏輯好嗎！等整修動工後，我絕對要叫 <strong><em>Iris</em></strong> 在每一個房間裡都加裝獨立衛浴！」
                 </span>
               </div>
@@ -1922,7 +1922,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">「外面的雨太大了，客人快請進吧。」</span>
+                <span className="flex-1 min-w-0">「外面的雨太大了，客人快請進吧。」</span>
               </div>
 
               <p>瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。</p>
@@ -1932,7 +1932,7 @@ const playDoorSequence = async () => {
                   {name1}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
                 </span>
               </div>
@@ -1942,7 +1942,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong>。」</span>
+                <span className="flex-1 min-w-0">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong>。」</span>
               </div>
 
               <p>一邊說著，<strong><em>Iris</em></strong> 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。</p>
@@ -1952,7 +1952,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「這是 <strong
                     onClick={() => {
                       setPreviousView('doc_02_lo_15');
@@ -1976,7 +1976,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「旅店現在其實已經打烊了，況且出門在外總有不便，助人為樂是應該的，你就安心住下吧，不收你的費用。」
                 </span>
               </div>
@@ -1986,7 +1986,7 @@ const playDoorSequence = async () => {
                   {name1}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">「真的萬分感謝您，里斯女士！等雨停之後我一定……」</span>
+                <span className="flex-1 min-w-0">「真的萬分感謝您，里斯女士！等雨停之後我一定……」</span>
               </div>
 
               <p>話音未落，瑪拉的肚子不合時宜地發出一陣咕嚕嚕的飢餓聲。</p>
@@ -1996,7 +1996,7 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">
+                <span className="flex-1 min-w-0">
                   「<strong>瑪拉小姐</strong>，不必客氣。看來你折騰了一路也累了，想必還沒吃晚餐吧？旅店的其他客人也都還沒用餐呢。晚上七點時，歡迎你來<strong>食堂（<em>Cafeteria</em>）</strong> 和我們一起用餐。」
                 </span>
               </div>
@@ -2006,7 +2006,7 @@ const playDoorSequence = async () => {
                   {name1}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">「好的，里斯女士。」</span>
+                <span className="flex-1 min-w-0">「好的，里斯女士。」</span>
               </div>
 
               <p><strong><em>Mara</em></strong> 離開了大廳。</p>
