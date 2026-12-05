@@ -1927,15 +1927,14 @@ const playDoorSequence = async () => {
 
               <p>瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。</p>
 
-             <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name1}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">
-                  「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
-                </span>
-              </div>
+             <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name1}：
+  </span>
+  <span className="min-w-0">
+    「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
+  </span>
+</div>
             <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
