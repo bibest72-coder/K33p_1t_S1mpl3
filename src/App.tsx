@@ -1586,11 +1586,12 @@ const playDoorSequence = async () => {
               <span className="text-xl sm:text-2xl font-bold tracking-wider">01_LO_25</span>
             </div>
 
+            
             {/* Letter Content Area */}
             <div className="min-h-[220px] sm:min-h-[280px] font-mono leading-relaxed text-xs sm:text-sm space-y-3.5">
               {/* 對話 1 */}
               <div className="flex items-start">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name2}
                 </span>
                 <span className="shrink-0">：</span>
@@ -1598,15 +1599,15 @@ const playDoorSequence = async () => {
                   「這裡是哪裡？為什麼房間裡會有那些東西……你到底是誰？！」
                 </span>
               </div>
-            
+
               {/* 旁白 1 */}
               <p className="pl-4 sm:pl-6 opacity-90">
                 <strong className="font-bold italic">Ash</strong> 臉色慘白，聲音因為極度的恐懼與憤怒而微微顫抖。
               </p>
-            
+
               {/* 對話 2 */}
               <div className="pt-1 flex items-start">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
@@ -1614,15 +1615,15 @@ const playDoorSequence = async () => {
                   「親愛的<strong className="font-bold">小艾</strong>，請妳先冷靜下來，不要激動。」
                 </span>
               </div>
-            
+
               {/* 旁白 2 */}
               <p className="pl-4 sm:pl-6 opacity-90">
                 <strong className="font-bold italic">Iris</strong> 的眼神裡滿是心疼，她試圖安撫，語氣輕柔卻帶著一絲無奈。
               </p>
-            
+
               {/* 對話 3 */}
               <div className="pt-1 flex items-start">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
@@ -1630,10 +1631,10 @@ const playDoorSequence = async () => {
                   「我現在還沒辦法把一切都解釋清楚，但請妳相信，我真的沒有惡意……我了解妳的心情，也很同情妳過去所遭遇的那些……」
                 </span>
               </div>
-            
+
               {/* 對話 4 */}
               <div className="pt-1 flex items-start">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name2}
                 </span>
                 <span className="shrink-0">：</span>
@@ -1641,7 +1642,7 @@ const playDoorSequence = async () => {
                   「滾！我不需要妳的同情！少在這邊假惺惺……我現在就要離開這個鬼地方！」
                 </span>
               </div>
-            
+
               {/* 旁白 3 */}
               <p className="pt-1 pl-4 sm:pl-6 opacity-90">
                 面對 <strong className="font-bold italic">Ash</strong> 的崩潰與敵意，
@@ -1649,10 +1650,10 @@ const playDoorSequence = async () => {
                 她只是默默地走上前，張開雙臂，溫柔卻不容拒絕地將
                 <strong className="font-bold italic">Ash</strong> 緊緊擁入懷中。
               </p>
-            
+
               {/* 對話 5 */}
               <div className="pt-1 flex items-start">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
@@ -1660,16 +1661,16 @@ const playDoorSequence = async () => {
                   「對不起……但這一次，絕對不會了……外面現在雨下得很大，等雨停了再走，好嗎？」
                 </span>
               </div>
-            
+
               {/* 旁白 4 */}
               <p className="pt-1 pl-4 sm:pl-6 opacity-90">
                 這突如其來的懷抱和道歉讓 <strong className="font-bold italic">Ash</strong> 感到莫名其妙，
                 心中隨之湧上一股荒謬與被冒犯的怒火。
               </p>
-            
+
               {/* 對話 6 */}
               <div className="pt-1 flex items-start">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name2}
                 </span>
                 <span className="shrink-0">：</span>
@@ -1677,20 +1678,20 @@ const playDoorSequence = async () => {
                   「滾。」
                 </span>
               </div>
-            
+
               {/* 旁白 5 */}
               <p className="pt-1 pl-4 sm:pl-6 opacity-90">
                 她用力甩開了 <strong className="font-bold italic">Iris</strong>，轉過身，踩著憤怒又急促的步伐直直走回三樓。
               </p>
-            
+
               {/* 音效 / 特殊標示 */}
               <p className="pt-1 pl-4 sm:pl-6 opacity-90">
                 叩、叩、叩 ——
               </p>
-            
+
               {/* 對話 7 */}
               <div className="pt-1 flex items-start">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
@@ -1698,7 +1699,7 @@ const playDoorSequence = async () => {
                   「人終於到齊了……」
                 </span>
               </div>
-            
+
               {/* 旁白 6 */}
               <p className="pl-4 sm:pl-6 opacity-90">
                 <strong className="font-bold italic">Iris</strong> 走向大門，緩緩將其推開一條縫。
@@ -1708,9 +1709,7 @@ const playDoorSequence = async () => {
             <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
               <span>END OF LETTER</span>
             </div>
-          </div>
-        </div>
-      )}
+
 
        {/* view 01_ev_3 info!!!! */}
       {currentView === 'doc_01_ev_3' && (
