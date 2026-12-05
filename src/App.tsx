@@ -2068,16 +2068,16 @@ const playDoorSequence = async () => {
 
               <p>
                 <strong><em>Ash</em></strong> 滿臉怒氣地大步上樓，一眼就撞見了
-                <strong>伊芙（<em>Eve</em>）</strong>。
+                <strong>伊芙</strong>。
               </p>
 
               <p>
-                毫不意外地，<strong>伊芙（<em>Eve</em>）</strong>也瞥見了她。
+                毫不意外地，<strong>伊芙</strong>也瞥見了她。
               </p>
 
               <p>
                 打量著面前臉臭得跟什麼一樣的 <strong><em>Ash</em></strong>，
-                <strong>伊芙（<em>Eve</em>）</strong>原本煩躁的情緒更煩躁了。
+                <strong>伊芙</strong>原本煩躁的情緒更煩躁了。
               </p>
 
               <div className="flex items-start">
@@ -2136,7 +2136,7 @@ const playDoorSequence = async () => {
               </p>
 
               <p>
-                <strong>伊芙（<em>Eve</em>）</strong>雙手抱胸，發出一聲輕笑。
+                <strong>伊芙</strong>雙手抱胸，發出一聲輕笑。
               </p>
 
               <div className="flex items-start">
@@ -2162,7 +2162,7 @@ const playDoorSequence = async () => {
               </p>
 
               <p>
-                <strong>伊芙（<em>Eve</em>）</strong>見狀，臉上的表情緩和了一些。
+                <strong>伊芙</strong>見狀，臉上的表情緩和了一些。
               </p>
 
               <div className="flex items-start">
