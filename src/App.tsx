@@ -1966,42 +1966,38 @@ const playDoorSequence = async () => {
               <p>瑪拉正準備付錢，摸了摸口袋才猛然發現，自己除了身上的衣服和一支沒訊號的手機，什麼都沒帶。</p>
              <p>察覺到瑪拉的窘迫，<strong><em>Iris</em></strong> 露出體貼的微笑。</p>
 
-             <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name5}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">
-                  「旅店現在其實已經打烊了，況且出門在外總有不便，助人為樂是應該的，你就安心住下吧，不收你的費用。」
+             <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name5}：
+  </span>
+  <span className="min-w-0">
+                  「<strong><em>旅店</em></strong> 現在其實已經打烊了，況且出門在外總有不便，助人為樂是應該的，你就安心住下吧，不收你的費用。」
                 </span>
               </div>
 
-              <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name1}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">「真的萬分感謝您，<strong><em>里斯女士</em></strong>！等雨停之後我一定……」</span>
+              <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name1}：
+  </span>
+                <span className="flex-1 min-w-0">「真的萬分感謝您，<strong>里斯女士</strong>！等雨停之後我一定……」</span>
               </div>
 
-              <p>話音未落，瑪拉的肚子不合時宜地發出一陣咕嚕嚕的飢餓聲。</p>
+              <p>話音未落，<strong>瑪拉</strong>的肚子不合時宜地發出一陣咕嚕嚕的飢餓聲。</p>
 
-              <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name5}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">
+              <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name5}：
+  </span>
+  <span className="min-w-0">
                   「<strong>瑪拉小姐</strong>，不必客氣。看來你折騰了一路也累了，想必還沒吃晚餐吧？旅店的其他客人也都還沒用餐呢。晚上七點時，歡迎你來<strong>食堂（<em>Cafeteria</em>）</strong> 和我們一起用餐。」
                 </span>
               </div>
 
-              <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name1}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">「好的，里斯女士。」</span>
+             <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name1}：
+  </span>
+                <span className="flex-1 min-w-0">「好的，<strong>里斯女士</strong>。」</span>
               </div>
 
               <p><strong><em>Mara</em></strong> 離開了大廳。</p>
