@@ -1706,12 +1706,14 @@ const playDoorSequence = async () => {
               </p>
             </div>
             {/* Bottom Letter Footer / Divider */}
-            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+               <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
               <span>END OF LETTER</span>
             </div>
+          </div>
+        </div>
+      )}
 
-
-       {/* view 01_ev_3 info!!!! */}
+      {/* view 01_ev_3 info!!!! */}
       {currentView === 'doc_01_ev_3' && (
         <div 
           className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
