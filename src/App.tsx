@@ -1590,7 +1590,7 @@ const playDoorSequence = async () => {
             {/* Letter Content Area */}
             <div className="min-h-[220px] sm:min-h-[280px] font-mono leading-relaxed text-xs sm:text-sm space-y-3.5">
               {/* 對話 1 */}
-              <div className="flex items-start">
+              <div className="flex items-start gap-1">
                 <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name2}
                 </span>
@@ -1917,7 +1917,7 @@ const playDoorSequence = async () => {
 
               <p>此時，<strong><em>Iris</em></strong> 溫和的聲音響起。</p>
 
-              <div className="flex items-start">
+              <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
@@ -1927,7 +1927,7 @@ const playDoorSequence = async () => {
 
               <p>瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。</p>
 
-              <div className="flex items-start">
+             <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name1}
                 </span>
@@ -1937,7 +1937,7 @@ const playDoorSequence = async () => {
                 </span>
               </div>
 
-              <div className="flex items-start">
+              <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
@@ -1947,7 +1947,7 @@ const playDoorSequence = async () => {
 
               <p>一邊說著，<strong><em>Iris</em></strong> 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。</p>
 
-              <div className="flex items-start">
+             <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
@@ -1971,7 +1971,7 @@ const playDoorSequence = async () => {
               <p>瑪拉正準備付錢，摸了摸口袋才猛然發現，自己除了身上的衣服和一支沒訊號的手機，什麼都沒帶。</p>
               <p>察覺到瑪拉的窘迫，Iris 露出體貼的微笑。</p>
 
-              <div className="flex items-start">
+             <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
@@ -1981,7 +1981,7 @@ const playDoorSequence = async () => {
                 </span>
               </div>
 
-              <div className="flex items-start">
+              <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name1}
                 </span>
@@ -1991,7 +1991,7 @@ const playDoorSequence = async () => {
 
               <p>話音未落，瑪拉的肚子不合時宜地發出一陣咕嚕嚕的飢餓聲。</p>
 
-              <div className="flex items-start">
+              <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
@@ -2001,7 +2001,7 @@ const playDoorSequence = async () => {
                 </span>
               </div>
 
-              <div className="flex items-start">
+              <div className="flex items-start gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name1}
                 </span>
