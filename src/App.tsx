@@ -1962,7 +1962,7 @@ const playDoorSequence = async () => {
                         : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
                     }`}
                     title="可調查物件：點擊或輸入 inspect_103 進行互動"
-                  >103房間（Room 103）</strong> 的鑰匙，裡面有乾淨的衣服可以更換。」
+                    ><strong>103房間</strong>（<em>Room 103</em>）</strong> 的鑰匙，裡面有乾淨的衣服可以更換。」
                 </span>
               </div>
 
