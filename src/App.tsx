@@ -1925,9 +1925,13 @@ const playDoorSequence = async () => {
     「外面的雨太大了，客人快請進吧。」
   </span>
 </div>
-
-              <p>瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。</p>
-
+<div className="flex items-start gap-1">
+  <span className={`w-[3ch] shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name5}：
+  </span>
+  <span className="flex-1 min-w-0">
+             瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。</p>
+</div>
              <div className="flex items-start gap-1">
   <span className={`w-[3ch] shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
     {name1}：
