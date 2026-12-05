@@ -1007,11 +1007,13 @@ const playDoorSequence = async () => {
               );
             } catch {}
 
-            setHintMessage(
-              `資料夾名稱已由 "${oldDisplayName}" 修改為 "${cleanNewName}"`
+              setHintMessage(
+               `資料夾名稱已由 "${oldDisplayName}" 修改為 "${cleanNewName}"`
             );
           }
-        } else if (cmd === 'name') {
+        }
+      }
+    } else if (cmd === 'name') {
       // 通用名字更名指令: name <目前名字> <新名字>
       const rest = command.slice(cmd.length).trim();
       const parts = rest.split(/\s+/);
