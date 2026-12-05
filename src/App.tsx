@@ -1917,13 +1917,12 @@ const playDoorSequence = async () => {
 
               <p>此時，<strong><em>Iris</em></strong> 溫和的聲音響起。</p>
 
-              <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name5}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">「外面的雨太大了，客人快請進吧。」</span>
-              </div>
+             <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name5}：
+  </span>
+  <span className="min-w-0">「外面的雨太大了，客人快請進吧。」</span>
+</div>
 
               <p>瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。</p>
 
@@ -1935,39 +1934,37 @@ const playDoorSequence = async () => {
     「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
   </span>
 </div>
-            <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name5}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong>。」</span>
-              </div>
+            <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name5}：
+  </span>
+  <span className="min-w-0">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong。」</span>
+</div>
 
               <p>一邊說著，<strong><em>Iris</em></strong> 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。</p>
 
-             <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
-                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                  {name5}
-                </span>
-                <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">
-                  「這是 <strong
-                    onClick={() => {
-                      setPreviousView('doc_02_lo_15');
-                      setCurrentView('letter_room_103');
-                    }}
-                    className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
-                      isDark
-                        ? 'text-[#fef08a] hover:text-[#fffbeb]'
-                        : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
-                    }`}
-                    title="可調查物件：點擊或輸入 inspect_103 進行互動"
-                    ><strong>103房間</strong>（<em>Room 103</em>）</strong> 的鑰匙，裡面有乾淨的衣服可以更換。」
-                </span>
-              </div>
+             <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+  <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+    {name5}：
+  </span>
+  <span className="min-w-0">
+    「這是 <strong
+      onClick={() => {
+        setPreviousView('doc_02_lo_15');
+        setCurrentView('letter_room_103');
+      }}
+      className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+        isDark
+          ? 'text-[#fef08a] hover:text-[#fffbeb]'
+          : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+      }`}
+      title="可調查物件：點擊或輸入 inspect_103 進行互動"
+    ><strong>103房間</strong>（<em>Room 103</em>）</strong> 的鑰匙，裡面有乾淨的衣服可以更換。」
+  </span>
+</div>
 
               <p>瑪拉正準備付錢，摸了摸口袋才猛然發現，自己除了身上的衣服和一支沒訊號的手機，什麼都沒帶。</p>
-              <p>察覺到瑪拉的窘迫，Iris 露出體貼的微笑。</p>
+             <p>察覺到瑪拉的窘迫，<strong><em>Iris</em></strong> 露出體貼的微笑。</p>
 
              <div className="grid grid-cols-[2ch_1ch_minmax(0,1fr)] gap-1">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
@@ -1984,7 +1981,7 @@ const playDoorSequence = async () => {
                   {name1}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1 min-w-0">「真的萬分感謝您，里斯女士！等雨停之後我一定……」</span>
+                <span className="flex-1 min-w-0">「真的萬分感謝您，<strong><em>里斯女士</em></strong>！等雨停之後我一定……」</span>
               </div>
 
               <p>話音未落，瑪拉的肚子不合時宜地發出一陣咕嚕嚕的飢餓聲。</p>
