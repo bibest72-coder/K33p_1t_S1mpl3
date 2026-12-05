@@ -2011,6 +2011,231 @@ const playDoorSequence = async () => {
         </div>
       )}
 
+            {/* VIEW: 02_TR_234 Story Document View */}
+      {currentView === 'doc_02_tr_234' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                02_TR_234
+              </span>
+            </div>
+
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+              <p>
+                <strong>廁所</strong>就設在<strong>樓梯口</strong>旁……
+              </p>
+
+              <p>
+                這種毫無動線邏輯可言的空間規劃，讓正在洗手的
+                <strong>伊芙（<em>Eve</em>）</strong>眉頭緊鎖，整個人散發著低氣壓。
+              </p>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「真是爛透了的配置、毫無美感的設計，還有那個害我住進這種地方、愚蠢至極的
+                  <strong><em>Iris</em></strong>……」
+                </span>
+              </div>
+
+              <p>噠、噠、噠——</p>
+
+              <p>
+                <strong><em>Ash</em></strong> 滿臉怒氣地大步上樓，一眼就撞見了
+                <strong>伊芙（<em>Eve</em>）</strong>。
+              </p>
+
+              <p>
+                毫不意外地，<strong>伊芙（<em>Eve</em>）</strong>也瞥見了她。
+              </p>
+
+              <p>
+                打量著面前臉臭得跟什麼一樣的 <strong><em>Ash</em></strong>，
+                <strong>伊芙（<em>Eve</em>）</strong>原本煩躁的情緒更煩躁了。
+              </p>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「你誰啊？擺什麼臭臉呢？我欠你錢？」
+                </span>
+              </div>
+
+              <p>
+                <strong><em>Ash</em></strong> 本就暴躁的情緒瞬間被點燃。
+              </p>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「要你管？我路過而已，根本沒在跟你擺臭臉。」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「你還沒回答我，你是誰？還有怎麼會來這破旅店？」
+                </span>
+              </div>
+
+              <p>
+                <strong><em>Ash</em></strong> 沉默了幾分鐘。
+              </p>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「關你屁事？」</span>
+              </div>
+
+              <p>
+                <strong><em>Ash</em></strong> 懶得再跟這個莫名其妙的女人耗下去，煩躁地轉身，大步走到
+                <strong>301 號房</strong>門前準備開門。
+              </p>
+
+              <p>
+                然而她在口袋裡摸索了半天，卻遲遲沒有推門進去……
+              </p>
+
+              <p>
+                <strong>伊芙（<em>Eve</em>）</strong>雙手抱胸，發出一聲輕笑。
+              </p>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「該不會是把鑰匙弄丟了吧？連這點小事都辦不好？」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「滾！」</span>
+              </div>
+
+              <p>
+                一旁正迷迷糊糊走上樓準備上廁所的<strong>小盧</strong>，也被這聲充滿火藥味的「滾」嚇得瞬間清醒。
+              </p>
+
+              <p>
+                <strong>伊芙（<em>Eve</em>）</strong>見狀，臉上的表情緩和了一些。
+              </p>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「小盧醒啦～睡得好嗎？」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「我睡得很好，衣服女士。」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「臭小鬼，你故意叫錯的吧！是<strong>伊芙．佛羅倫斯</strong>！」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「好啦～衣服女士。對了……你們剛剛在吵架嗎？」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「沒有。」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「嘖 ——」</span>
+              </div>
+
+              <p>
+                煩躁的 <strong><em>Ash</em></strong> 確定鑰匙應該是剛剛在一樓
+                <strong>大廳（<em>Lobby</em>）</strong>時落下的，轉身便大步下樓。
+              </p>
+
+              <p>
+                不久後，<strong><em>Eve</em></strong> 也離開了。
+              </p>
+            </div>
+
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
+      
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
         <div 
