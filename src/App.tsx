@@ -1911,11 +1911,11 @@ const playDoorSequence = async () => {
               </span>
             </div>
 
-            <div className="min-h-[220px] sm:min-h-[280px] font-mono leading-relaxed text-xs sm:text-sm space-y-3.5">
-              <p>門被輕輕推開，一股混合著霉味與潮濕木頭的味道從 <strong>大廳（Lobby）</strong> 撲面而來。</p>
+            <div className="min-h-[220px] sm:min-h-[280px] font-mono leading-relaxed text-xs sm:text-sm space-y-3.5 text-left">
+              <p>門被輕輕推開，一股混合著霉味與潮濕木頭的味道從 <strong>大廳（<em>Lobby</em>）</strong> 撲面而來。</p>
               <p>站在門後的女人舉止優雅、神色平靜，散發著沉穩端莊的氣質。</p>
 
-              <p>此時，Iris 溫和的聲音響起。</p>
+              <p>此時，<strong><em>Iris</em></strong> 溫和的聲音響起。</p>
 
               <div className="flex items-start">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
@@ -1933,7 +1933,7 @@ const playDoorSequence = async () => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="flex-1">
-                  「您好，我是瑪拉·哈靈頓（Mara Harrington）。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
+                  「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
                 </span>
               </div>
 
@@ -1942,10 +1942,10 @@ const playDoorSequence = async () => {
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="flex-1">「當然可以。我是這裡的主人，你可以稱呼我為里斯女士。」</span>
+                <span className="flex-1">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong>。」</span>
               </div>
 
-              <p>一邊說著，Iris 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。</p>
+              <p>一邊說著，<strong><em>Iris</em></strong> 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。</p>
 
               <div className="flex items-start">
                 <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
@@ -1997,7 +1997,7 @@ const playDoorSequence = async () => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="flex-1">
-                  「瑪拉小姐，不必客氣。看來你折騰了一路也累了，想必還沒吃晚餐吧？旅店的其他客人也都還沒用餐呢。晚上七點時，歡迎你來 食堂（Cafeteria） 和我們一起用餐。」
+                  「<strong>瑪拉小姐</strong>，不必客氣。看來你折騰了一路也累了，想必還沒吃晚餐吧？旅店的其他客人也都還沒用餐呢。晚上七點時，歡迎你來<strong>食堂（<em>Cafeteria</em>）</strong> 和我們一起用餐。」
                 </span>
               </div>
 
@@ -2009,8 +2009,8 @@ const playDoorSequence = async () => {
                 <span className="flex-1">「好的，里斯女士。」</span>
               </div>
 
-              <p>Mara 離開了大廳。</p>
-              <p>不久後，Iris 也離開了。</p>
+              <p><strong><em>Mara</em></strong> 離開了大廳。</p>
+              <p>不久後，<strong><em>Iris</em></strong> 也離開了。</p>
             </div>
 
             <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
