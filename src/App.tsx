@@ -2441,7 +2441,7 @@ useEffect(() => {
         </div>
       )}
 
-            {/* VIEW: 03_204_35 Story Document View */}
+           {/* VIEW: 03_204_35 Story Document View */}
         {currentView === 'doc_03_204_35' && (
           <div
             className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
@@ -2478,7 +2478,7 @@ useEffect(() => {
         
               {/* Letter Content Area */}
               <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-                <p className="font-bold italic">
+                <p className="tracking-widest">
                   叩、叩、叩——
                 </p>
         
@@ -2491,7 +2491,7 @@ useEffect(() => {
                     {name3}
                   </span>
                   <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1 font-bold italic">
+                  <span className="min-w-0 flex-1">
                     「請進。」
                   </span>
                 </div>
@@ -2505,8 +2505,8 @@ useEffect(() => {
                     {name5}
                   </span>
                   <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1 font-bold italic">
-                    「晚安，Eve，設計得如何了？」
+                  <span className="min-w-0 flex-1">
+                    「晚安，<strong className="font-bold italic">Eve</strong>，設計得如何了？」
                   </span>
                 </div>
         
@@ -2519,13 +2519,13 @@ useEffect(() => {
                     {name3}
                   </span>
                   <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1 font-bold italic">
+                  <span className="min-w-0 flex-1">
                     「...還可以...」
                   </span>
                 </div>
         
-                <p className="font-bold italic">
-                  Eve 嘆了口氣。
+                <p>
+                  <strong className="font-bold italic">Eve</strong> 嘆了口氣。
                 </p>
         
                 <div className="flex items-start">
@@ -2537,8 +2537,8 @@ useEffect(() => {
                     {name3}
                   </span>
                   <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1 font-bold italic">
-                    「Iris 啊……你也是真可憐，年紀輕輕就長期守著這個破地方，你不打算賣掉嗎？」
+                  <span className="min-w-0 flex-1">
+                    「<strong className="font-bold italic">Iris</strong> 啊……你也是真可憐，年紀輕輕就長期守著這個破地方，你不打算賣掉嗎？」
                   </span>
                 </div>
         
@@ -2551,8 +2551,8 @@ useEffect(() => {
                     {name5}
                   </span>
                   <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1 font-bold italic">
-                    「Eve 女士見笑了，這是父母留下的事業，我並沒有這個打算。對了，我是來通知你，晚上 7 點在 <strong className="font-bold italic">食堂（Cafeteria）</strong> 用餐。」
+                  <span className="min-w-0 flex-1">
+                    「<strong className="font-bold italic">Eve</strong> 女士見笑了，這是父母留下的事業，我並沒有這個打算。對了，我是來通知你，晚上 7 點在 <strong className="font-bold italic">食堂（Cafeteria）</strong> 用餐。」
                   </span>
                 </div>
         
@@ -2565,17 +2565,17 @@ useEffect(() => {
                     {name3}
                   </span>
                   <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1 font-bold italic">
+                  <span className="min-w-0 flex-1">
                     「我知道了。」
                   </span>
                 </div>
         
-                <p className="font-bold italic">
-                  隨後，Eve 起身離開了房間。
+                <p>
+                  隨後，<strong className="font-bold italic">Eve</strong> 起身離開了房間。
                 </p>
         
-                <p className="font-bold italic">
-                  不久後，Iris 也離開了。
+                <p>
+                  不久後，<strong className="font-bold italic">Iris</strong> 也離開了。
                 </p>
               </div>
         
