@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' |  'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -144,6 +144,24 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     title: '103 號房間 (Room 103)',
     view: 'letter_room_103',
   },
+  {
+  id: 'inspect_no',
+  cmd: 'inspect_no',
+  title: '筆記本（Notebook）',
+  view: 'letter_notebook',
+},
+{
+  id: 'inspect_id',
+  cmd: 'inspect_id',
+  title: '證件（ID）',
+  view: 'letter_id',
+},
+{
+  id: 'inspect_ni',
+  cmd: 'inspect_ni',
+  title: '床頭櫃（Nightstand）',
+  view: 'letter_nightstand',
+},
 ];
 
 const INTRO_TEXT = "天暗示意\n是時候找地方落腳了...";
@@ -248,6 +266,9 @@ export default function App() {
     else if (currentView === 'letter_promise_date') recordLetterUnlock('inspect_pr');
     else if (currentView === 'letter_shiminaseo') recordLetterUnlock('inspect_sh');
     else if (currentView === 'letter_room_103') recordLetterUnlock('inspect_103');
+    else if (currentView === 'letter_notebook') recordLetterUnlock('inspect_no');
+    else if (currentView === 'letter_id') recordLetterUnlock('inspect_id');
+    else if (currentView === 'letter_nightstand') recordLetterUnlock('inspect_ni');
   }, [currentView]);
 
       const handleBack = () => {
@@ -1049,6 +1070,18 @@ if (saveMessage !== null) {
       } else if (target === '103') {
         setPreviousView(currentView);
         setCurrentView('letter_room_103');
+        setHintMessage(null);
+      } else if (target === 'no') {
+        setPreviousView(currentView);
+        setCurrentView('letter_notebook');
+        setHintMessage(null);
+      } else if (target === 'id') {
+        setPreviousView(currentView);
+        setCurrentView('letter_id');
+        setHintMessage(null);
+      } else if (target === 'ni') {
+        setPreviousView(currentView);
+        setCurrentView('letter_nightstand');
         setHintMessage(null);
       } else if (target === 'sh') {
         // 成功調查「尸米那誰喔 (Shiminaseo)」
