@@ -1,9 +1,9 @@
 /**
- * Save-record storage helpers for K33p_1t_S1mpl3.
+ * Save-record storage and command helpers for K33p_1t_S1mpl3.
  *
- * This module is deliberately independent from React/App.tsx. The App should
- * pass a complete snapshot of its current game state to saveManual() and
- * updateRemember().
+ * This module owns persistence and command behavior. App.tsx still needs to
+ * provide a snapshot of its React state and callbacks to restore/reset that
+ * state; this module intentionally does not import React.
  */
 
 export type SaveId = 'remember' | `save${number}`;
@@ -119,4 +119,74 @@ export function sortSaveRecords<T>(records: SaveRecord<T>[]): SaveRecord<T>[] {
 export function formatSaveTime(isoTime: string): string {
   const date = new Date(isoTime);
   return Number.isNaN(date.getTime()) ? isoTime : date.toLocaleString();
+}
+
+export interface SaveCommandAdapter<T> {
+  /** Return a fresh snapshot of all game data that should be saved. */
+  getSnapshot: () => T;
+  /** Restore a previously saved snapshot into the App's React state. */
+  restoreSnapshot: (snapshot: T) => void;
+  /** Reset current game state only; this must not clear save records. */
+  resetGame: () => void;
+  /** Optional confirmation hook, useful for tests or custom UI. */
+  confirm?: (message: string) => boolean;
+}
+
+/**
+ * Process one save-related command. Returns a user-facing message when handled,
+ * or null for unrelated commands. Pass the result to App's setHintMessage().
+ * Supported commands: save, saves, load <id>, delete <id>, reset.
+ */
+export function processSaveCommand<T>(
+  rawCommand: string,
+  adapter: SaveCommandAdapter<T>
+): string | null {
+  const args = rawCommand.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const [command, requestedId] = args;
+  if (!command) return null;
+
+  const confirm = adapter.confirm ?? (message =>
+    typeof window !== 'undefined' ? window.confirm(message) : true
+  );
+
+  if (command === 'save' && args.length === 1) {
+    const record = saveManual(adapter.getSnapshot());
+    return record
+      ? `${record.id} 已儲存（${formatSaveTime(record.savedAt)}）`
+      : '存檔失敗：瀏覽器儲存空間無法使用或已滿';
+  }
+
+  if (command === 'saves' && args.length === 1) {
+    const records = sortSaveRecords(getSaveRecords<T>());
+    if (records.length === 0) return '目前沒有存檔紀錄';
+    return records
+      .map(record => `${record.id}｜${formatSaveTime(record.savedAt)}`)
+      .join('；');
+  }
+
+  if (command === 'load') {
+    if (!requestedId || args.length !== 2) return '格式：load <版本>，例如 load save1 或 load remember';
+    const record = getSave<T>(requestedId);
+    if (!record) return `找不到存檔 ${requestedId}`;
+    if (!confirm(`確定載入 ${record.id}？目前尚未手動儲存的進度將被切換。`)) return '已取消載入';
+    adapter.restoreSnapshot(record.data);
+    return `已載入 ${record.id}（${formatSaveTime(record.savedAt)}）`;
+  }
+
+  if (command === 'delete') {
+    if (!requestedId || args.length !== 2) return '格式：delete <版本>，例如 delete save2';
+    if (requestedId === 'remember') return 'remember 是自動紀錄，不能手動刪除';
+    if (!/^save\d+$/.test(requestedId)) return '版本格式錯誤，請使用 save1、save2 等名稱';
+    if (!getSave(requestedId)) return `找不到存檔 ${requestedId}`;
+    if (!confirm(`確定刪除 ${requestedId}？`)) return '已取消刪除';
+    return deleteSave(requestedId) ? `已刪除 ${requestedId}` : '刪除失敗：瀏覽器儲存空間無法使用';
+  }
+
+  if (command === 'reset' && args.length === 1) {
+    if (!confirm('確定重新開始？目前遊戲進度會重設，但 save 版本與 remember 會保留。')) return '已取消重置';
+    adapter.resetGame();
+    return '遊戲已重置；所有手動存檔與 remember 均保留';
+  }
+
+  return null;
 }
