@@ -3092,6 +3092,66 @@ useEffect(() => {
           </div>
         </div>
       )}
+
+      {/* VIEW: 103 Room Inspect Letter */}
+      {currentView === 'letter_id' && (
+          <div
+            className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* 返回按鈕 */}
+            <div className="w-full flex justify-start mb-4">
+              <button
+                type="button"
+                onClick={handleBack}
+                className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                  isDark
+                    ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                    : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                }`}
+                title="返回 (Esc)"
+              >
+                [ ◄ 返回 ]
+              </button>
+            </div>
+        
+            {/* Letter 外框 */}
+            <div
+              className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                isDark ? 'border-white bg-black' : 'border-black bg-white'
+              }`}
+            >
+              {/* 標題 */}
+              <div className="flex items-center justify-between border-b pb-4 mb-6">
+                <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                  證件（<em>ID</em>）
+                </span>
+              </div>
+        
+              {/* Letter 內容：正面在上，背面在下 */}
+              <div className="min-h-[220px] sm:min-h-[280px] w-full">
+                <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-4">
+                  <img
+                    src={`${import.meta.env.BASE_URL}assets/id-card/${isDark ? 'white_front.png' : 'black_ft.png'}`}
+                    alt="證件正面"
+                    className="block h-auto w-full object-contain"
+                  />
+        
+                  <img
+                    src={`${import.meta.env.BASE_URL}assets/id-card/${isDark ? 'white_back.png' : 'black_back.png'}`}
+                    alt="證件背面"
+                    className="block h-auto w-full object-contain"
+                  />
+                </div>
+              </div>
+        
+              {/* Letter 頁尾 */}
+              <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                <span>END OF LETTER</span>
+              </div>
+            </div>
+          </div>
+        )}
       
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
