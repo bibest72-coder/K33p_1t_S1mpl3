@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' |  'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' |  'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -55,10 +55,10 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     view: 'doc_01_lo_25',
   },
   {
-    id: '01_ev_3',
-    cmd: '01_EV_3',
-    title: '01_EV_3 (體驗式室內設計師)',
-    view: 'doc_01_ev_3',
+    id: '01_204_3',
+    cmd: '01_204_3',
+    title: '01_204_3 (體驗式室內設計師)',
+    view: 'doc_01_204_3',
   },
    {
     id: '01_205_4',
@@ -251,7 +251,7 @@ export default function App() {
     else if (currentView === 'easter_egg') recordLetterUnlock('k33p_1t_s1mpl3');
     else if (currentView === 'doc_01_gr_1') recordLetterUnlock('01_gr_1');
     else if (currentView === 'doc_01_lo_25') recordLetterUnlock('01_lo_25');
-    else if (currentView === 'doc_01_ev_3') recordLetterUnlock('01_ev_3');
+    else if (currentView === 'doc_01_204_3') recordLetterUnlock('01_204_3');
     else if (currentView === 'doc_01_205_4') recordLetterUnlock('01_205_4');
     else if (currentView === 'doc_02_lo_15') recordLetterUnlock('02_lo_15')
     else if (currentView === 'doc_02_tr_234') recordLetterUnlock('02_tr_234')
@@ -986,10 +986,10 @@ if (saveMessage !== null) {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_01_lo_25');
       setHintMessage(null);
-     } else if (cmd === '01_ev_3') {
+     } else if (cmd === '01_204_3') {
       // 劇情文件指令：導向 01_LO_25 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_01_ev_3');
+      setCurrentView('doc_01_204_3');
       setHintMessage(null);
      } else if (cmd === '01_205_4') {
       // 劇情文件指令：導向 01_LO_25 劇情頁面
@@ -1948,8 +1948,8 @@ useEffect(() => {
         </div>
       )}
 
-      {/* view 01_ev_3 info!!!! */}
-      {currentView === 'doc_01_ev_3' && (
+      {/* view 01_204_3 info!!!! */}
+      {currentView === 'doc_01_204_3' && (
         <div 
           className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
           onClick={(e) => e.stopPropagation()}
@@ -1978,7 +1978,7 @@ useEffect(() => {
           >
             {/* Top Postage / Stamp Accent */}
             <div className="flex items-center justify-between border-b pb-4 mb-6">
-              <span className="text-xl sm:text-2xl font-bold tracking-wider">01_EV_3</span>
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">01_204_3</span>
             </div>
 
             {/* Letter Content Area */}
