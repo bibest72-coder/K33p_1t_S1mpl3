@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
 type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_ev_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'list';
@@ -10,6 +11,123 @@ interface LetterCatalogItem {
   title: string;
   view: ViewMode;
 }
+
+interface GameSnapshot {
+  theme: ThemeMode;
+  currentView: ViewMode;
+  previousView: ViewMode;
+  userName: string;
+  name1: string;
+  name2: string;
+  name3: string;
+  name4: string;
+  name5: string;
+  name6: string;
+  name7: string;
+  folderCustomNames: Record<string, string>;
+  collapsedFolders: Record<string, boolean>;
+  unlockedLetters: string[];
+}
+
+const getSnapshot = (): GameSnapshot => ({
+  theme,
+  currentView,
+  previousView,
+  userName,
+  name1,
+  name2,
+  name3,
+  name4,
+  name5,
+  name6,
+  name7,
+  folderCustomNames,
+  collapsedFolders,
+  unlockedLetters,
+});
+
+const restoreSnapshot = (snapshot: GameSnapshot) => {
+  setTheme(snapshot.theme);
+  setCurrentView(snapshot.currentView);
+  setPreviousView(snapshot.previousView);
+  setUserName(snapshot.userName);
+  setName1(snapshot.name1);
+  setName2(snapshot.name2);
+  setName3(snapshot.name3);
+  setName4(snapshot.name4);
+  setName5(snapshot.name5);
+  setName6(snapshot.name6);
+  setName7(snapshot.name7);
+  setFolderCustomNames(snapshot.folderCustomNames);
+  setCollapsedFolders(snapshot.collapsedFolders);
+  setUnlockedLetters(snapshot.unlockedLetters);
+
+  // 同步回原本使用的 key，避免重新整理後又讀到載入前的舊資料。
+  try {
+    localStorage.setItem('cli_user_name_v2', snapshot.userName);
+    localStorage.setItem('cli_name_1', snapshot.name1);
+    localStorage.setItem('cli_name_2', snapshot.name2);
+    localStorage.setItem('cli_name_3', snapshot.name3);
+    localStorage.setItem('cli_name_4', snapshot.name4);
+    localStorage.setItem('cli_name_5', snapshot.name5);
+    localStorage.setItem('cli_name_6', snapshot.name6);
+    localStorage.setItem('cli_name_7', snapshot.name7);
+    localStorage.setItem('cli_folder_names', JSON.stringify(snapshot.folderCustomNames));
+    localStorage.setItem('cli_unlocked_letters', JSON.stringify(snapshot.unlockedLetters));
+  } catch {}
+};
+
+const resetGame = () => {
+  setTheme('black');
+  setCurrentView('terminal');
+  setPreviousView('terminal');
+  setUserName('User');
+  setName1('1');
+  setName2('2');
+  setName3('3');
+  setName4('4');
+  setName5('5');
+  setName6('6');
+  setName7('7');
+  setFolderCustomNames({});
+  setCollapsedFolders({});
+  setUnlockedLetters([]);
+
+  // 只清除目前遊玩的資料；不要刪存檔模組自己的 key。
+  try {
+    [
+      'cli_user_name_v2',
+      'cli_name_1',
+      'cli_name_2',
+      'cli_name_3',
+      'cli_name_4',
+      'cli_name_5',
+      'cli_name_6',
+      'cli_name_7',
+      'cli_folder_names',
+      'cli_unlocked_letters',
+    ].forEach(key => localStorage.removeItem(key));
+  } catch {}
+};
+
+useEffect(() => {
+  updateRemember(getSnapshot());
+}, [
+  theme,
+  currentView,
+  previousView,
+  userName,
+  name1,
+  name2,
+  name3,
+  name4,
+  name5,
+  name6,
+  name7,
+  folderCustomNames,
+  collapsedFolders,
+  unlockedLetters,
+]);
 
 const LETTER_CATALOG: LetterCatalogItem[] = [
   {
@@ -868,6 +986,17 @@ const playDoorSequence = async () => {
     const args = lower.split(/\s+/);
     const cmd = args[0];
 
+      const saveMessage = processSaveCommand<GameSnapshot>(command, {
+  getSnapshot,
+  restoreSnapshot,
+  resetGame,
+});
+
+if (saveMessage !== null) {
+  setHintMessage(saveMessage);
+  return;
+}
+    
        if (/^[1-7]$/.test(cmd)) {
       const currentNames: Record<string, string> = {
         '1': name1,
