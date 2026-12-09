@@ -2478,105 +2478,79 @@ useEffect(() => {
         
               {/* Letter Content Area */}
               <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-                <p className="tracking-widest">
-                  叩、叩、叩——
-                </p>
-        
-                <div className="flex items-start">
-                  <span
-                    className={`shrink-0 font-bold ${
-                      isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                    }`}
-                  >
-                    {name3}
-                  </span>
-                  <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1">
-                    「請進。」
-                  </span>
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span />
+                  <span className="tracking-widest">叩、叩、叩——</span>
                 </div>
-        
-                <div className="flex items-start">
-                  <span
-                    className={`shrink-0 font-bold ${
-                      isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                    }`}
-                  >
-                    {name5}
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                    {name3}：
                   </span>
-                  <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1">
+                  <span className="min-w-0">「請進。」</span>
+                </div>
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                    {name5}：
+                  </span>
+                  <span className="min-w-0">
                     「晚安，<strong className="font-bold italic">Eve</strong>，設計得如何了？」
                   </span>
                 </div>
-        
-                <div className="flex items-start">
-                  <span
-                    className={`shrink-0 font-bold ${
-                      isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                    }`}
-                  >
-                    {name3}
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                    {name3}：
                   </span>
-                  <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1">
-                    「...還可以...」
+                  <span className="min-w-0">「...還可以...」</span>
+                </div>
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span />
+                  <span>
+                    <strong className="font-bold italic">Eve</strong> 嘆了口氣。
                   </span>
                 </div>
-        
-                <p>
-                  <strong className="font-bold italic">Eve</strong> 嘆了口氣。
-                </p>
-        
-                <div className="flex items-start">
-                  <span
-                    className={`shrink-0 font-bold ${
-                      isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                    }`}
-                  >
-                    {name3}
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                    {name3}：
                   </span>
-                  <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1">
+                  <span className="min-w-0">
                     「<strong className="font-bold italic">Iris</strong> 啊……你也是真可憐，年紀輕輕就長期守著這個破地方，你不打算賣掉嗎？」
                   </span>
                 </div>
-        
-                <div className="flex items-start">
-                  <span
-                    className={`shrink-0 font-bold ${
-                      isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                    }`}
-                  >
-                    {name5}
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                    {name5}：
                   </span>
-                  <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1">
-                    「<strong className="font-bold italic">Eve</strong> 女士見笑了，這是父母留下的事業，我並沒有這個打算。對了，我是來通知你，晚上 7 點在 <strong className="font-bold italic">食堂（Cafeteria）</strong> 用餐。」
+                  <span className="min-w-0">
+                    「<strong className="font-bold italic">Eve</strong> 女士見笑了，這是父母留下的事業，我並沒有這個打算。對了，我是來通知你，晚上 7 點在 <strong className="font-bold italic">食堂（<em>Cafeteria</em>）</strong> 用餐。」
                   </span>
                 </div>
-        
-                <div className="flex items-start">
-                  <span
-                    className={`shrink-0 font-bold ${
-                      isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                    }`}
-                  >
-                    {name3}
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                    {name3}：
                   </span>
-                  <span className="shrink-0">：</span>
-                  <span className="min-w-0 flex-1">
-                    「我知道了。」
+                  <span className="min-w-0">「我知道了。」</span>
+                </div>
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span />
+                  <span>
+                    隨後，<strong className="font-bold italic">Eve</strong> 起身離開了房間。
                   </span>
                 </div>
-        
-                <p>
-                  隨後，<strong className="font-bold italic">Eve</strong> 起身離開了房間。
-                </p>
-        
-                <p>
-                  不久後，<strong className="font-bold italic">Iris</strong> 也離開了。
-                </p>
+              
+                <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+                  <span />
+                  <span>
+                    不久後，<strong className="font-bold italic">Iris</strong> 也離開了。
+                  </span>
+                </div>
               </div>
         
               {/* Bottom Footer */}
@@ -2587,6 +2561,55 @@ useEffect(() => {
           </div>
         )}
               
+      {/* VIEW: 03_TR_4 Story Document View */}
+      {currentView === 'doc_03_tr_4' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Minimalist Return Button */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+      
+          {/* Letter Envelope Box */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* Top Header */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                03_TR_4
+              </span>
+            </div>
+      
+            {/* Letter Content Area */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+              <p>
+                上完廁所後，<strong><em>Lumi</em></strong> 只覺得餓得發慌，索性回到二樓的<strong>食堂（<em>Cafeteria</em>）</strong>覓食。
+              </p>
+            </div>
+      
+            {/* Bottom Footer */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
