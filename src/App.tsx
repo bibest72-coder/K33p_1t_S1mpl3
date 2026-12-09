@@ -2989,6 +2989,108 @@ useEffect(() => {
             </div>
           </div>
         )}
+
+      {/* VIEW: Letter nootebook */}
+      {currentView === 'letter_notebook' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* 返回按鈕 */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+      
+          {/* Letter 外框 */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* 標題 */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                筆記本（<em>Notebook</em>）
+              </span>
+            </div>
+      
+            {/* Letter 內容 */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+              <p>我不想再想起來了。</p>
+      
+              <p>如果忘記就好了。</p>
+      
+              <p>如果大家都能安靜下來就好了。</p>
+      
+              <p>我感到困惑，卻無法想起這些文字是誰寫的....</p>
+      
+              <p className="pt-1">（奇怪的表格）</p>
+      
+              <div className="w-full overflow-x-auto">
+                <table className="w-full table-fixed border-collapse border border-current text-left">
+                  <tbody>
+                    <tr>
+                      <td className="border border-current px-3 py-1">0</td>
+                      <td className="border border-current px-3 py-1">48</td>
+                      <td className="border border-current px-3 py-1">29</td>
+                      <td className="border border-current px-3 py-1">5</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-current px-3 py-1">1</td>
+                      <td className="border border-current px-3 py-1">49</td>
+                      <td className="border border-current px-3 py-1">30</td>
+                      <td className="border border-current px-3 py-1">9</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-current px-3 py-1">2</td>
+                      <td className="border border-current px-3 py-1">50</td>
+                      <td className="border border-current px-3 py-1">31</td>
+                      <td className="border border-current px-3 py-1">H</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-current px-3 py-1">3</td>
+                      <td className="border border-current px-3 py-1">51</td>
+                      <td className="border border-current px-3 py-1">32</td>
+                      <td className="border border-current px-3 py-1">T</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-current px-3 py-1">4</td>
+                      <td className="border border-current px-3 py-1">52</td>
+                      <td className="border border-current px-3 py-1">34</td>
+                      <td className="border border-current px-3 py-1">E</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-current px-3 py-1">D</td>
+                      <td className="border border-current px-3 py-1">53</td>
+                      <td className="border border-current px-3 py-1">35</td>
+                      <td className="border border-current px-3 py-1">V</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+      
+              <p className="pt-1">（其他頁都被撕掉了...）</p>
+            </div>
+      
+            {/* Letter 頁尾 */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
+      
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
         <div 
