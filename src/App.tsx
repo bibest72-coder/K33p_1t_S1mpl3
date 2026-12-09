@@ -2042,6 +2042,9 @@ const playDoorSequence = async () => {
           >
             <div className="flex items-center justify-between border-b pb-4 mb-6">
               <span className="text-xl sm:text-2xl font-bold tracking-wider">
+              02_TR_234
+              </span>
+            </div>
                 <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
               <p className="pl-6 sm:pl-7">
                 廁所就設在樓梯口旁……
