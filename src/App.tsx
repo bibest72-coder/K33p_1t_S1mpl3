@@ -2530,8 +2530,8 @@ useEffect(() => {
               className={`font-bold cursor-pointer ${
                 isDark ? 'text-[#fef08a]' : 'text-[#854d0e]'
               }`}
-              onClick={() => processCommand('inspect_nb')}
-              title="可調查物件：輸入 inspect_nb"
+              onClick={() => processCommand('inspect_no')}
+              title="可調查物件：輸入 inspect_no"
             >
               筆記本（<em>Notebook</em>）
             </strong>
@@ -2577,8 +2577,8 @@ useEffect(() => {
               className={`font-bold cursor-pointer ${
                 isDark ? 'text-[#fef08a]' : 'text-[#854d0e]'
               }`}
-              onClick={() => processCommand('inspect_ns')}
-              title="可調查物件：輸入 inspect_ns"
+              onClick={() => processCommand('inspect_ni')}
+              title="可調查物件：輸入 inspect_ni"
             >
               床頭櫃（<em>Nightstand</em>）
             </strong>
