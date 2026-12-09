@@ -60,6 +60,42 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     title: '02_TR_234 (廁所裡的相遇)',
     view: 'doc_02_tr_234',
   },
+   {
+    id: '03_103_1',
+    cmd: '03_103_1',
+    title: '03_103_1',
+    view: 'doc_03_103_1',
+  },
+  {
+    id: '03_lo_2',
+    cmd: '03_LO_2',
+    title: '03_LO_2',
+    view: 'doc_03_lo_2',
+  },
+   {
+    id: '03_204_35',
+    cmd: '03_204_35',
+    title: '03_204_35',
+    view: 'doc_03_204_35',
+   },
+    {
+    id: '03_tr_4',
+    cmd: '03_TR_4',
+    title: '03_TR_4',
+    view: 'doc_03_tr_4',
+    },
+    {
+    id: '04_2h_125',
+    cmd: '04_2H_125',
+    title: '04_2H_125',
+    view: 'doc_04_2h_125',
+    },
+    {
+    id: '04_ca_34',
+    cmd: '04_CA_34',
+    title: '04_CA_34',
+    view: 'doc_04_ca_34',
+  },
   {
     id: 'help_67',
     cmd: 'HELP_67',
@@ -183,6 +219,12 @@ export default function App() {
     else if (currentView === 'doc_01_205_4') recordLetterUnlock('01_205_4');
     else if (currentView === 'doc_02_lo_15') recordLetterUnlock('02_lo_15')
     else if (currentView === 'doc_02_tr_234') recordLetterUnlock('02_tr_234')
+    else if (currentView === 'doc_03_103_1') recordLetterUnlock('03_103_1');
+    else if (currentView === 'doc_03_lo_2') recordLetterUnlock('03_lo_2');
+    else if (currentView === 'doc_03_204_35') recordLetterUnlock('03_204_35');
+    else if (currentView === 'doc_03_tr_4') recordLetterUnlock('03_tr_4');
+    else if (currentView === 'doc_04_2h_125') recordLetterUnlock('04_2h_125');
+    else if (currentView === 'doc_04_ca_34') recordLetterUnlock('04_ca_34');
     else if (currentView === 'doc_help_67') recordLetterUnlock('help_67');
     else if (currentView === 'letter_ridge_lodge') recordLetterUnlock('inspect_ri');
     else if (currentView === 'letter_promise_date') recordLetterUnlock('inspect_pr');
@@ -913,6 +955,36 @@ const playDoorSequence = async () => {
       // 劇情文件指令：導向 02_TR_234 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_02_tr_234');
+      setHintMessage(null);
+    } else if (cmd === '03_103_1') {
+      // 劇情文件指令：導向 03_103_1 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_03_103_1');
+      setHintMessage(null);
+    } else if (cmd === '03_lo_2') {
+      // 劇情文件指令：導向 03_lo_2 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_03_lo_2');
+      setHintMessage(null);
+    } else if (cmd === '03_204_35') {
+      // 劇情文件指令：導向 03_204_35 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_03_204_35');
+      setHintMessage(null);
+    } else if (cmd === '03_tr_4') {
+      // 劇情文件指令：導向 03_tr_4 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_03_tr_4');
+      setHintMessage(null);
+    } else if (cmd === '04_2h_125') {
+      // 劇情文件指令：導向 04_2h_125 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_04_2h_125');
+      setHintMessage(null);
+    } else if (cmd === '04_ca_34') {
+      // 劇情文件指令：導向 04_ca_34 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_04_ca_34');
       setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
