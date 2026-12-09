@@ -2510,105 +2510,111 @@ useEffect(() => {
 
       {/* Letter 內容 */}
       <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>
-            踏進房間後，角落裡那個醒目的紅色背包立刻抓住了我的視線。
-          </span>
-        </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>好奇心驅使著我上前翻找。</span>
-        </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>
-            背包裡塞著幾件衣物、一本{' '}
-            <strong
-              className={`font-bold cursor-pointer ${
-                isDark ? 'text-[#fef08a]' : 'text-[#854d0e]'
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>
+              踏進房間後，角落裡那個醒目的紅色背包立刻抓住了我的視線。
+            </span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>好奇心驅使著我上前翻找。</span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>
+              背包裡塞著幾件衣物、一本{' '}
+              <strong
+                onClick={() => processCommand('inspect_no')}
+                className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                  isDark
+                    ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                    : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                }`}
+                title="可調查物件：點擊或輸入 inspect_no"
+              >
+                筆記本（<em>Notebook</em>）
+              </strong>
+              ，還有一張{' '}
+              <strong
+                onClick={() => processCommand('inspect_id')}
+                className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                  isDark
+                    ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                    : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                }`}
+                title="可調查物件：點擊或輸入 inspect_id"
+              >
+                證件（<em>ID</em>）
+              </strong>
+              。
+            </span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>
+              當我瞥見證件上的名字時，一股寒意瞬間竄上背脊，讓人毛骨悚然……而那本被撕得殘破的筆記本，上頭殘留的內容也透著說不出的詭異。
+            </span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span
+              className={`shrink-0 font-bold ${
+                isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
               }`}
-              onClick={() => processCommand('inspect_no')}
-              title="可調查物件：輸入 inspect_no"
             >
-              筆記本（<em>Notebook</em>）
-            </strong>
-            ，還有一張{' '}
-            <strong
-              className={`font-bold cursor-pointer ${
-                isDark ? 'text-[#fef08a]' : 'text-[#854d0e]'
-              }`}
-              onClick={() => processCommand('inspect_id')}
-              title="可調查物件：輸入 inspect_id"
-            >
-              證件（<em>ID</em>）
-            </strong>
-            。
-          </span>
+              {name1}：
+            </span>
+            <span className="min-w-0">
+              「這是誰的……為什麼這些東西會在這裡...。<strong className="font-bold italic">Iris</strong> 知道嗎？還是這間旅館有鬼？」
+            </span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>
+              我視線不自覺地移向一旁的{' '}
+              <strong
+                onClick={() => processCommand('inspect_ni')}
+                className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                  isDark
+                    ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                    : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                }`}
+                title="可調查物件：點擊或輸入 inspect_ni"
+              >
+                床頭櫃（<em>Nightstand</em>）
+              </strong>
+              。
+            </span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>那裡似乎寫著什麼東西。</span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>
+              就在我準備過去查看時，瞥見時間已經來到 6:55 pm —— 晚餐時間快到了。
+            </span>
+          </div>
+        
+          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
+            <span />
+            <span>
+              為了不引起懷疑，我只好先壓下好奇心，轉身前往二樓的{' '}
+              <strong className="font-bold">
+                食堂（<em>Cafeteria</em>）
+              </strong>
+              。
+            </span>
+          </div>
         </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>
-            當我瞥見證件上的名字時，一股寒意瞬間竄上背脊，讓人毛骨悚然……而那本被撕得殘破的筆記本，上頭殘留的內容也透著說不出的詭異。
-          </span>
-        </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span
-            className={`shrink-0 font-bold ${
-              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-            }`}
-          >
-            {name1}：
-          </span>
-          <span className="min-w-0">
-            「這是誰的……為什麼這些東西會在這裡...。<strong className="font-bold italic">Iris</strong> 知道嗎？還是這間旅館有鬼？」
-          </span>
-        </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>
-            我視線不自覺地移向一旁的{' '}
-            <strong
-              className={`font-bold cursor-pointer ${
-                isDark ? 'text-[#fef08a]' : 'text-[#854d0e]'
-              }`}
-              onClick={() => processCommand('inspect_ni')}
-              title="可調查物件：輸入 inspect_ni"
-            >
-              床頭櫃（<em>Nightstand</em>）
-            </strong>
-            。
-          </span>
-        </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>那裡似乎寫著什麼東西。</span>
-        </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>
-            就在我準備過去查看時，瞥見時間已經來到 6:55 pm —— 晚餐時間快到了。
-          </span>
-        </div>
-
-        <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-          <span />
-          <span>
-            為了不引起懷疑，我只好先壓下好奇心，轉身前往二樓的{' '}
-            <strong className="font-bold">
-              食堂（<em>Cafeteria</em>）
-            </strong>
-            。
-          </span>
-        </div>
-      </div>
 
       {/* Letter 頁尾 */}
       <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
