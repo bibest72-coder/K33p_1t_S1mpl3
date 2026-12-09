@@ -3193,7 +3193,7 @@ useEffect(() => {
               <p>上面刻著....</p>
             
               <p className="pt-8 font-bold italic tracking-wider">
-                50 31 _ 49 50 29
+                48 52 _ 50 31 _ 49 50 29
               </p>
             </div>
       
