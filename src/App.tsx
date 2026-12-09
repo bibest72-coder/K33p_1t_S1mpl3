@@ -2474,155 +2474,130 @@ useEffect(() => {
         </div>
       )}
 
-      {currentView === 'doc_03_103_1' && (
-  <div
-    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
-    onClick={(e) => e.stopPropagation()}
-  >
-    {/* 返回按鈕 */}
-    <div className="w-full flex justify-start mb-4">
-      <button
-        type="button"
-        onClick={handleBack}
-        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
-          isDark
-            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
-            : 'border-black hover:bg-black hover:text-white bg-white text-black'
-        }`}
-        title="返回 (Esc)"
-      >
-        [ ◄ 返回 ]
-      </button>
-    </div>
-
-    {/* Letter 外框 */}
-    <div
-      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
-        isDark ? 'border-white bg-black' : 'border-black bg-white'
-      }`}
-    >
-      {/* 標題 */}
-      <div className="flex items-center justify-between border-b pb-4 mb-6">
-        <span className="text-xl sm:text-2xl font-bold tracking-wider">
-          03_103_1
-        </span>
-      </div>
-
-      {/* Letter 內容 */}
-      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>
-              踏進房間後，角落裡那個醒目的紅色背包立刻抓住了我的視線。
-            </span>
-          </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>好奇心驅使著我上前翻找。</span>
-          </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>
-              背包裡塞著幾件衣物、一本{' '}
-              <strong
-                onClick={() => processCommand('inspect_no')}
-                className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
-                  isDark
-                    ? 'text-[#fef08a] hover:text-[#fffbeb]'
-                    : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
-                }`}
-                title="可調查物件：點擊或輸入 inspect_no"
-              >
-                筆記本（<em>Notebook</em>）
-              </strong>
-              ，還有一張{' '}
-              <strong
-                onClick={() => processCommand('inspect_id')}
-                className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
-                  isDark
-                    ? 'text-[#fef08a] hover:text-[#fffbeb]'
-                    : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
-                }`}
-                title="可調查物件：點擊或輸入 inspect_id"
-              >
-                證件（<em>ID</em>）
-              </strong>
-              。
-            </span>
-          </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>
-              當我瞥見證件上的名字時，一股寒意瞬間竄上背脊，讓人毛骨悚然……而那本被撕得殘破的筆記本，上頭殘留的內容也透著說不出的詭異。
-            </span>
-          </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span
-              className={`shrink-0 font-bold ${
-                isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+     {currentView === 'doc_03_103_1' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
               }`}
+              title="返回 (Esc)"
             >
-              {name1}：
-            </span>
-            <span className="min-w-0">
-              「這是誰的……為什麼這些東西會在這裡...。<strong className="font-bold italic">Iris</strong> 知道嗎？還是這間旅館有鬼？」
-            </span>
+              [ ◄ 返回 ]
+            </button>
           </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>
-              我視線不自覺地移向一旁的{' '}
-              <strong
-                onClick={() => processCommand('inspect_ni')}
-                className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
-                  isDark
-                    ? 'text-[#fef08a] hover:text-[#fffbeb]'
-                    : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
-                }`}
-                title="可調查物件：點擊或輸入 inspect_ni"
-              >
-                床頭櫃（<em>Nightstand</em>）
-              </strong>
-              。
-            </span>
-          </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>那裡似乎寫著什麼東西。</span>
-          </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>
-              就在我準備過去查看時，瞥見時間已經來到 6:55 pm —— 晚餐時間快到了。
-            </span>
-          </div>
-        
-          <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
-            <span />
-            <span>
-              為了不引起懷疑，我只好先壓下好奇心，轉身前往二樓的{' '}
-              <strong className="font-bold">
-                食堂（<em>Cafeteria</em>）
-              </strong>
-              。
-            </span>
+      
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                03_103_1
+              </span>
+            </div>
+      
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+              <p className="pl-6 sm:pl-7">
+                踏進房間後，角落裡那個醒目的紅色背包立刻抓住了我的視線。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                好奇心驅使著我上前翻找。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                背包裡塞著幾件衣物、一本{' '}
+                <strong
+                  onClick={() => processCommand('inspect_no')}
+                  className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                    isDark
+                      ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                      : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                  }`}
+                  title="可調查物件：點擊或輸入 inspect_no"
+                >
+                  筆記本（<em>Notebook</em>）
+                </strong>
+                ，還有一張{' '}
+                <strong
+                  onClick={() => processCommand('inspect_id')}
+                  className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                    isDark
+                      ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                      : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                  }`}
+                  title="可調查物件：點擊或輸入 inspect_id"
+                >
+                  證件（<em>ID</em>）
+                </strong>
+                。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                當我瞥見證件上的名字時，一股寒意瞬間竄上背脊，讓人毛骨悚然……而那本被撕得殘破的筆記本，上頭殘留的內容也透著說不出的詭異。
+              </p>
+      
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}：
+                </span>
+                <span className="min-w-0 flex-1">
+                  「這是誰的……為什麼這些東西會在這裡...。<strong className="font-bold italic">Iris</strong> 知道嗎？還是這間旅館有鬼？」
+                </span>
+              </div>
+      
+              <p className="pl-6 sm:pl-7">
+                我視線不自覺地移向一旁的{' '}
+                <strong
+                  onClick={() => processCommand('inspect_ni')}
+                  className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                    isDark
+                      ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                      : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                  }`}
+                  title="可調查物件：點擊或輸入 inspect_ni"
+                >
+                  床頭櫃（<em>Nightstand</em>）
+                </strong>
+                。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                那裡似乎寫著什麼東西。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                就在我準備過去查看時，瞥見時間已經來到 6:55 pm —— 晚餐時間快到了。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                為了不引起懷疑，我只好先壓下好奇心，轉身前往二樓的{' '}
+                <strong className="font-bold">
+                  食堂（<em>Cafeteria</em>）
+                </strong>
+                。
+              </p>
+            </div>
+      
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
           </div>
         </div>
-
-      {/* Letter 頁尾 */}
-      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
-        <span>END OF LETTER</span>
-      </div>
-    </div>
-  </div>
-)}
+      )}
       
            {/* VIEW: 03_204_35 Story Document View */}
         {currentView === 'doc_03_204_35' && (
