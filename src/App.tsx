@@ -2042,17 +2042,13 @@ const playDoorSequence = async () => {
           >
             <div className="flex items-center justify-between border-b pb-4 mb-6">
               <span className="text-xl sm:text-2xl font-bold tracking-wider">
-                02_TR_234
-              </span>
-            </div>
-
-            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-              <p>
-                <strong>廁所</strong>就設在<strong>樓梯口</strong>旁……
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+              <p className="pl-6 sm:pl-7">
+                廁所就設在樓梯口旁……
               </p>
 
-              <p>
-                這種毫無動線邏輯可言的空間規劃，讓正在洗手的
+              <p className="pl-6 sm:pl-7">
+                這種毫無動線邏輯可言的空間規劃，讓正在洗手的{' '}
                 <strong>伊芙（<em>Eve</em>）</strong>眉頭緊鎖，整個人散發著低氣壓。
               </p>
 
@@ -2062,23 +2058,23 @@ const playDoorSequence = async () => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
-                  「真是爛透了的配置、毫無美感的設計，還有那個害我住進這種地方、愚蠢至極的
+                  「真是爛透了的配置、毫無美感的設計，還有那個害我住進這種地方、愚蠢至極的{' '}
                   <strong><em>Iris</em></strong>……」
                 </span>
               </div>
 
-              <p>噠、噠、噠——</p>
+              <p className="pl-6 sm:pl-7">噠、噠、噠——</p>
 
-              <p>
-                <strong><em>Ash</em></strong> 滿臉怒氣地大步上樓，一眼就撞見了
+              <p className="pl-6 sm:pl-7">
+                <strong><em>Ash</em></strong> 滿臉怒氣地大步上樓，一眼就撞見了{' '}
                 <strong>伊芙</strong>。
               </p>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 毫不意外地，<strong>伊芙</strong>也瞥見了她。
               </p>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 打量著面前臉臭得跟什麼一樣的 <strong><em>Ash</em></strong>，
                 <strong>伊芙</strong>原本煩躁的情緒更煩躁了。
               </p>
@@ -2093,7 +2089,7 @@ const playDoorSequence = async () => {
                 </span>
               </div>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 <strong><em>Ash</em></strong> 本就暴躁的情緒瞬間被點燃。
               </p>
 
@@ -2117,7 +2113,7 @@ const playDoorSequence = async () => {
                 </span>
               </div>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 <strong><em>Ash</em></strong> 沉默了幾分鐘。
               </p>
 
@@ -2129,16 +2125,16 @@ const playDoorSequence = async () => {
                 <span className="min-w-0 flex-1">「關你屁事？」</span>
               </div>
 
-              <p>
-                <strong><em>Ash</em></strong> 懶得再跟這個莫名其妙的女人耗下去，煩躁地轉身，大步走到
+              <p className="pl-6 sm:pl-7">
+                <strong><em>Ash</em></strong> 懶得再跟這個莫名其妙的女人耗下去，煩躁地轉身，大步走到{' '}
                 <strong>301 號房</strong>門前準備開門。
               </p>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 然而她在口袋裡摸索了半天，卻遲遲沒有推門進去……
               </p>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 <strong>伊芙</strong>雙手抱胸，發出一聲輕笑。
               </p>
 
@@ -2160,11 +2156,11 @@ const playDoorSequence = async () => {
                 <span className="min-w-0 flex-1">「滾！」</span>
               </div>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 一旁正迷迷糊糊走上樓準備上廁所的<strong>小盧</strong>，也被這聲充滿火藥味的「滾」嚇得瞬間清醒。
               </p>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 <strong>伊芙</strong>見狀，臉上的表情緩和了一些。
               </p>
 
@@ -2173,7 +2169,9 @@ const playDoorSequence = async () => {
                   {name3}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="min-w-0 flex-1">「小盧醒啦～睡得好嗎？」</span>
+                <span className="min-w-0 flex-1">
+                  「<strong>小盧</strong>醒啦～睡得好嗎？」
+                </span>
               </div>
 
               <div className="flex items-start">
@@ -2182,7 +2180,7 @@ const playDoorSequence = async () => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
-                  「我睡得很好，衣服女士。」
+                  「我睡得很好，<strong>衣服女士</strong>。」
                 </span>
               </div>
 
@@ -2202,7 +2200,7 @@ const playDoorSequence = async () => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
-                  「好啦～衣服女士。對了……你們剛剛在吵架嗎？」
+                  「好啦～<strong>衣服女士</strong>。對了……你們剛剛在吵架嗎？」
                 </span>
               </div>
 
@@ -2222,16 +2220,15 @@ const playDoorSequence = async () => {
                 <span className="min-w-0 flex-1">「嘖 ——」</span>
               </div>
 
-              <p>
-                煩躁的 <strong><em>Ash</em></strong> 確定鑰匙應該是剛剛在一樓
+              <p className="pl-6 sm:pl-7">
+                煩躁的 <strong><em>Ash</em></strong> 確定鑰匙應該是剛剛在一樓{' '}
                 <strong>大廳（<em>Lobby</em>）</strong>時落下的，轉身便大步下樓。
               </p>
 
-              <p>
+              <p className="pl-6 sm:pl-7">
                 不久後，<strong><em>Eve</em></strong> 也離開了。
               </p>
             </div>
-
             <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
               <span>END OF LETTER</span>
             </div>
