@@ -3027,18 +3027,20 @@ useEffect(() => {
       
             {/* Letter 內容 */}
             <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-              <p>我不想再想起來了。</p>
-      
-              <p>如果忘記就好了。</p>
-      
-              <p>如果大家都能安靜下來就好了。</p>
-      
-              <p>我感到困惑，卻無法想起這些文字是誰寫的....</p>
-      
+              <p className="font-bold">我不想再想起來了。</p>
+            
+              <p className="font-bold">如果忘記就好了。</p>
+            
+              <p className="font-bold">如果大家都能安靜下來就好了。</p>
+            
+              <p className="pt-4">
+                我感到困惑，卻無法想起這些文字是誰寫的....
+              </p>
+            
               <p className="pt-1">（奇怪的表格）</p>
-      
+            
               <div className="w-full overflow-x-auto">
-                <table className="w-full table-fixed border-collapse border border-current text-left">
+                <table className="w-full table-fixed border-collapse border border-current text-left font-bold">
                   <tbody>
                     <tr>
                       <td className="border border-current px-3 py-1">0</td>
@@ -3079,7 +3081,7 @@ useEffect(() => {
                   </tbody>
                 </table>
               </div>
-      
+            
               <p className="pt-1">（其他頁都被撕掉了...）</p>
             </div>
       
