@@ -2777,6 +2777,169 @@ useEffect(() => {
           </div>
         </div>
       )}
+
+       {/* VIEW: 03_TR_4 Story Document View */}
+      {currentView === 'doc_04_2h_125' && (
+            <div
+              className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="w-full flex justify-start mb-4">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                    isDark
+                      ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                      : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                  }`}
+                  title="返回 (Esc)"
+                >
+                  [ ◄ 返回 ]
+                </button>
+              </div>
+          
+              <div
+                className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-center justify-between border-b pb-4 mb-6">
+                  <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                    04_2H_125
+                  </span>
+                </div>
+          
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                  <p className="pl-6 sm:pl-7">
+                    在 <strong className="font-bold italic">二樓的走廊（2HALL）</strong>上，
+                    <strong className="font-bold italic">瑪拉</strong>在路上不小心撞到了
+                    <strong className="font-bold italic">艾許</strong>。
+                  </p>
+          
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name2}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「走路不看路，到底在做甚麼？」
+                    </span>
+                  </div>
+          
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name1}：
+                    </span>
+                    <span className="min-w-0 flex-1">「我-」</span>
+                  </div>
+          
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name2}：
+                    </span>
+                    <span className="min-w-0 flex-1">「夠了，閉嘴，下次注意。」</span>
+                  </div>
+          
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">艾許</strong>很快地離開了，她似乎在找什麼東西。
+                  </p>
+          
+                  <p className="pl-6 sm:pl-7">
+                    之後，<strong className="font-bold italic">瑪拉</strong>又在走廊遇見
+                    <strong className="font-bold italic">伊里斯</strong>。
+                  </p>
+          
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">Iris</strong>自然也目睹了這一切。
+                  </p>
+          
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「<strong className="font-bold italic">艾許</strong>最近的狀況不太好，你別放在心上。」
+                    </span>
+                  </div>
+          
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name1}：
+                    </span>
+                    <span className="min-w-0 flex-1">「妳好像很了解她。」</span>
+                  </div>
+          
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「畢竟她也住了一段時間。」
+                    </span>
+                  </div>
+          
+                  <p className="pl-6 sm:pl-7 italic">
+                    （但這是個謊言……<strong className="font-bold italic">Ash</strong>
+                    其實是在今天下午 4 點多才到旅店的……）
+                  </p>
+          
+                  <p className="pl-6 sm:pl-7">
+                    就在兩人交談之際，<strong className="font-bold italic">瑪拉</strong>
+                    無意間瞥見腳邊多了一個{' '}
+                    <strong
+                      onClick={() => processCommand('inspect_pa')}
+                      className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                        isDark
+                          ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                          : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                      }`}
+                      title="可調查物件：點擊或輸入 inspect_pa"
+                    >
+                      鎖頭（Padlock）
+                    </strong>
+                    。
+                  </p>
+          
+                  <p className="pl-6 sm:pl-7">
+                    她並沒有聲張，只是不動聲色地彎腰將鎖頭撿起。
+                  </p>
+          
+                  <p className="pl-6 sm:pl-7">
+                    隨後，兩人便一同前往了{' '}
+                    <strong className="font-bold italic">食堂（Cafeteria）</strong>。
+                  </p>
+                </div>
+          
+                <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                  <span>END OF LETTER</span>
+                </div>
+              </div>
+            </div>
+          )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
