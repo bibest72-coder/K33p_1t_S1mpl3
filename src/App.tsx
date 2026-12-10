@@ -2609,6 +2609,105 @@ useEffect(() => {
           </div>
         </div>
       )}
+
+       {/* VIEW: 03_lo_2 Story Document View */}
+      {currentView === 'doc_03_lo_2' && (
+                <div
+                  className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  {/* 返回按鈕 */}
+                  <div className="w-full flex justify-start mb-4">
+                    <button
+                      type="button"
+                      onClick={handleBack}
+                      className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                        isDark
+                          ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                          : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                      }`}
+                      title="返回 (Esc)"
+                    >
+                      [ ◄ 返回 ]
+                    </button>
+                  </div>
+              
+                  {/* Letter 外框 */}
+                  <div
+                    className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                      isDark ? 'border-white bg-black' : 'border-black bg-white'
+                    }`}
+                  >
+                    {/* 標題 */}
+                    <div className="flex items-center justify-between border-b pb-4 mb-6">
+                      <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                        03_LO_2
+                      </span>
+                    </div>
+              
+                    {/* Letter 內容 */}
+                    <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                      <div className="flex items-start">
+                        <span
+                          className={`shrink-0 whitespace-nowrap font-bold ${
+                            isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                          }`}
+                        >
+                          {name2}：
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          「我的鑰匙呢？奇怪⋯⋯明明就放在口袋裡的⋯⋯」
+                        </span>
+                      </div>
+              
+                      <div className="flex items-start">
+                        <span
+                          className={`shrink-0 whitespace-nowrap font-bold ${
+                            isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                          }`}
+                        >
+                          {name2}：
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          「該死！到底掉到哪裡了？！」
+                        </span>
+                      </div>
+              
+                      <p>
+                        空曠的 <strong className="font-bold italic">大廳（Lobby）</strong>
+                        裡，<strong className="font-bold italic">Ash</strong>
+                        煩躁地把能找的地方全翻了一遍——從正對大門的櫃台，到角落裡那架被當成桌子堆滿雜物的{' '}
+                        <strong
+                          onClick={() => processCommand('inspect_mu')}
+                          className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                            isDark
+                              ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                              : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                          }`}
+                          title="可調查物件：點擊或輸入 inspect_mu"
+                        >
+                          琴譜（Music sheet）
+                        </strong>
+                        ，但 <strong className="font-bold italic">301 號房</strong>
+                        的鑰匙依然沒個影子。
+                      </p>
+              
+                      <p>
+                        <strong className="font-bold italic">Ash</strong>
+                        咬了咬牙，轉身沿著剛才的路大步折返——既然大廳沒有，那肯定是在之前經過
+                        <strong className="font-bold italic">樓梯間</strong>
+                        的時候掉出來的。
+                      </p>
+                    </div>
+              
+                    {/* Letter 頁尾 */}
+                    <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                      <span>END OF LETTER</span>
+                    </div>
+                  </div>
+                </div>
+              )}
+      
       
            {/* VIEW: 03_204_35 Story Document View */}
         {currentView === 'doc_03_204_35' && (
