@@ -33,14 +33,22 @@
   }
 }
 
-/* Give speaker labels enough room so wrapped dialogue lines align after the colon. */
-[class~="grid-cols-[3ch_minmax(0,1fr)]"] {
-  grid-template-columns: 4ch minmax(0, 1fr);
+/* 02_LO_15 speaker/dialogue alignment: keep the name and colon fixed, aligned with wrapped text. */
+[data-dialogue-row="02_lo_15"] {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 0;
+  align-items: start;
 }
 
-[class~="w-[3ch]"] {
-  width: 4ch;
+[data-dialogue-row="02_lo_15"] [data-speaker-name] {
+  min-width: 4ch;
   white-space: nowrap;
+}
+
+[data-dialogue-row="02_lo_15"] [data-dialogue-text] {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 /* Global smooth transition for monochromatic inversion */
