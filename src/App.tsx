@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_musicsheet'; |  'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -168,6 +168,12 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
   title: '鎖頭（Padlock）',
   view: 'letter_padlock',
 },
+{
+  id: 'inspect_mu',
+  cmd: 'inspect_mu',
+  title: '琴譜（Music sheet）',
+  view: 'letter_musicsheet',
+},
 ];
 
 const INTRO_TEXT = "天暗示意\n是時候找地方落腳了...";
@@ -276,6 +282,7 @@ export default function App() {
     else if (currentView === 'letter_id') recordLetterUnlock('inspect_id');
     else if (currentView === 'letter_nightstand') recordLetterUnlock('inspect_ni');
     else if (currentView === 'letter_padlock') recordLetterUnlock('inspect_pa');
+    else if (currentView === 'letter_musicsheet') recordLetterUnlock('inspect_mu');
   }, [currentView]);
 
       const handleBack = () => {
@@ -1093,6 +1100,10 @@ if (saveMessage !== null) {
       } else if (target === 'pa') {
         setPreviousView(currentView);
         setCurrentView('letter_padlock');
+        setHintMessage(null);
+      } else if (target === 'mu') {
+        setPreviousView(currentView);
+        setCurrentView('letter_musicsheet');
         setHintMessage(null);
       } else if (target === 'sh') {
         // 成功調查「尸米那誰喔 (Shiminaseo)」
@@ -3121,7 +3132,7 @@ useEffect(() => {
             </p>
             
             <p className="pt-2 italic opacity-80">
-            （不知道你有沒有發現，這些文章的格式是有跡可循的~ 它們分別是 <span className="font-bold">章節_地址的前兩個字母_角色編號</span>）
+            （不知道你有沒有發現，這些文章的格式是有跡可循的~ 它們分別是 <span className="font-bold">章節_地址的前兩個字母_此篇章節內存在角色編號 (由小到大)</span>）
             </p>
             </div>
 
@@ -3563,6 +3574,49 @@ useEffect(() => {
           </div>
         </div>
       )}
+
+      {/* VIEW: 琴譜 (Music sheet) Inspect Letter */}
+          {currentView === 'letter_musicsheet' && (
+            <div
+              className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="w-full flex justify-start mb-4">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                    isDark
+                      ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                      : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                  }`}
+                  title="返回 (Esc)"
+                >
+                  [ ◄ 返回 ]
+                </button>
+              </div>
+          
+              <div
+                className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-center justify-between border-b pb-4 mb-6">
+                  <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                    琴譜（<em>Music sheet</em>）
+                  </span>
+                </div>
+          
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm">
+                  {/* 琴譜內容將在此加入 */}
+                </div>
+          
+                <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                  <span>END OF LETTER</span>
+                </div>
+              </div>
+            </div>
+          )}
       
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
