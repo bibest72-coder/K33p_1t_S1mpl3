@@ -33,22 +33,9 @@
   }
 }
 
-/* 02_LO_15 speaker/dialogue alignment: keep the name and colon fixed, aligned with wrapped text. */
-[data-dialogue-row="02_lo_15"] {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  column-gap: 0;
-  align-items: start;
-}
-
-[data-dialogue-row="02_lo_15"] [data-speaker-name] {
-  min-width: 4ch;
-  white-space: nowrap;
-}
-
-[data-dialogue-row="02_lo_15"] [data-dialogue-text] {
-  min-width: 0;
-  overflow-wrap: anywhere;
+/* Indent 02_LO_15 narration into the blank gutter used by its dialogue lines. */
+[class~="text-left"]:has(> div strong[title*="inspect_103"]) > p {
+  padding-left: 4ch;
 }
 
 /* Global smooth transition for monochromatic inversion */
