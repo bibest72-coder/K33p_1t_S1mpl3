@@ -141,9 +141,16 @@ html body.theme-light .readme-page .readme-letter-content span.readme-yellow-hig
 html body.theme-light .readme-page .readme-letter-content span.readme-yellow-highlight.readme-yellow-highlight-visible {
   background: #fef9c3 !important;
   background-color: #fef9c3 !important;
-  border: 1px solid rgba(250, 204, 21, 0.6) !important;
-  border-color: rgba(250, 204, 21, 0.6) !important;
+
+  border: 2px solid #eab308 !important;
+  border-color: #eab308 !important;
+
+  outline: 1px solid rgba(234, 179, 8, 0.25) !important;
+  outline-offset: 2px !important;
+
+  border-radius: 2px !important;
   padding: 0.08rem 0.25rem !important;
+
   color: #854d0e !important;
 }
 
