@@ -33,6 +33,20 @@
   }
 }
 
+/* Keep speaker labels on one line and let dialogue start beside them. */
+.grid-cols-\\[3ch_minmax\\(0\\,1fr\\)\\] {
+  grid-template-columns: max-content minmax(0, 1fr);
+}
+
+.grid-cols-\\[3ch_minmax\\(0\\,1fr\\)\\] > span:first-child,
+.w-\\[3ch\\] {
+  white-space: nowrap;
+}
+
+.w-\\[3ch\\] {
+  width: max-content;
+}
+
 /* Global smooth transition for monochromatic inversion */
 .theme-transition,
 .theme-transition *,
@@ -94,4 +108,3 @@
 .theme-light ::-webkit-scrollbar-thumb {
   background: #000000;
 }
-
