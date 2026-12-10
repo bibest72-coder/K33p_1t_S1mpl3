@@ -144,14 +144,6 @@
   color: #a16207 !important;
 }
 
-.theme-dark .readme-page [class*="cursor-pointer"][class*="decoration-dotted"]:hover {
-  color: #fffbeb !important;
-}
-
-.theme-light .readme-page [class*="cursor-pointer"][class*="decoration-dotted"]:hover {
-  color: #854d0e !important;
-}
-
 /* All documents in light mode: remove yellow fill and border, keeping the text gold. */
 .theme-light [class*="fef9c3"],
 .theme-light [class*="facc15"] {
@@ -166,4 +158,31 @@
 .theme-light [class*="facc15"]:hover {
   background-color: transparent !important;
   color: #854d0e !important;
+}
+
+/* Every clickable yellow marker across all letter/document views is text-only. */
+.readme-page [class*="cursor-pointer"]:is([class*="fef9c3"], [class*="facc15"], [class*="text-[#fef08a]"], [class*="text-[#854d0e]"]) {
+  background: transparent !important;
+  border-color: transparent !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Also override the inline-injected README highlight animation styles. */
+.readme-page .readme-yellow-highlight,
+.readme-page .readme-yellow-highlight.readme-yellow-highlight-visible {
+  background: transparent !important;
+  border-color: transparent !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.theme-dark .readme-page .readme-yellow-highlight,
+.theme-dark .readme-page [class*="cursor-pointer"][class*="decoration-dotted"] {
+  color: #fef08a !important;
+}
+
+.theme-light .readme-page .readme-yellow-highlight,
+.theme-light .readme-page [class*="cursor-pointer"][class*="decoration-dotted"] {
+  color: #a16207 !important;
 }
