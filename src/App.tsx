@@ -3424,13 +3424,8 @@ useEffect(() => {
               
               <p className="pt-8">
                 （千心醬：你知道嗎？每一個章節都能看到不同角色的故事喔！我就是想帶你好好認識一下可愛的 小Lu www (•ˋ _ ˊ•) TA 在{' '}
-                <code
-                  className="readme-command-frame font-bold px-1.5 py-0.5 border mx-0.5 inline-block cursor-pointer hover:opacity-80"
-                  onClick={() => {
-                    setPreviousView('letter_padlock');
-                    setCurrentView('doc_01_205_4');
-                  }}
-                  title="點擊前往 01_205_4"
+               <code
+                  className="font-bold px-1.5 py-0.5 border border-black mx-0.5 inline-block"
                 >
                   01_205_4
                 </code>
