@@ -151,3 +151,19 @@
 .theme-light .readme-page [class*="cursor-pointer"][class*="decoration-dotted"]:hover {
   color: #854d0e !important;
 }
+
+/* All documents in light mode: remove yellow fill and border, keeping the text gold. */
+.theme-light [class*="fef9c3"],
+.theme-light [class*="facc15"] {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  color: #a16207 !important;
+}
+
+.theme-light [class*="fef9c3"]:hover,
+.theme-light [class*="facc15"]:hover {
+  background-color: transparent !important;
+  color: #854d0e !important;
+}
