@@ -1430,14 +1430,18 @@ useEffect(() => {
         }
         .readme-paper { border-color: transparent !important; }
         .readme-letter-content { visibility: hidden; }
-        .readme-yellow-highlight {
-  background-color: transparent;
-  border-color: transparent;
+        /* White mode: yellow text frame */
+.theme-light .readme-yellow-highlight {
+  background-color: #fef9c3 !important;
+  border: 1px solid rgba(250, 204, 21, 0.6) !important;
+  border-radius: 2px !important;
+  padding: 0.08rem 0.25rem !important;
+  color: #854d0e !important;
 }
 
-.readme-yellow-highlight.readme-yellow-highlight-visible {
-  background-color: #fef9c3;
-  border-color: rgba(250, 204, 21, 0.6);
+.theme-light .readme-yellow-highlight.readme-yellow-highlight-visible {
+  background-color: #fef9c3 !important;
+  border: 1px solid rgba(250, 204, 21, 0.6) !important;
 }
         .readme-yellow-highlight {
   background-color: transparent;
