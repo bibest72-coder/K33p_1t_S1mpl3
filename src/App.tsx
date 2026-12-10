@@ -2152,8 +2152,8 @@ useEffect(() => {
 
               <p>此時，<strong><em>Iris</em></strong> 溫和的聲音響起。</p>
 
-  <div className="flex items-start gap-1">
-  <span className={`w-[3ch] shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+ <div className="grid grid-cols-[max-content_minmax(0,1fr)] items-start gap-x-1">
+  <span className={`whitespace-nowrap ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
     {name5}：
   </span>
   <span className="flex-1 min-w-0">
