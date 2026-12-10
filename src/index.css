@@ -171,3 +171,22 @@
   padding-right: 0.25rem !important;
   color: #854d0e !important;
 }
+
+/* Highest-specificity dark-mode override for the README's runtime-injected styles.
+   Keep the typewriter text visible while removing its yellow fill and outline. */
+html body .theme-dark .readme-page span.readme-yellow-highlight,
+html body .theme-dark .readme-page span.readme-yellow-highlight.readme-yellow-highlight-visible {
+  background: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-color: transparent !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: #fef08a !important;
+}
+
+html body .theme-dark .readme-page span.readme-yellow-highlight [data-readme-character] {
+  visibility: visible !important;
+}
