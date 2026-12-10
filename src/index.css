@@ -136,9 +136,9 @@
   color: #fffbeb !important;
 }
 
-/* This selector intentionally outranks the runtime-injected README reset rules. */
-html body.theme-light .readme-page .readme-letter-content span.readme-yellow-highlight,
-html body.theme-light .readme-page .readme-letter-content span.readme-yellow-highlight.readme-yellow-highlight-visible {
+/* README 黃色文字：只在白色模式顯示黃色框 */
+.theme-light .readme-page .readme-letter-content span.readme-yellow-highlight,
+.theme-light .readme-page .readme-letter-content span.readme-yellow-highlight.readme-yellow-highlight-visible {
   background: #fef9c3 !important;
   background-color: #fef9c3 !important;
 
