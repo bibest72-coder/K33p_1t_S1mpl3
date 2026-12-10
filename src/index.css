@@ -127,6 +127,9 @@
   box-shadow: none !important;
 }
 
+/* Apply the light-mode frame to the README highlight from its initial render,
+   so it is reliably present when the typewriter reveals the word on first visit. */
+.theme-light .readme-page .readme-yellow-highlight,
 .theme-light .readme-page .readme-yellow-highlight.readme-yellow-highlight-visible {
   color: #854d0e !important;
   background: #fef9c3 !important;
