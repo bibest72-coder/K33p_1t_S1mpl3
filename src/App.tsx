@@ -3379,6 +3379,73 @@ useEffect(() => {
         </div>
       )}
       
+      {/* VIEW: letter_padlock Letter View */}
+      {currentView === 'letter_padlock' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* 返回按鈕 */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+      
+          {/* Letter 外框 */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* 標題 */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                鎖頭（<em>Padlock</em>）
+              </span>
+            </div>
+      
+            {/* Letter 內容 */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm">
+              <p>鎖頭上刻著：</p>
+      
+             <p className="pt-8 font-bold tracking-wider">
+                48 30_49 48 51_49
+              </p>
+              
+              <p className="pt-8">
+                （千心醬：你知道嗎？每一個章節都能看到不同角色的故事喔！我就是想帶你好好認識一下可愛的 小Lu www (•ˋ _ ˊ•) TA 在{' '}
+                <code
+                  className="readme-command-frame font-bold px-1.5 py-0.5 border mx-0.5 inline-block cursor-pointer hover:opacity-80"
+                  onClick={() => {
+                    setPreviousView('letter_padlock');
+                    setCurrentView('doc_01_205_4');
+                  }}
+                  title="點擊前往 01_205_4"
+                >
+                  01_205_4
+                </code>
+                ）
+              </p>
+            </div>
+      
+            {/* Letter 頁尾 */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
+      
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
         <div 
