@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' |  'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -162,6 +162,12 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
   title: '床頭櫃（Nightstand）',
   view: 'letter_nightstand',
 },
+{
+  id: 'inspect_pa',
+  cmd: 'inspect_pa',
+  title: '鎖頭（Padlock）',
+  view: 'letter_padlock',
+},
 ];
 
 const INTRO_TEXT = "天暗示意\n是時候找地方落腳了...";
@@ -269,6 +275,7 @@ export default function App() {
     else if (currentView === 'letter_notebook') recordLetterUnlock('inspect_no');
     else if (currentView === 'letter_id') recordLetterUnlock('inspect_id');
     else if (currentView === 'letter_nightstand') recordLetterUnlock('inspect_ni');
+    else if (currentView === 'letter_padlock') recordLetterUnlock('inspect_pa');
   }, [currentView]);
 
       const handleBack = () => {
@@ -1082,6 +1089,10 @@ if (saveMessage !== null) {
       } else if (target === 'ni') {
         setPreviousView(currentView);
         setCurrentView('letter_nightstand');
+        setHintMessage(null);
+      } else if (target === 'pa') {
+        setPreviousView(currentView);
+        setCurrentView('letter_padlock');
         setHintMessage(null);
       } else if (target === 'sh') {
         // 成功調查「尸米那誰喔 (Shiminaseo)」
