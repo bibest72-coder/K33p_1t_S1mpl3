@@ -107,17 +107,40 @@
   background: #000000;
 }
 
-/* Dark mode: yellow highlights are plain yellow text, with no box or fill. */
-.theme-dark .readme-page .readme-yellow-highlight,
-.theme-dark .readme-page .readme-yellow-highlight.readme-yellow-highlight-visible,
+/* Keep every README yellow-highlight character synchronized with the typewriter. */
+.readme-page .readme-yellow-highlight,
+.readme-page .readme-yellow-highlight.readme-yellow-highlight-visible {
+  visibility: hidden;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.readme-page .readme-yellow-highlight.readme-yellow-highlight-visible {
+  visibility: visible;
+}
+
+.theme-dark .readme-page .readme-yellow-highlight.readme-yellow-highlight-visible {
+  color: #fef08a !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.theme-light .readme-page .readme-yellow-highlight.readme-yellow-highlight-visible {
+  color: #854d0e !important;
+  background: #fef9c3 !important;
+  border: 1px solid rgba(250, 204, 21, 0.6) !important;
+  padding-left: 0.25rem !important;
+  padding-right: 0.25rem !important;
+}
+
+/* Interactive yellow markers are black-mode text only and light-mode framed text. */
 .theme-dark .readme-page [class*="cursor-pointer"][class*="decoration-dotted"] {
   background: transparent !important;
   background-color: transparent !important;
-  border: 0 none transparent !important;
-  border-width: 0 !important;
-  border-style: none !important;
+  border: 0 !important;
   border-color: transparent !important;
-  outline: none !important;
   box-shadow: none !important;
   padding: 0 !important;
   color: #fef08a !important;
@@ -125,28 +148,9 @@
 
 .theme-dark .readme-page [class*="cursor-pointer"][class*="decoration-dotted"]:hover {
   background: transparent !important;
-  background-color: transparent !important;
-  border: 0 none transparent !important;
   color: #fffbeb !important;
 }
 
-.theme-dark .readme-page [class*="fef9c3"],
-.theme-dark .readme-page [class*="facc15"] {
-  background: transparent !important;
-  background-color: transparent !important;
-  border: 0 none transparent !important;
-  border-width: 0 !important;
-  border-style: none !important;
-  border-color: transparent !important;
-  outline: none !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  color: #fef08a !important;
-}
-
-/* Light mode: yellow highlights keep the pale yellow fill and thin border. */
-.theme-light .readme-page .readme-yellow-highlight,
-.theme-light .readme-page .readme-yellow-highlight.readme-yellow-highlight-visible,
 .theme-light .readme-page [class*="cursor-pointer"][class*="decoration-dotted"] {
   background: #fef9c3 !important;
   background-color: #fef9c3 !important;
@@ -158,8 +162,18 @@
 
 .theme-light .readme-page [class*="cursor-pointer"][class*="decoration-dotted"]:hover {
   background: #fef08a !important;
-  background-color: #fef08a !important;
   color: #854d0e !important;
+}
+
+.theme-dark .readme-page [class*="fef9c3"],
+.theme-dark .readme-page [class*="facc15"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: #fef08a !important;
 }
 
 .theme-light .readme-page [class*="fef9c3"],
@@ -170,23 +184,4 @@
   padding-left: 0.25rem !important;
   padding-right: 0.25rem !important;
   color: #854d0e !important;
-}
-
-/* Highest-specificity dark-mode override for the README's runtime-injected styles.
-   Keep the typewriter text visible while removing its yellow fill and outline. */
-html body .theme-dark .readme-page span.readme-yellow-highlight,
-html body .theme-dark .readme-page span.readme-yellow-highlight.readme-yellow-highlight-visible {
-  background: none !important;
-  background-color: transparent !important;
-  background-image: none !important;
-  border: 0 !important;
-  border-color: transparent !important;
-  outline: 0 !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  color: #fef08a !important;
-}
-
-html body .theme-dark .readme-page span.readme-yellow-highlight [data-readme-character] {
-  visibility: visible !important;
 }
