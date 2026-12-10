@@ -33,18 +33,14 @@
   }
 }
 
-/* Keep speaker labels on one line and let dialogue start beside them. */
-.grid-cols-\\[3ch_minmax\\(0\\,1fr\\)\\] {
-  grid-template-columns: max-content minmax(0, 1fr);
+/* Give speaker labels enough room so wrapped dialogue lines align after the colon. */
+[class~="grid-cols-[3ch_minmax(0,1fr)]"] {
+  grid-template-columns: 4ch minmax(0, 1fr);
 }
 
-.grid-cols-\\[3ch_minmax\\(0\\,1fr\\)\\] > span:first-child,
-.w-\\[3ch\\] {
+[class~="w-[3ch]"] {
+  width: 4ch;
   white-space: nowrap;
-}
-
-.w-\\[3ch\\] {
-  width: max-content;
 }
 
 /* Global smooth transition for monochromatic inversion */
