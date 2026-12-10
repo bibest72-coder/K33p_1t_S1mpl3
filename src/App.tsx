@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_musicsheet'; |  'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_musicsheet' |  'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
