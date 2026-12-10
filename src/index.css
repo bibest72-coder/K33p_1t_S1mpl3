@@ -33,9 +33,30 @@
   }
 }
 
-/* Indent 02_LO_15 narration into the blank gutter used by its dialogue lines. */
-[class~="text-left"]:has(> div strong[title*="inspect_103"]) > p {
+/* 02_LO_15 narration indents into the blank gutter before dialogue. */
+.text-left:has(strong[title*="inspect_103"]) > p {
   padding-left: 4ch;
+}
+
+/* Let each speaker label take the width its customized name needs, so dialogue never overlaps it. */
+.text-left:has(strong[title*="inspect_103"]) > div.flex.items-start > span:first-child,
+.text-left:has(strong[title*="inspect_103"]) > div.grid > span:first-child {
+  width: max-content !important;
+  max-width: 45%;
+  flex: 0 0 max-content;
+  white-space: nowrap;
+  overflow-wrap: anywhere;
+}
+
+.text-left:has(strong[title*="inspect_103"]) > div.flex.items-start > span:nth-child(2),
+.text-left:has(strong[title*="inspect_103"]) > div.grid > span:nth-child(2) {
+  flex: 1 1 0%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.text-left:has(strong[title*="inspect_103"]) > div.grid {
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
 }
 
 /* Global smooth transition for monochromatic inversion */
