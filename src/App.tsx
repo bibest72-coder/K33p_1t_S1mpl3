@@ -3155,6 +3155,26 @@ useEffect(() => {
               <p>
                 不過……沒關係啦！今年只要在這裡乖乖等他們來接我，就一定能補辦了對吧？
               </p>
+
+              <p className="pt-4">
+                （
+                <span
+                  className={`inline-block font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name7}
+                </span>
+                ：偷偷告訴你，食堂裡現在只有 4 個人喔……至於{' '}
+                <span
+                  className={`inline-block font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                嘛，他正在忙呢 (^◕.◕^)）
+              </p>
             </div>
         
               <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
