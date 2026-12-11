@@ -3560,7 +3560,11 @@ useEffect(() => {
       
               {/* 旁白 7 */}
               <p className="pl-4 sm:pl-6 opacity-90">
-                不久之後，其他人也陸續散去。
+                不久之後，其他人也陸續回到自己的房間。
+              </p>
+               {/* 旁白 8 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                (除了 Iris... 她去哪裡了呢？)
               </p>
       
              {/* 對話 19 (僅框起 name 6 苡萱醬) */}
