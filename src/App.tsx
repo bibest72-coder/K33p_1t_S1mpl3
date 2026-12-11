@@ -2916,7 +2916,7 @@ useEffect(() => {
         </div>
       )}
 
-       {/* VIEW: 03_TR_4 Story Document View */}
+       {/* VIEW: 04_2H_125 Story Document View */}
       {currentView === 'doc_04_2h_125' && (
             <div
               className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
@@ -3078,6 +3078,308 @@ useEffect(() => {
               </div>
             </div>
           )}
+
+      {/* VIEW: 05_CA_1345 Story Document View */}
+            {currentView === 'doc_05_ca_1345' && (
+        <div 
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Minimalist Return Button */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+      
+          {/* Letter Envelope Box (與 README 相同外觀的信件框) */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* Top Postage / Stamp Accent */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">05_CA_1345</span>
+            </div>
+      
+            {/* Letter Content Area */}
+            <div className="min-h-[220px] sm:min-h-[280px] font-mono leading-relaxed text-xs sm:text-sm space-y-3.5">
+              {/* 旁白 1 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                看見<strong className="font-bold italic">伊里斯</strong>和<strong className="font-bold italic">瑪拉</strong>走進<strong className="font-bold italic">食堂（Cafeteria）</strong>，<strong className="font-bold italic">Lumi</strong> 立刻熱情地迎上前招呼，而坐在一旁的 <strong className="font-bold italic">Eve</strong> 則是一副對什麼都提不起勁的模樣。
+              </p>
+      
+              {/* 對話 1 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「哈囉~ <strong className="font-bold italic">Iris</strong> 女士！我跟 <strong className="font-bold italic">Eve</strong> 一早就到啦！」
+                </span>
+              </div>
+      
+              {/* 對話 2 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「今天的晚餐看起來超好吃呢！ㄟ…這位是？」
+                </span>
+              </div>
+      
+              {/* 對話 3 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「她叫 <strong className="font-bold italic">Mara</strong> ，是剛剛才到的旅客。」
+                </span>
+              </div>
+      
+              {/* 對話 4 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「喔喔！我好久沒有跟這麼多人一起吃飯了。」
+                </span>
+              </div>
+      
+              {/* 對話 5 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「怎麼說？你平常沒朋友？」
+                </span>
+              </div>
+      
+              {/* 旁白 2 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                <strong className="font-bold italic">艾許</strong>冷笑了一聲。
+              </p>
+      
+              {/* 對話 6 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「在家的時候，我都一個人……」
+                </span>
+              </div>
+      
+              {/* 對話 7 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「答非所問……」
+                </span>
+              </div>
+      
+              {/* 對話 8 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「一個人？為什麼？」
+                </span>
+              </div>
+      
+              {/* 對話 9 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「我不知道。爸爸媽媽都不會回來，只會給我錢，讓我可以買東西。」
+                </span>
+              </div>
+      
+              {/* 對話 10 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「這樣啊……」
+                </span>
+              </div>
+      
+              {/* 旁白 3 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                食堂內陷入短暫的沉默。
+              </p>
+      
+              {/* 對話 11 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「哎呀～！忘掉我說的吧！我講了那麼多自己的事，你們要不要也分享一下？」
+                </span>
+              </div>
+      
+              {/* 旁白 4 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                空氣中又是一陣沉默。
+              </p>
+      
+              {/* 對話 12 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「要不你來說吧，<strong className="font-bold italic">瑪拉</strong>？你剛剛一句話都沒說。」
+                </span>
+              </div>
+      
+              {/* 對話 13 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「我不記得任何來到這裡以前的事。」
+                </span>
+              </div>
+      
+              {/* 對話 14 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「太扯了吧。不想說就不想說，何必撒謊？」
+                </span>
+              </div>
+      
+              {/* 對話 15 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「我沒有……」
+                </span>
+              </div>
+      
+              {/* 對話 16 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「換個話題吧！我平常喜歡畫畫。你們呢？」
+                </span>
+              </div>
+      
+              {/* 對話 17 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「我喜歡自己做音樂。」
+                </span>
+              </div>
+      
+              {/* 對話 18 */}
+              <div className="pt-1 flex items-start gap-1">
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  「哦！那也太厲害了！」
+                </span>
+              </div>
+      
+              {/* 旁白 5 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                接下來的時間裡，<strong className="font-bold italic">盧米</strong>分享了許多這三週在旅店內發生的大小趣事，<strong className="font-bold italic">伊芙</strong>在旁不時吐槽，而<strong className="font-bold italic">伊里斯</strong>則始終留意著在場每個人的狀況。
+              </p>
+      
+              {/* 旁白 6 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                晚餐結束後，<strong className="font-bold italic">瑪拉</strong>沒有留下來閒聊，便起身離開食堂，回到了自己的房間。
+              </p>
+      
+              {/* 旁白 7 */}
+              <p className="pl-4 sm:pl-6 opacity-90">
+                不久之後，其他人也陸續散去。
+              </p>
+      
+              {/* 提示框 */}
+              <div
+                className={`mt-6 p-3.5 sm:p-4 border-2 ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-start gap-1">
+                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                    {name6}
+                  </span>
+                  <span className="shrink-0">：</span>
+                  <span className="flex-1 min-w-0">
+                    你知道 <code className="font-bold">name</code> 也可以用來取編號腳色的名字嗎？ 例如：{' '}
+                    <span
+                      className={`inline-block px-2 py-0.5 mx-1 border-2 font-bold ${
+                        isDark ? 'border-white' : 'border-black'
+                      }`}
+                    >
+                      name 6 苡萱醬
+                    </span>{' '}
+                    (❁´◡`❁)
+                  </span>
+                </div>
+              </div>
+            </div>
+      
+            {/* Bottom Letter Footer / Divider */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
