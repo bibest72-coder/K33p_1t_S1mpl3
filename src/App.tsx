@@ -3608,7 +3608,19 @@ useEffect(() => {
                 </div>
           
                 <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm">
-                  {/* 琴譜內容將在此加入 */}
+                  const musicSheetPages = [1, 2];
+                    <div className="music-sheet-content">
+                      {musicSheetPages.map((page) => (
+                        <img
+                          key={page}
+                          src={`/assets/music-sheet/images/${
+                            isDarkMode ? `white${page}` : `black${page}`
+                          }.png`}
+                          alt={`樂譜第 ${page} 頁`}
+                          className="music-sheet-page"
+                        />
+                      ))}
+                    </div>
                 </div>
           
                 <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
