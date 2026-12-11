@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_musicsheet' |  'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_musicsheet' |  'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -113,6 +113,12 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     cmd: '04_CA_34',
     title: '04_CA_34',
     view: 'doc_04_ca_34',
+  },
+   {
+    id: '05_ca_1345',
+    cmd: '05_CA_1345',
+    title: '05_CA_1345',
+    view: 'doc_05_ca_1345',
   },
   {
     id: 'help_67',
@@ -273,6 +279,7 @@ export default function App() {
     else if (currentView === 'doc_03_tr_4') recordLetterUnlock('03_tr_4');
     else if (currentView === 'doc_04_2h_125') recordLetterUnlock('04_2h_125');
     else if (currentView === 'doc_04_ca_34') recordLetterUnlock('04_ca_34');
+    else if (currentView === 'doc_05_ca_1345') recordLetterUnlock('05_ca_1345');
     else if (currentView === 'doc_help_67') recordLetterUnlock('help_67');
     else if (currentView === 'letter_ridge_lodge') recordLetterUnlock('inspect_ri');
     else if (currentView === 'letter_promise_date') recordLetterUnlock('inspect_pr');
@@ -1049,6 +1056,11 @@ if (saveMessage !== null) {
       // 劇情文件指令：導向 04_ca_34 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_04_ca_34');
+      setHintMessage(null);
+    } else if (cmd === '05_ca_1345') {
+      // 劇情文件指令：導向 05_ca_1345 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_05_ca_1345');
       setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
