@@ -3347,29 +3347,26 @@ useEffect(() => {
                 不久之後，其他人也陸續散去。
               </p>
       
-              {/* 提示框 */}
-              <div
-                className={`mt-6 p-3.5 sm:p-4 border-2 ${
-                  isDark ? 'border-white bg-black' : 'border-black bg-white'
-                }`}
-              >
-                <div className="flex items-start gap-1">
-                  <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                    {name6}
-                  </span>
-                  <span className="shrink-0">：</span>
-                  <span className="flex-1 min-w-0">
-                    你知道 <code className="font-bold">name</code> 也可以用來取編號腳色的名字嗎？ 例如：{' '}
-                    <span
-                      className={`inline-block px-2 py-0.5 mx-1 border-2 font-bold ${
-                        isDark ? 'border-white' : 'border-black'
-                      }`}
-                    >
-                      name 6 苡萱醬
-                    </span>{' '}
-                    (❁´◡`❁)
-                  </span>
-                </div>
+             {/* 對話 19 (僅框起 name 6 苡萱醬) */}
+              <div className="pt-4 flex items-start gap-1">
+                <span className="shrink-0">（</span>
+                <span className={`shrink-0 font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name6}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="flex-1 min-w-0">
+                  你知道 <strong className="font-bold italic">name</strong> 也可以用來取編號腳色的名字嗎？ 例如：{' '}
+                  <span
+                    className={`inline-block px-2 py-0.5 mx-1 border-2 font-bold tracking-wider ${
+                      isDark
+                        ? 'border-white bg-white text-black'
+                        : 'border-black bg-black text-white'
+                    }`}
+                  >
+                    name 6 苡萱醬
+                  </span>{' '}
+                  (❁´◡`❁)）
+                </span>
               </div>
             </div>
       
