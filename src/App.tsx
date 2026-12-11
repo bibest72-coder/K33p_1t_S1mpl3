@@ -9,7 +9,7 @@ interface LetterCatalogItem {
   id: string;
   cmd: string;
   title: string;
-  view: ViewMode;]
+  view: ViewMode;
 }
 
 interface GameSnapshot {
