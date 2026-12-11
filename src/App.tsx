@@ -121,10 +121,10 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     view: 'doc_05_ca_1345',
   },
    {
-    id: '05_103_2',
-    cmd: '05_103_2',
-    title: '05_103_2',
-    view: 'doc_05_103_2',
+    id: '05_301_2',
+    cmd: '05_301_2',
+    title: '05_301_2',
+    view: 'doc_05_301_2',
   },
    {
     id: '06_103_1',
@@ -396,7 +396,7 @@ export default function App() {
     else if (currentView === 'doc_06_to_5') recordLetterUnlock('06_to_5');
     else if (currentView === 'doc_07_103_1') recordLetterUnlock('07_103_1');
     else if (currentView === 'doc_07_102_235') recordLetterUnlock('07_102_235');
-    else if (currentView === 'doc_07_205_1') recordLetterUnlock('07_205_4');
+    else if (currentView === 'doc_07_205_4') recordLetterUnlock('07_205_4');
     else if (currentView === 'doc_08_103_1') recordLetterUnlock('08_103_1');
     else if (currentView === 'doc_08_102_25') recordLetterUnlock('08_102_25');
     else if (currentView === 'doc_08_lo_3') recordLetterUnlock('08_lo_3');
@@ -1188,7 +1188,7 @@ if (saveMessage !== null) {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_05_ca_1345');
       setHintMessage(null);
-     } else if (cmd === '05_ca_1345') {
+     } else if (cmd === '05_301_2') {
       // 劇情文件指令：導向 05_301_2 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_05_301_2');
@@ -1256,7 +1256,7 @@ if (saveMessage !== null) {
     } else if (cmd === '09_103_1') {
       // 劇情文件指令：導向 09_103_1 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_96_103_1');
+      setCurrentView('doc_09_103_1');
       setHintMessage(null);
      } else if (cmd === '09_301_2') {
       // 劇情文件指令：導向 09_301_2 劇情頁面
@@ -1266,7 +1266,7 @@ if (saveMessage !== null) {
      } else if (cmd === '09_204_3') {
       // 劇情文件指令：導向 09_204_3 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_96_204_3');
+      setCurrentView('doc_09_204_3');
       setHintMessage(null);
      } else if (cmd === '09_205_4') {
       // 劇情文件指令：導向 09_205_4 劇情頁面
@@ -1276,7 +1276,7 @@ if (saveMessage !== null) {
      } else if (cmd === '09_102_5') {
       // 劇情文件指令：導向 09_102_5 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_96_102_5');
+      setCurrentView('doc_09_102_5');
       setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
