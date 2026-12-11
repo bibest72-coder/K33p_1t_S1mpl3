@@ -3610,16 +3610,16 @@ useEffect(() => {
           
                 <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm">
                   <div className="music-sheet-content">
-                          {musicSheetPages.map((page) => (
+                          {[1, 2].map((page) => (
                             <img
                               key={page}
-                              src={`/assets/music-sheet/images/${
+                              src={`${import.meta.env.BASE_URL}assets/music-sheet/images/${
                                 isDark ? `white${page}` : `black${page}`
                               }.png`}
-                          alt={`樂譜第 ${page} 頁`}
-                          className="music-sheet-page"
-                        />
-                      ))}
+                              alt={`樂譜第 ${page} 頁`}
+                              className="music-sheet-page"
+                            />
+                          ))}
                     </div>
                 </div>
           
