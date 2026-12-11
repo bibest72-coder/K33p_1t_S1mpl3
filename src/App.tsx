@@ -3357,12 +3357,10 @@ useEffect(() => {
                 <span className="flex-1 min-w-0">
                   你知道 <strong className="font-bold italic">name</strong> 也可以用來取編號腳色的名字嗎？ 例如：{' '}
                   <span
-                    className={`inline-block px-2 py-0.5 mx-1 border-2 font-bold tracking-wider ${
-                      isDark
-                        ? 'border-white bg-white text-black'
-                        : 'border-black bg-black text-white'
-                    }`}
-                  >
+                        className={`inline-block px-2 py-0.5 mx-1 border-2 font-bold ${
+                          isDark ? 'border-white' : 'border-black'
+                        }`}
+                      >
                     name 6 苡萱醬
                   </span>{' '}
                   (❁´◡`❁)）
