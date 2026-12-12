@@ -4902,7 +4902,100 @@ useEffect(() => {
                 </div>
               </div>
             )}
-            
+
+      {/* VIEW: 08_103_1 Story Document View */}
+        {currentView === 'doc_08_103_1' && (
+          <div
+            className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="w-full flex justify-start mb-4">
+              <button
+                type="button"
+                onClick={handleBack}
+                className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                  isDark
+                    ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                    : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                }`}
+                title="返回 (Esc)"
+              >
+                [ ◄ 返回 ]
+              </button>
+            </div>
+  
+            <div
+              className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                isDark ? 'border-white bg-black' : 'border-black bg-white'
+              }`}
+            >
+              <div className="flex items-center justify-between border-b pb-4 mb-6">
+                <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                  08_103_1
+                </span>
+              </div>
+  
+              <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                <p className="pl-6 sm:pl-7">
+                  <strong className="font-bold italic">瑪拉</strong>很快就找到了播著音樂的間房。
+                </p>
+  
+                <p className="pl-6 sm:pl-7">
+                  房間裡有許多設計草圖、{' '}
+                  <strong
+                    onClick={() => processCommand('inspect_ly')}
+                    className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                      isDark
+                        ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                        : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                    }`}
+                    title="可調查物件：點擊或輸入 inspect_ly"
+                  >
+                    歌詞（Lyrics）
+                  </strong>
+                  、{' '}
+                  <strong
+                    onClick={() => processCommand('inspect_le')}
+                    className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                      isDark
+                        ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                        : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                    }`}
+                    title="可調查物件：點擊或輸入 inspect_le"
+                  >
+                    信件（Letter）
+                  </strong>{' '}
+                  ，以及一張完整的{' '}
+                  <strong
+                    onClick={() => processCommand('inspect_ma')}
+                    className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                      isDark
+                        ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                        : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                    }`}
+                    title="可調查物件：點擊或輸入 inspect_ma"
+                  >
+                    旅店平面圖（Map）
+                  </strong>{' '}
+                  。
+                </p>
+  
+                <p className="pl-6 sm:pl-7">
+                  設計圖上有許多奇怪的標記，但是好像並沒有對 <strong className="font-bold italic">頂樓(Top)</strong> 做設計.....
+                </p>
+  
+                <p className="pl-6 sm:pl-7">
+                  不過，旅店平面圖裡倒有一處顯得十分可疑，於是 <strong className="font-bold italic">Mara</strong> 決定前去一探究竟。
+                </p>
+              </div>
+  
+              <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                <span>END OF LETTER</span>
+              </div>
+            </div>
+          </div>
+        )}
+      
       {/* VIEW: 08_102_25 Story Document View */}
       {currentView === 'doc_08_102_25' && (
             <div
