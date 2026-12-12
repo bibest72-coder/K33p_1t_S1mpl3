@@ -2431,8 +2431,9 @@ useEffect(() => {
 
  <div className="grid grid-cols-[max-content_minmax(0,1fr)] items-start gap-x-1">
   <span className={`whitespace-nowrap ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name5}：
+    {name5}
   </span>
+  <span className="shrink-0">：</span>
   <span className="flex-1 min-w-0">
     「外面的雨太大了，客人快請進吧。」
   </span>
@@ -2443,16 +2444,18 @@ useEffect(() => {
 
              <div className="flex items-start gap-1">
   <span className={`w-[3ch] shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name1}：
+    {name1}
   </span>
+  <span className="shrink-0">：</span>
   <span className="flex-1 min-w-0">
     「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
   </span>
 </div>
             <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
   <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name5}：
+    {name5}
   </span>
+  <span className="shrink-0">：</span>
   <span className="min-w-0">「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong>。」</span>
 </div>
 
@@ -2460,8 +2463,9 @@ useEffect(() => {
 
              <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
   <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name5}：
+    {name5}
   </span>
+  <span className="shrink-0">：</span>
   <span className="min-w-0">
     「這是 <strong
       onClick={() => {
@@ -2483,8 +2487,9 @@ useEffect(() => {
 
              <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
   <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name5}：
+    {name5}
   </span>
+  <span className="shrink-0">：</span>
   <span className="min-w-0">
                   「<strong><em>旅店</em></strong> 現在其實已經打烊了，況且出門在外總有不便，助人為樂是應該的，你就安心住下吧，不收你的費用。」
                 </span>
@@ -2492,8 +2497,9 @@ useEffect(() => {
 
               <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
   <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name1}：
+    {name1}
   </span>
+                <span className="shrink-0">：</span>
                 <span className="flex-1 min-w-0">「真的萬分感謝您，<strong>里斯女士</strong>！等雨停之後我一定……」</span>
               </div>
 
@@ -2501,8 +2507,9 @@ useEffect(() => {
 
               <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
   <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name5}：
+    {name5}
   </span>
+  <span className="shrink-0">：</span>
   <span className="min-w-0">
                   「<strong>瑪拉小姐</strong>，不必客氣。看來你折騰了一路也累了，想必還沒吃晚餐吧？旅店的其他客人也都還沒用餐呢。晚上七點時，歡迎你來<strong>食堂（<em>Cafeteria</em>）</strong> 和我們一起用餐。」
                 </span>
@@ -2510,8 +2517,9 @@ useEffect(() => {
 
              <div className="grid grid-cols-[3ch_minmax(0,1fr)] gap-1">
   <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-    {name1}：
+    {name1}
   </span>
+               <span className="shrink-0">：</span>
                 <span className="flex-1 min-w-0">「好的，<strong>里斯女士</strong>。」</span>
               </div>
 
@@ -2829,8 +2837,9 @@ useEffect(() => {
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
-                  {name1}：
+                  {name1}
                 </span>
+                <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
                   「這是誰的……為什麼這些東西會在這裡...。<strong className="font-bold italic">Iris</strong> 知道嗎？還是這間旅館有鬼？」
                 </span>
@@ -2919,8 +2928,9 @@ useEffect(() => {
                             isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                           }`}
                         >
-                          {name2}：
+                          {name2}
                         </span>
+                        <span className="shrink-0">：</span>
                         <span className="min-w-0 flex-1">
                           「我的鑰匙呢？奇怪⋯⋯明明就放在口袋裡的⋯⋯」
                         </span>
@@ -2932,8 +2942,9 @@ useEffect(() => {
                             isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                           }`}
                         >
-                          {name2}：
+                          {name2}
                         </span>
+                        <span className="shrink-0">：</span>
                         <span className="min-w-0 flex-1">
                           「該死！到底掉到哪裡了？！」
                         </span>
@@ -3018,8 +3029,9 @@ useEffect(() => {
                       isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                     }`}
                   >
-                    {name3}：
+                    {name3}
                   </span>
+                  <span className="shrink-0">：</span>
                   <span className="min-w-0 flex-1">「請進。」</span>
                 </div>
         
@@ -3029,8 +3041,9 @@ useEffect(() => {
                       isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                     }`}
                   >
-                    {name5}：
+                    {name5}
                   </span>
+                  <span className="shrink-0">：</span>
                   <span className="min-w-0 flex-1">
                     「晚安，<strong className="font-bold italic">Eve</strong>，設計得如何了？」
                   </span>
@@ -3042,8 +3055,9 @@ useEffect(() => {
                       isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                     }`}
                   >
-                    {name3}：
+                    {name3}
                   </span>
+                  <span className="shrink-0">：</span>
                   <span className="min-w-0 flex-1">「...還可以...」</span>
                 </div>
         
@@ -3057,8 +3071,9 @@ useEffect(() => {
                       isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                     }`}
                   >
-                    {name3}：
+                    {name3}
                   </span>
+                  <span className="shrink-0">：</span>
                   <span className="min-w-0 flex-1">
                     「<strong className="font-bold italic">Iris</strong> 啊……你也是真可憐，年紀輕輕就長期守著這個破地方，你不打算賣掉嗎？」
                   </span>
@@ -3070,8 +3085,9 @@ useEffect(() => {
                       isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                     }`}
                   >
-                    {name5}：
+                    {name5}
                   </span>
+                  <span className="shrink-0">：</span>
                   <span className="min-w-0 flex-1">
                     「<strong className="font-bold italic">Eve</strong> 女士見笑了，這是父母留下的事業，我並沒有這個打算。對了，我是來通知你，晚上 7 點在 <strong className="font-bold"><em>食堂（Cafeteria）</em></strong> 用餐。」
                   </span>
@@ -3083,8 +3099,9 @@ useEffect(() => {
                       isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                     }`}
                   >
-                    {name3}：
+                    {name3}
                   </span>
+                  <span className="shrink-0">：</span>
                   <span className="min-w-0 flex-1">「我知道了。」</span>
                 </div>
         
@@ -3199,8 +3216,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name2}：
+                      {name2}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「走路不看路，到底在做甚麼？」
                     </span>
@@ -3212,8 +3230,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name1}：
+                      {name1}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">「我-」</span>
                   </div>
           
@@ -3223,8 +3242,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name2}：
+                      {name2}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">「夠了，閉嘴，下次注意。」</span>
                   </div>
           
@@ -3247,8 +3267,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name5}：
+                      {name5}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「<strong className="font-bold italic">艾許</strong>最近的狀況不太好，你別放在心上。」
                     </span>
@@ -3260,8 +3281,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name1}：
+                      {name1}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">「妳好像很了解她。」</span>
                   </div>
           
@@ -3271,8 +3293,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name5}：
+                      {name5}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「畢竟她也住了一段時間。」
                     </span>
@@ -3356,8 +3379,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name4}：
+                      {name4}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「哈囉，衣服女士！你也來覓食的嗎？」
                     </span>
@@ -3369,8 +3393,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name3}：
+                      {name3}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「別把所有人都想得跟你一樣，<strong className="font-bold italic">小盧</strong>」
                     </span>
@@ -3382,8 +3407,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name3}：
+                      {name3}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「 是 <strong className="font-bold italic">Iris</strong> 剛剛跟我說要吃晚餐了。」
                     </span>
@@ -3395,8 +3421,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name4}：
+                      {name4}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「原來如此！」
                     </span>
@@ -3408,8 +3435,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name3}：
+                      {name3}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「今天吃什麼？」
                     </span>
@@ -3421,8 +3449,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name4}：
+                      {name4}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「吃火鍋！我剛剛在桌上看到了，看起來超好吃的。」
                     </span>
@@ -3434,8 +3463,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name3}：
+                      {name3}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「一般般吧……我們等一下其他人吧」
                     </span>
@@ -3447,8 +3477,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name4}：
+                      {name4}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「好的，衣服女士」
                     </span>
@@ -3460,8 +3491,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name3}：
+                      {name3}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「懶得糾正你了……」
                     </span>
@@ -3846,8 +3878,9 @@ useEffect(() => {
                               isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                             }`}
                           >
-                            {name2}：
+                            {name2}
                           </span>
+                          <span className="shrink-0">：</span>
                           <span className="min-w-0 flex-1">
                             「該死……他們全部都該死……」
                           </span>
@@ -3916,8 +3949,9 @@ useEffect(() => {
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
-                  {name1}：
+                  {name1}
                 </span>
+                <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
                   「我還在旅館……但是，這不是我？這是誰的身體……？」
                 </span>
@@ -3933,8 +3967,9 @@ useEffect(() => {
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
-                  {name5}：
+                  {name5}
                 </span>
+                <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
                   「歡迎光臨，有什麼需要幫助的嗎？」
                 </span>
@@ -3950,8 +3985,9 @@ useEffect(() => {
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
-                  {name1}：
+                  {name1}
                 </span>
+                <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
                   「我是來入住的。」
                 </span>
@@ -3963,8 +3999,9 @@ useEffect(() => {
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
-                  {name5}：
+                  {name5}
                 </span>
+                <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
                   「好的，請稍等，我先幫你辦理入住。」
                 </span>
@@ -3980,8 +4017,9 @@ useEffect(() => {
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
-                  {name5}：
+                  {name5}
                 </span>
+                <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
                   「這是 <strong className="font-bold italic">301 房間</strong> 的鑰匙，裡面有乾淨的衣服可以更換哦。對了，晚間七點會在二樓 <strong className="font-bold italic">食堂（Cafeteria）</strong>用晚餐，客人到時候可以過來，是本店免費提供的。」
                 </span>
@@ -3993,8 +4031,9 @@ useEffect(() => {
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
-                  {name1}：
+                  {name1}
                 </span>
+                <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
                   「好的，謝謝。」
                 </span>
@@ -4278,8 +4317,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name1}：
+                      {name1}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「……」
                     </span>
@@ -4307,8 +4347,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name1}：
+                      {name1}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「<strong className="font-bold italic">艾許</strong>還是小孩？不會吧……好吧，難怪他那麼……叛逆。」
                     </span>
@@ -4324,8 +4365,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name1}：
+                      {name1}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「走路不看路，到底在做什麼？」
                     </span>
@@ -4343,8 +4385,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      某人：
+                      某人
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「我——」
                     </span>
@@ -4356,8 +4399,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name1}：
+                      {name1}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「夠了，閉嘴，下次注意。」
                     </span>
@@ -4373,8 +4417,9 @@ useEffect(() => {
                         isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                       }`}
                     >
-                      {name1}：
+                      {name1}
                     </span>
+                    <span className="shrink-0">：</span>
                     <span className="min-w-0 flex-1">
                       「這到底是怎麼回事……」
                     </span>
