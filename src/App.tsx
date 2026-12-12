@@ -3896,7 +3896,7 @@ useEffect(() => {
               </p>
 
               <p className="pl-6 sm:pl-7">
-                在夢裡，她發現自己正站在旅館的大廳中央。她低頭看著自己的雙手，卻感到一陣強烈的違和感。
+                在夢裡，她發現自己正站在旅館的<strong className="font-bold italic">大廳（Lobby）</strong>中央。她低頭看著自己的雙手，卻感到一陣強烈的違和感。
               </p>
 
               <div className="flex items-start">
