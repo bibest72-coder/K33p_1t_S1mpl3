@@ -3295,6 +3295,180 @@ useEffect(() => {
             </div>
           )}
 
+      {/* VIEW: 04_CA_34 Story Document View */}
+      {currentView === 'doc_04_ca_34' && (
+            <div
+              className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="w-full flex justify-start mb-4">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                    isDark
+                      ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                      : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                  }`}
+                  title="返回 (Esc)"
+                >
+                  [ ◄ 返回 ]
+                </button>
+              </div>
+    
+              <div
+                className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-center justify-between border-b pb-4 mb-6">
+                  <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                    04_CA_34
+                  </span>
+                </div>
+    
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name4}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「哈囉，衣服女士！你也來覓食的嗎？」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「別把所有人都想得跟你一樣，<strong className="font-bold italic">小路</strong>」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「 是 <strong className="font-bold italic">Iris</strong> 剛剛跟我說要吃晚餐了。」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name4}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「原來如此！」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「今天吃什麼？」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name4}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「吃火鍋！我剛剛在桌上看到了，看起來超好吃的。」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「一般般吧……我們等一下其他人吧」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name4}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「好的，衣服女士」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「懶得糾正你了……」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">伊芙</strong>不再理會，只是默默地找了把椅子，在{' '}
+                    <strong
+                      onClick={() => processCommand('inspect_di')}
+                      className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                        isDark
+                          ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                          : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                      }`}
+                      title="可調查物件：點擊或輸入 inspect_di"
+                    >
+                      餐桌（<em>Dining Table</em>）
+                    </strong>{' '}
+                    旁坐下。
+                  </p>
+                </div>
+    
+                <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                  <span>END OF LETTER</span>
+                </div>
+              </div>
+            </div>
+          )}
+
       {/* VIEW: 05_CA_1345 Story Document View */}
             {currentView === 'doc_05_ca_1345' && (
         <div 
