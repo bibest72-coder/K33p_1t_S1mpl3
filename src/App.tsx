@@ -4705,6 +4705,116 @@ useEffect(() => {
             </div>
           )}
 
+      {/* VIEW: 07_205_4 Story Document View */}
+      {currentView === 'doc_07_205_4' && (
+              <div
+                className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <div className="w-full flex justify-start mb-4">
+                  <button
+                    type="button"
+                    onClick={handleBack}
+                    className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                      isDark
+                        ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                        : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                    }`}
+                    title="返回 (Esc)"
+                  >
+                    [ ◄ 返回 ]
+                  </button>
+                </div>
+      
+                <div
+                  className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                    isDark ? 'border-white bg-black' : 'border-black bg-white'
+                  }`}
+                >
+                  <div className="flex items-center justify-between border-b pb-4 mb-6">
+                    <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                      07_205_4
+                    </span>
+                  </div>
+      
+                  <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                    <p className="pl-6 sm:pl-7">
+                      窗外的暴雨用力拍打在 <strong className="font-bold italic">205 號房</strong> 的玻璃上，卻絲毫無法吵醒早已熟睡的<strong className="font-bold italic">盧咪</strong>。
+                    </p>
+      
+                    <p className="pl-6 sm:pl-7">
+                      在 <strong className="font-bold italic">Lumi</strong> 的夢裡，她正在星空中快樂地飛翔，時不時會漂來一些彩色雲朵、<strong className="font-bold italic">Iris</strong> 女士、同學、父母，還有....一個{' '}
+                      <strong
+                        onClick={() => processCommand('inspect_co')}
+                        className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                          isDark
+                            ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                            : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                        }`}
+                        title="可調查物件：點擊或輸入 inspect_co"
+                      >
+                        保險箱（<em className="font-bold italic">Coffer</em>）
+                      </strong>
+                    </p>
+      
+                    <div className="flex items-start">
+                      <span
+                        className={`shrink-0 whitespace-nowrap font-bold ${
+                          isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                        }`}
+                      >
+                        {name4}
+                      </span>
+                      <span className="shrink-0 font-bold">：</span>
+                      <span className="min-w-0 flex-1">
+                        「嗯？這是什麼？」
+                      </span>
+                    </div>
+      
+                    <p className="pl-6 sm:pl-7">
+                      <strong className="font-bold italic">盧米</strong>試著開了開，但沒成功。
+                    </p>
+      
+                    <p className="pl-6 sm:pl-7">
+                      保險箱的螢幕亮著，上面只有一排空白的格子。
+                    </p>
+      
+                    <div className="flex items-start">
+                      <span
+                        className={`shrink-0 whitespace-nowrap font-bold ${
+                          isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                        }`}
+                      >
+                        {name4}
+                      </span>
+                      <span className="shrink-0 font-bold">：</span>
+                      <span className="min-w-0 flex-1">
+                        「這個格式……是日期？還是時間？不對，兩個都有。」
+                      </span>
+                    </div>
+      
+                    <div className="flex items-start">
+                      <span
+                        className={`shrink-0 whitespace-nowrap font-bold ${
+                          isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                        }`}
+                      >
+                        {name4}
+                      </span>
+                      <span className="shrink-0 font-bold">：</span>
+                      <span className="min-w-0 flex-1">
+                        「好像在哪裡看過一串數字，只是……不長這樣。」
+                      </span>
+                    </div>
+                  </div>
+      
+                  <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                    <span>END OF LETTER</span>
+                  </div>
+                </div>
+              </div>
+            )}
+            
       {/* VIEW: 08_102_25 Story Document View */}
       {currentView === 'doc_08_102_25' && (
             <div
