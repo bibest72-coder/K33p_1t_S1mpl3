@@ -6185,10 +6185,7 @@ useEffect(() => {
                 </div>
     
                 <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-                  <p className="pl-6 sm:pl-7">
-                    歌詞
-                  </p>
-    
+                 
                   <p className="pl-6 sm:pl-7">
                     <strong className="font-bold italic">[Verse1]</strong>
                     <br />
