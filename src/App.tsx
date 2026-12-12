@@ -6269,7 +6269,18 @@ useEffect(() => {
 
             {/* Map Content */}
             <div className="min-h-[220px] sm:min-h-[280px] w-full flex flex-col items-center justify-center font-mono text-xs sm:text-sm">
-              {/* 內容留空，晚點放入地圖圖片或文字 */}
+              <div className="min-h-[220px] sm:min-h-[280px] w-full flex flex-col items-center font-mono text-xs sm:text-sm">
+                  {[1, 2, 3].map((page) => (
+                    <img
+                      key={page}
+                      src={`${import.meta.env.BASE_URL}assets/map/${
+                        isDark ? `white_map${page}` : `black_map${page}`
+                      }.png`}
+                      alt={`旅店平面圖第 ${page} 張`}
+                      className="block h-auto max-w-full"
+                    />
+                  ))}
+                </div>
             </div>
 
             {/* Bottom Footer */}
