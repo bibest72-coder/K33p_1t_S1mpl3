@@ -1453,7 +1453,7 @@ if (saveMessage !== null) {
         setPreviousView(currentView);
         setCurrentView('letter_letter');
         setHintMessage(null);
-      } else if (target === 'co') {
+      } else if (target === 'ma') {
         setPreviousView(currentView);
         setCurrentView('letter_map');
         setHintMessage(null);
