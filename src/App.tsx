@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_301_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_301_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -300,6 +300,12 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
   title: '學生證（Student ID）',
   view: 'letter_student_id',
 },
+{
+  id: 'inspect_co',
+  cmd: 'inspect_co',
+  title: '保險箱（Coffer）',
+  view: 'letter_coffer',
+},
 ];
 
 const INTRO_TEXT = "天暗示意\n是時候找地方落腳了...";
@@ -430,6 +436,7 @@ export default function App() {
     else if (currentView === 'letter_dining_table') recordLetterUnlock('inspect_di');
     else if (currentView === 'letter_musicsheet') recordLetterUnlock('inspect_mu');
     else if (currentView === 'letter_student_id') recordLetterUnlock('inspect_st');
+    else if (currentView === 'letter_coffer') recordLetterUnlock('inspect_co');
   }, [currentView]);
 
       const handleBack = () => {
@@ -5762,6 +5769,54 @@ useEffect(() => {
                   </div>
                 </div>
               )}
+
+      {/* VIEW: Coffer Inspect Letter */}
+      {currentView === 'letter_coffer' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Minimalist Return Button */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+
+          {/* Letter Envelope Box */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* Header */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                保險箱（<em className="font-bold italic">Coffer</em>）
+              </span>
+            </div>
+
+            {/* Letter Content */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+              {/* 內容留空，待補 */}
+            </div>
+
+            {/* Bottom Footer */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
