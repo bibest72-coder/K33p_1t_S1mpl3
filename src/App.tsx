@@ -2584,7 +2584,7 @@ useEffect(() => {
                      <span className="block pl-6 sm:pl-7">
                        「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
                      </span>
-                   </p>
+                   </div>
 
                    <div className="relative">
                      <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
