@@ -4019,7 +4019,7 @@ useEffect(() => {
                     isDark ? 'text-black' : 'text-white'
                   }`}
                 >
-                  <strong className="font-bold italic">之後 Mara 會一直在這間房間裡作夢 ( ⓛ ω ⓛ *)
+                  <strong className="font-bold italic">之後 Mara 會一直在這間房間裡作夢 ( ⓛ ω ⓛ *) </strong>
                 </span>
               </p>
             </div>
@@ -4070,6 +4070,173 @@ useEffect(() => {
     
                   <p className="pl-6 sm:pl-7">
                     (之後 07~10 話，<strong className="font-bold italic">Lumi</strong> 會一直在房間中 XDD)
+                  </p>
+                </div>
+    
+                <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                  <span>END OF LETTER</span>
+                </div>
+              </div>
+            </div>
+          )}
+
+       {/* VIEW: 07_103_1 Story Document View */}
+          {currentView === 'doc_07_103_1' && (
+            <div
+              className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="w-full flex justify-start mb-4">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                    isDark
+                      ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                      : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                  }`}
+                  title="返回 (Esc)"
+                >
+                  [ ◄ 返回 ]
+                </button>
+              </div>
+    
+              <div
+                className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-center justify-between border-b pb-4 mb-6">
+                  <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                    07_103_1
+                  </span>
+                </div>
+    
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                  <p className="pl-6 sm:pl-7">
+                    一陣恍惚後，<strong className="font-bold italic">瑪拉</strong>進入了一個房間。
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    他摸了摸口袋，裡面有一個鎖頭，跟自己之前撿到的那枚一模一樣——
+                    <br />
+                    只不過這時他才發現，鎖身上刻著一句話：
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    "You don't deserve this."
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name1}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「……」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    之後他又在身上搜了搜，找到了一張{' '}
+                    <strong
+                      onClick={() => processCommand('inspect_st')}
+                      className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                        isDark
+                          ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                          : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                      }`}
+                      title="可調查物件：點擊或輸入 inspect_st"
+                    >
+                      學生證（<em>Student ID</em>）
+                    </strong>
+                    。
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name1}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「<strong className="font-bold italic">艾許</strong>還是小孩？不會吧……好吧，難怪他那麼……叛逆。」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    走出房門，他迎面撞上了某個人。
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name1}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「走路不看路，到底在做什麼？」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    等等……眼前這個人，不就是我自己嗎？
+                    <br />
+                    怎麼會……我怎麼說出了當初<strong className="font-bold italic">艾許</strong>說過的話？
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold italic ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      某人：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「我——」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name1}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「夠了，閉嘴，下次注意。」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">瑪拉</strong>匆匆轉身離開。
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name1}：
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      「這到底是怎麼回事……」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">瑪拉</strong>聽到某個房間傳來音樂……
                   </p>
                 </div>
     
