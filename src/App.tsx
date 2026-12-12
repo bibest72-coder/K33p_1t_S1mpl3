@@ -4012,6 +4012,16 @@ useEffect(() => {
                 </span>
                 )
               </p>
+
+             <p className="pl-6 sm:pl-7">
+                <span
+                  className={`select-text ${
+                    isDark ? 'text-black' : 'text-white'
+                  }`}
+                >
+                  <strong className="font-bold italic">之後 Mara 會一直在這間房間裡作夢 ( ⓛ ω ⓛ *)
+                </span>
+              </p>
             </div>
 
             <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
