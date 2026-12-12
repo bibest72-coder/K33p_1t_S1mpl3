@@ -3857,6 +3857,169 @@ useEffect(() => {
                     </div>
                   </div>
                 )}
+
+       {/* VIEW: 06_103_1 Story Document View */}
+          {currentView === 'doc_06_103_1' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                06_103_1
+              </span>
+            </div>
+
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">瑪拉</strong>回到房間後，很快就進入了夢鄉。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                在夢裡，她發現自己正站在旅館的大廳中央。她低頭看著自己的雙手，卻感到一陣強烈的違和感。
+              </p>
+
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}：
+                </span>
+                <span className="min-w-0 flex-1">
+                  「我還在旅館……但是，這不是我？這是誰的身體……？」
+                </span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                櫃檯後方傳來一道平靜的聲音。
+              </p>
+
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name5}：
+                </span>
+                <span className="min-w-0 flex-1">
+                  「歡迎光臨，有什麼需要幫助的嗎？」
+                </span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">瑪拉</strong>雖然滿腹疑惑，但身體卻像是順應著某種直覺，自然地開口回答。
+              </p>
+
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}：
+                </span>
+                <span className="min-w-0 flex-1">
+                  「我是來入住的。」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name5}：
+                </span>
+                <span className="min-w-0 flex-1">
+                  「好的，請稍等，我先幫你辦理入住。」
+                </span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">Iris</strong> 熟練地操作了一會兒，隨即遞出一把鑰匙。
+              </p>
+
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name5}：
+                </span>
+                <span className="min-w-0 flex-1">
+                  「這是 <strong className="font-bold italic">301 房間</strong> 的鑰匙，裡面有乾淨的衣服可以更換哦。對了，晚間七點會在二樓 <strong className="font-bold italic">食堂（Cafeteria）</strong>用晚餐，客人到時候可以過來，是本店免費提供的。」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}：
+                </span>
+                <span className="min-w-0 flex-1">
+                  「好的，謝謝。」
+                </span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                話音剛落，眼前的景象忽然一陣劇烈模糊，耳邊好似傳來了爭吵的聲音——
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                那聲音聽起來像是 <strong className="font-bold italic">Iris</strong> 跟……我？
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                不對……應該說是跟 <strong className="font-bold italic">Ash</strong>。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                (
+                <span
+                  className={`select-text ${
+                    isDark ? 'text-black' : 'text-white'
+                  }`}
+                >
+                  <strong className="font-bold italic">彤彤醬</strong>：偷偷提示你 這件事情發生在... 01_XX_XX
+                </span>
+                )
+              </p>
+            </div>
+
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
