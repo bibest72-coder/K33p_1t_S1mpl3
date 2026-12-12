@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_301_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_musicsheet' |  'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_301_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_help_67' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' |  'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -283,6 +283,12 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
   view: 'letter_padlock',
 },
 {
+  id: 'inspect_di',
+  cmd: 'inspect_di',
+  title: '餐桌 (Dining Table)',
+  view: 'letter_dining_table',
+},
+{
   id: 'inspect_mu',
   cmd: 'inspect_mu',
   title: '琴譜（Music sheet）',
@@ -415,6 +421,7 @@ export default function App() {
     else if (currentView === 'letter_id') recordLetterUnlock('inspect_id');
     else if (currentView === 'letter_nightstand') recordLetterUnlock('inspect_ni');
     else if (currentView === 'letter_padlock') recordLetterUnlock('inspect_pa');
+    else if (currentView === 'letter_dining_table') recordLetterUnlock('inspect_di');
     else if (currentView === 'letter_musicsheet') recordLetterUnlock('inspect_mu');
   }, [currentView]);
 
@@ -1328,6 +1335,10 @@ if (saveMessage !== null) {
       } else if (target === 'pa') {
         setPreviousView(currentView);
         setCurrentView('letter_padlock');
+        setHintMessage(null);
+      } else if (target === 'di') {
+        setPreviousView(currentView);
+        setCurrentView('letter_dining_table');
         setHintMessage(null);
       } else if (target === 'mu') {
         setPreviousView(currentView);
