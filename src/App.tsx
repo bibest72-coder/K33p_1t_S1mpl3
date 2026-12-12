@@ -6062,6 +6062,95 @@ useEffect(() => {
           </div>
         </div>
       )}
+
+      {/* VIEW: letter letter Letter View */}
+        {currentView === 'letter_letter' && (
+          <div
+            className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="w-full flex justify-start mb-4">
+              <button
+                type="button"
+                onClick={handleBack}
+                className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                  isDark
+                    ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                    : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                }`}
+                title="返回 (Esc)"
+              >
+                [ ◄ 返回 ]
+              </button>
+            </div>
+  
+            <div
+              className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                isDark ? 'border-white bg-black' : 'border-black bg-white'
+              }`}
+            >
+              <div className="flex items-center justify-between border-b pb-4 mb-6">
+                <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                  信件（<em className="font-bold italic">Letter</em>）
+                </span>
+              </div>
+  
+              <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                <p className="pl-6 sm:pl-7">
+                  To 夏O：
+                </p>
+  
+                <p className="pl-6 sm:pl-7">
+                  在茫茫人海中，
+                  <br />
+                  一顆韜光隱晦的星，
+                  <br />
+                  本不會看到，本不會接觸，
+                  <br />
+                  偶然間的相遇，改變了<strong className="font-bold italic">在</strong>一切。
+                  <br />
+                  她不像其他星星只顧自己閃耀，
+                  <br />
+                  而是先顧慮到別人，<strong className="font-bold italic">第</strong>一次讓人覺得如此特別。
+                  <br />
+                  這樣的特別，又有幾人發現？
+                  <br />
+                  當然不希望有人發現，<strong className="font-bold italic">十</strong>分清楚這份心意有多脆弱。
+                  <br />
+                  抱歉，人是自私的，<strong className="font-bold italic">四</strong>周再安靜也蓋不住這念頭。
+                  <br />
+                  我已經得到想要的了，卻還想要更多，
+                  <br />
+                  想留住，不想放手，<strong className="font-bold italic">張</strong>開雙手卻怕抓不住。
+                  <br />
+                  好想說：「拜託不要離開我，我好害怕。」
+                  <br />
+                  我以為這次會不一樣，<strong className="font-bold italic">的</strong>確曾抱著一點奢望。
+                  <br />
+                  我以為對著流星許願，會得到回應，
+                  <br />
+                  是我想多了，也是我想少了，<strong className="font-bold italic">時</strong>間總把答案說得很輕。
+                  <br />
+                  畢竟這世界，真的有「完美」嗎？
+                  <br />
+                  流星啊，我愛你，<strong className="font-bold italic">候</strong>在夜色裡靜靜看著你。
+                  <br />
+                  不是那種愛，<strong className="font-bold italic">瑪</strong>木卻又清醒地明白，
+                  <br />
+                  只是珍視，以及感謝罷了，<strong className="font-bold italic">拉</strong>扯著心底最後的溫柔。
+                </p>
+  
+                <p className="pl-6 sm:pl-7">
+                  ――<strong className="font-bold italic">在</strong>這段故事裡，<strong className="font-bold italic">歌</strong>聲落下的地方，<strong className="font-bold italic">詞</strong>句其實早有伏筆，<strong className="font-bold italic">所</strong>以別忘了回頭看看<strong className="font-bold italic">在</strong>哪裡。
+                </p>
+              </div>
+  
+              <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                <span>END OF LETTER</span>
+              </div>
+            </div>
+          </div>
+        )}
       
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
