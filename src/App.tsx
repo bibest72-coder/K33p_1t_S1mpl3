@@ -4264,6 +4264,73 @@ useEffect(() => {
             </div>
           )}
 
+        {/* VIEW: 06_TO_5 Story Document View */}
+              {currentView === 'doc_06_to_5' && (
+                <div
+                  className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <div className="w-full flex justify-start mb-4">
+                    <button
+                      type="button"
+                      onClick={handleBack}
+                      className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                        isDark
+                          ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                          : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                      }`}
+                      title="返回 (Esc)"
+                    >
+                      [ ◄ 返回 ]
+                    </button>
+                  </div>
+        
+                  <div
+                    className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                      isDark ? 'border-white bg-black' : 'border-black bg-white'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between border-b pb-4 mb-6">
+                      <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                        06_TO_5
+                      </span>
+                    </div>
+        
+                    <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                      <p className="pl-6 sm:pl-7">
+                        <strong className="font-bold italic">Iris</strong> 到了 <strong className="font-bold italic">頂樓（Top）</strong>。
+                      </p>
+        
+                      <p className="pl-6 sm:pl-7">
+                        她看著眼前的滂沱暴雨和角落裡的處藏室。
+                      </p>
+        
+                      <div className="flex items-start">
+                        <span
+                          className={`shrink-0 whitespace-nowrap font-bold ${
+                            isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                          }`}
+                        >
+                          {name5}
+                        </span>
+                        <span className="shrink-0 font-bold">：</span>
+                        <span className="min-w-0 flex-1">
+                          「應該是這裡吧？……我不會再讓這件事情發生了。」
+                        </span>
+                      </div>
+        
+                      <p className="pl-6 sm:pl-7">
+                        <strong className="font-bold italic">Iris</strong> 沒有繼續逗留，轉身鎖上了唯一通往 <strong className="font-bold italic">頂樓</strong> 的大門，隨後便回到了自己的房間。
+                      </p>
+                    </div>
+        
+                    <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                      <span>END OF LETTER</span>
+                    </div>
+                  </div>
+                </div>
+              )}
+      
        {/* VIEW: 07_103_1 Story Document View */}
           {currentView === 'doc_07_103_1' && (
             <div
