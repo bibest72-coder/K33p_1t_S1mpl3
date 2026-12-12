@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-labelledby="title">
-  <title id="title">Student photo placeholder</title>
-  <rect width="240" height="320" fill="#e5e7eb" />
-  <circle cx="120" cy="105" r="48" fill="#9ca3af" />
-  <path d="M34 290c6-64 39-100 86-100s80 36 86 100" fill="#9ca3af" />
-</svg>
