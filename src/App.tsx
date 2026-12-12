@@ -1721,7 +1721,7 @@ useEffect(() => {
   }
 
   setCofferError('');
-  setCurrentView('OuO');
+  setCurrentView('doc_ouo');
 };
   
   // Terminal command submission handler
