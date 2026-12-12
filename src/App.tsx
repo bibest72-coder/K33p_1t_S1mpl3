@@ -4705,6 +4705,147 @@ useEffect(() => {
             </div>
           )}
 
+      {/* VIEW: 08_102_25 Story Document View */}
+      {currentView === 'doc_08_102_25' && (
+            <div
+              className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="w-full flex justify-start mb-4">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                    isDark
+                      ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                      : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                  }`}
+                  title="返回 (Esc)"
+                >
+                  [ ◄ 返回 ]
+                </button>
+              </div>
+    
+              <div
+                className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-center justify-between border-b pb-4 mb-6">
+                  <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                    08_102_25
+                  </span>
+                </div>
+    
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                  <p className="pl-6 sm:pl-7">
+                    房間外隱約傳來斷斷續續的鋼琴聲……聽起來像是從<strong className="font-bold italic">大廳（Lobby）</strong>傳來的...
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「晚餐放這了，今晚吃的是火鍋。」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name2}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「你找我有什麼事？」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「沒什麼，只是想問問你要不要換間房？房裡那些陳設……」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name2}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「我的事不用你管！你也別在這裡假惺惺的——那間房，不就是當初你親手幫我挑的嗎？」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「我……」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">Iris</strong> 的太陽穴忽然傳來一陣撕裂般的劇痛——
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    與此同時，外頭的鋼琴聲也戛然而止……
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「好吧……那你記得把窗戶關好，外頭下著大雨，早點回去睡個好覺……」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    話音剛落，<strong className="font-bold italic">Ash</strong> 便頭也不回地轉身離開了 <strong className="font-bold italic">102 號房</strong>。
+                  </p>
+                </div>
+    
+                <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                  <span>END OF LETTER</span>
+                </div>
+              </div>
+            </div>
+          )}
+      
        {/* VIEW: 08_lo_3 Story Document View */}
               {currentView === 'doc_08_lo_3' && (
                 <div
