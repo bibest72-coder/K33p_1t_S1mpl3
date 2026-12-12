@@ -3772,8 +3772,15 @@ useEffect(() => {
                 </span>
               </div>
             </div>
+            {/* Bottom Letter Footer / Divider */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
 
-            {/* VIEW: 05_301_2 Story Document View */}
+       {/* VIEW: 05_301_2 Story Document View */}
             {currentView === 'doc_05_301_2' && (
                   <div
                     className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
@@ -3850,14 +3857,6 @@ useEffect(() => {
                     </div>
                   </div>
                 )}
-      
-            {/* Bottom Letter Footer / Divider */}
-            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
-              <span>END OF LETTER</span>
-            </div>
-          </div>
-        </div>
-      )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
