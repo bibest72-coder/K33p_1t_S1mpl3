@@ -4929,11 +4929,11 @@ useEffect(() => {
                           isDark ? 'border-white/40' : 'border-black/40'
                         }`}
                       >
-                        <img
-                          src="/images/student_id.png"
-                          alt="學生證 (Student ID)"
-                          className="w-full h-auto object-contain block"
-                        />
+                       <img
+                            src={`${import.meta.env.BASE_URL}assets/id-card/${isDark ? 'st_white.png' : 'st_black.png'}`}
+                            alt="學生證 (Student ID)"
+                            className="w-full h-auto object-contain block"
+                          />
                       </div>
                     </div>
         
