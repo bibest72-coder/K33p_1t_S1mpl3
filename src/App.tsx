@@ -2556,8 +2556,8 @@ useEffect(() => {
           此時，<strong><em>Iris</em></strong> 溫和的聲音響起。
         </p>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name5}
           </span>
           <span className="shrink-0">：</span>
@@ -2570,8 +2570,8 @@ useEffect(() => {
           瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。
         </p>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name1}
           </span>
           <span className="shrink-0">：</span>
@@ -2580,8 +2580,8 @@ useEffect(() => {
           </span>
         </div>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name5}
           </span>
           <span className="shrink-0">：</span>
@@ -2594,8 +2594,8 @@ useEffect(() => {
           一邊說著，<strong><em>Iris</em></strong> 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。
         </p>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name5}
           </span>
           <span className="shrink-0">：</span>
@@ -2626,8 +2626,8 @@ useEffect(() => {
           察覺到瑪拉的窘迫，<strong><em>Iris</em></strong> 露出體貼的微笑。
         </p>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name5}
           </span>
           <span className="shrink-0">：</span>
@@ -2636,8 +2636,8 @@ useEffect(() => {
           </span>
         </div>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name1}
           </span>
           <span className="shrink-0">：</span>
@@ -2650,8 +2650,8 @@ useEffect(() => {
           話音未落，<strong>瑪拉</strong>的肚子不合時宜地發出一陣咕嚕嚕的飢餓聲。
         </p>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name5}
           </span>
           <span className="shrink-0">：</span>
@@ -2660,8 +2660,8 @@ useEffect(() => {
           </span>
         </div>
 
-        <div className="flex items-start">
-          <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+        <div className="flex items-start" style={{ justifyContent: 'flex-start' }}>
+          <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
             {name1}
           </span>
           <span className="shrink-0">：</span>
@@ -2680,10 +2680,10 @@ useEffect(() => {
 
       <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
         <span>END OF LETTER</span>
+        </div>
       </div>
     </div>
-  </div>
-)}
+   )}
 
             {/* VIEW: 02_TR_234 Story Document View */}
       {currentView === 'doc_02_tr_234' && (
