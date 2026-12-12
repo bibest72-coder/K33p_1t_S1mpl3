@@ -342,6 +342,52 @@ export default function App() {
   const [hintMessage, setHintMessage] = useState<string | null>(null);
 
 
+      const [cofferCode, setCofferCode] = useState({
+      year: '',
+      month: '',
+      day: '',
+      hour: '',
+      minute: '',
+    });
+    const [cofferError, setCofferError] = useState('');
+    
+    const updateCofferField = (
+      field: keyof typeof cofferCode,
+      value: string,
+      maxLength: number,
+    ) => {
+      const digitsOnly = value.replace(/\D/g, '').slice(0, maxLength);
+      setCofferCode((previous) => ({ ...previous, [field]: digitsOnly }));
+    };
+    
+    const cofferInput = (
+      field: keyof typeof cofferCode,
+      label: string,
+      maxLength: number,
+      placeholder: string,
+    ) => (
+      <input
+        type="text"
+        aria-label={label}
+        inputMode="numeric"
+        autoComplete="off"
+        maxLength={maxLength}
+        placeholder={placeholder}
+        value={cofferCode[field]}
+        onChange={(event) =>
+          updateCofferField(field, event.target.value, maxLength)
+        }
+        className={`bg-transparent text-center border-b outline-none ${
+          maxLength === 4 ? 'w-14' : 'w-10'
+        } ${
+          isDark
+            ? 'border-white text-white placeholder-white/40'
+            : 'border-black text-black placeholder-black/40'
+        }`}
+      />
+    );
+
+  
   // 自訂資料夾名稱 (可透過 tittle 指令更改並持久化儲存)
   const [folderCustomNames, setFolderCustomNames] = useState<Record<string, string>>(() => {
     try {
@@ -1647,6 +1693,25 @@ useEffect(() => {
   unlockedLetters,
 ]);
 
+  const handleCofferSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+  event.preventDefault();
+
+  const isCorrect =
+    cofferCode.year === '2002' &&
+    cofferCode.month === '11' &&
+    cofferCode.day === '18' &&
+    cofferCode.hour === '03' &&
+    cofferCode.minute === '47';
+
+  if (!isCorrect) {
+    setCofferError('密碼不正確，請再試一次。');
+    return;
+  }
+
+  setCofferError('');
+  setCurrentView('OuO');
+};
+  
   // Terminal command submission handler
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -5811,7 +5876,45 @@ useEffect(() => {
 
             {/* Letter Content */}
             <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
-              {/* 內容留空，待補 */}
+                              <form
+                  onSubmit={handleCofferSubmit}
+                  onKeyDown={(event) => {
+                    if (event.key === 'Enter') {
+                      event.preventDefault();
+                      event.currentTarget.requestSubmit();
+                    }
+                  }}
+                  className="space-y-4"
+                >
+                  <div className="flex flex-wrap items-center gap-1 font-mono">
+                    {cofferInput('year', '年份', 4, '____')}
+                    <span>/</span>
+                    {cofferInput('month', '月份', 2, '__')}
+                    <span>/</span>
+                    {cofferInput('day', '日期', 2, '__')}
+                    <span className="w-2" aria-hidden="true" />
+                    {cofferInput('hour', '小時', 2, '__')}
+                    <span>:</span>
+                    {cofferInput('minute', '分鐘', 2, '__')}
+                  </div>
+                
+                  <button
+                    type="submit"
+                    className={`border px-3 py-1 font-bold ${
+                      isDark
+                        ? 'border-white text-white hover:bg-white hover:text-black'
+                        : 'border-black text-black hover:bg-black hover:text-white'
+                    }`}
+                  >
+                    解鎖（Enter）
+                  </button>
+                
+                  {cofferError && (
+                    <p role="status" className="text-xs text-red-500">
+                      {cofferError}
+                    </p>
+                  )}
+                </form>
             </div>
 
             {/* Bottom Footer */}
