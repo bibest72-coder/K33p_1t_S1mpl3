@@ -3350,7 +3350,7 @@ useEffect(() => {
                       {name3}：
                     </span>
                     <span className="min-w-0 flex-1">
-                      「別把所有人都想得跟你一樣，<strong className="font-bold italic">小路</strong>」
+                      「別把所有人都想得跟你一樣，<strong className="font-bold italic">小盧</strong>」
                     </span>
                   </div>
     
