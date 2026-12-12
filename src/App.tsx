@@ -6167,7 +6167,155 @@ useEffect(() => {
           </div>
         </div>
       )}
-
+          {/* 保險箱的秘密 OUO */}
+          {currentView === 'doc_ouo' && (
+            <div
+              className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="w-full flex justify-start mb-4">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                    isDark
+                      ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                      : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                  }`}
+                  title="返回 (Esc)"
+                >
+                  [ ◄ 返回 ]
+                </button>
+              </div>
+    
+              <div
+                className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-center justify-between border-b pb-4 mb-6">
+                  <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                    OuO
+                  </span>
+                </div>
+    
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">千心醬</strong>的存檔使用說明介紹 (｡･ω･｡)ﾉ♡
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    （小提醒：輸入時只要打英文就好，不要把括號打進去喔！）
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7 mb-5">
+                    <span
+                      className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                        isDark ? 'border-white/70' : 'border-black/70'
+                      }`}
+                    >
+                      save
+                    </span>
+                    --&gt; 幫你記住現在的進度！系統會自動取名叫 save1、save2... 依此類推（如果之前刪掉了 save1，下一次存檔會自動填補這個空缺喔！ ) (๑•̀ㅂ•́)و✧
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <span
+                      className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                        isDark ? 'border-white/70' : 'border-black/70'
+                      }`}
+                    >
+                      saves
+                    </span>
+                    --&gt; 偷看你之前存了哪些檔案，忘記編號的時候打這個就對了 (・ω・)ノ
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <span
+                      className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                        isDark ? 'border-white/70' : 'border-black/70'
+                      }`}
+                    >
+                      load
+                    </span>{' '}
+                    XX --&gt; 時光倒流！比方說 load save1，就會回到 save1 的進度(つ´ω`)つ
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <span
+                      className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                        isDark ? 'border-white/70' : 'border-black/70'
+                      }`}
+                    >
+                      delete
+                    </span>{' '}
+                    XX--&gt; 丟掉不想要的存檔 (っ´▽`)っ
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <span
+                      className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                        isDark ? 'border-white/70' : 'border-black/70'
+                      }`}
+                    >
+                      reset
+                    </span>
+                    --&gt; 全部歸零！放棄現在的進度，從頭開始玩（按下去之前要三思呀 &gt;﹏&lt; ）
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    好啦～介紹完畢，接下來就是大家最期待的福利時間！一起來認識一下「毒舌美人」<strong className="font-bold italic">Eve</strong> 女士吧 wwww
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    這可是我偷偷背著<strong className="font-bold italic">咪喵醬</strong>加進來的……千萬不要告訴 TA 喔 ( •̀ .̫ •́ )✧
+                  </p>
+    
+                  <div className="pl-6 sm:pl-7 space-y-2">
+                    <div>
+                      -{' '}
+                      <span
+                        className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                          isDark ? 'border-white/70' : 'border-black/70'
+                        }`}
+                      >
+                        01_204_3
+                      </span>
+                    </div>
+                    <div>
+                      -{' '}
+                      <span
+                        className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                          isDark ? 'border-white/70' : 'border-black/70'
+                        }`}
+                      >
+                        03_204_35
+                      </span>
+                    </div>
+                    <div>
+                      -{' '}
+                      <span
+                        className={`inline-block px-1.5 py-0.5 border font-bold italic ${
+                          isDark ? 'border-white/70' : 'border-black/70'
+                        }`}
+                      >
+                        06_204_3
+                      </span>
+                    </div>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    好啦～只能偷偷給你這麼多了……剩下的就靠你自己去發掘囉！
+                  </p>
+                </div>
+    
+                <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                  <span>END OF LETTER</span>
+                </div>
+              </div>
+            </div>
+          )}
+      
       {/* VIEW 6: Pure Black Directory / Log View (純黑無框資料夾目錄) */}
       {currentView === 'list' && (
         <div 
