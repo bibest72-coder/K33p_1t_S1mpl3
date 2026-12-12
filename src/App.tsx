@@ -1362,6 +1362,10 @@ if (saveMessage !== null) {
         setPreviousView(currentView);
         setCurrentView('letter_student_id');
         setHintMessage(null);
+        } else if (target === 'co') {
+        setPreviousView(currentView);
+        setCurrentView('letter_coffer');
+        setHintMessage(null);
       } else if (target === 'sh') {
         // 成功調查「尸米那誰喔 (Shiminaseo)」
         setPreviousView(currentView);
