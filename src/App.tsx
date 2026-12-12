@@ -4124,7 +4124,7 @@ useEffect(() => {
                   </p>
     
                   <p className="pl-6 sm:pl-7">
-                    "You don't deserve this."
+                    <strong className="font-bold italic">"You don't deserve this."</strong>
                   </p>
     
                   <div className="flex items-start">
