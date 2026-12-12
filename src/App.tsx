@@ -4257,6 +4257,207 @@ useEffect(() => {
               </div>
             </div>
           )}
+
+      {/* VIEW: 07_102_235 Story Document View */}
+            {currentView === 'doc_07_102_235' && (
+            <div
+              className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="w-full flex justify-start mb-4">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                    isDark
+                      ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                      : 'border-black hover:bg-black hover:text-white bg-white text-black'
+                  }`}
+                  title="返回 (Esc)"
+                >
+                  [ ◄ 返回 ]
+                </button>
+              </div>
+    
+              <div
+                className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+                  isDark ? 'border-white bg-black' : 'border-black bg-white'
+                }`}
+              >
+                <div className="flex items-center justify-between border-b pb-4 mb-6">
+                  <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                    07_102_235
+                  </span>
+                </div>
+    
+                <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「<strong className="font-bold italic">Ash</strong>？大晚上看到你，我也真是倒楣……」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    <strong className="font-bold italic">Ash</strong> 因為太餓，懶得理會 <strong className="font-bold italic">Eve</strong> 的嘴砲，轉身便砸起了 <strong className="font-bold italic">102 的房門</strong>。
+                  </p>
+    
+                  <p className="pl-6 sm:pl-7">
+                    不久，<strong className="font-bold italic">Iris</strong> 便開了門，兩人隨即走進了 <strong className="font-bold italic">102 房間</strong>。
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「晚安 <strong className="font-bold italic">Ash</strong>，你是來問晚餐的吧？坐吧～你的晚餐在這裡，我也……」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    說到一半，<strong className="font-bold italic">Iris</strong> 這才發現站在 <strong className="font-bold italic">Ash</strong> 身後的 <strong className="font-bold italic">Eve</strong>。
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「晚安，<strong className="font-bold italic">Eve</strong> 女士，有什麼需要我協助的嗎？」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「有的，<strong className="font-bold italic">Iris</strong>。請問現在樓頂是否方便讓我前往？」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「這……外面雨勢太大，樓頂並沒有遮蔽的地方，現在上去或許不太妥當。」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「<strong className="font-bold italic">Iris</strong>，妳不會是不想讓我去吧？難道上面有什麼秘密不成？」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    空氣陷入一陣沉默。
+                  </p>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「我開玩笑的，別這麼緊張。我也不急於這一時，等雨停我再去吧。」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「謝謝 <strong className="font-bold italic">Eve</strong> 女士的體諒。上面自然是沒有什麼秘密，只是為了確保客人的安全。」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name3}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「好啦！那我先去其他地方轉轉，我還沒仔仔細細地逛過旅店呢。」
+                    </span>
+                  </div>
+    
+                  <div className="flex items-start">
+                    <span
+                      className={`shrink-0 whitespace-nowrap font-bold ${
+                        isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                      }`}
+                    >
+                      {name5}
+                    </span>
+                    <span className="shrink-0 font-bold">：</span>
+                    <span className="min-w-0 flex-1">
+                      「<strong className="font-bold italic">Eve</strong> 女士請便。」
+                    </span>
+                  </div>
+    
+                  <p className="pl-6 sm:pl-7">
+                    說完，<strong className="font-bold italic">Eve</strong> 便轉身離開了。
+                  </p>
+                </div>
+    
+                <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+                  <span>END OF LETTER</span>
+                </div>
+              </div>
+            </div>
+          )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
