@@ -2556,60 +2556,62 @@ useEffect(() => {
                      此時，<strong><em>Iris</em></strong> 溫和的聲音響起。
                    </p>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name5}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name5}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>「外面的雨太大了，客人快請進吧。」</span>
-                   </p>
+                       
+                     <span className="block pl-6 sm:pl-7">
+                       「外面的雨太大了，客人快請進吧。」
+                     </span>
+                   </div>
 
                    <p className="pl-6 sm:pl-7">
                      瑪拉連忙進屋，大門隨後在背後重重關上，將暴雨隔離在外。
                    </p>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name1}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name1}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>
+                       
+                     <span className="block pl-6 sm:pl-7">
                        「您好，我是<strong>瑪拉·哈靈頓（<em>Mara Harrington</em>）</strong>。非常抱歉在這麼晚的時間打擾您，但外面的雨勢實在太大……不知道今晚是否方便在這裡留宿一晚？」
                      </span>
                    </p>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name5}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name5}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>
+                       
+                     <span className="block pl-6 sm:pl-7">
                        「當然可以。我是這裡的主人，你可以稱呼我為<strong>里斯女士</strong>。」
                      </span>
-                   </p>
+                   </div>
 
                    <p className="pl-6 sm:pl-7">
                      一邊說著，<strong><em>Iris</em></strong> 走到櫃檯後方，從抽屜的鑰匙堆裡隨手抽出一把遞給瑪拉。
                    </p>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name5}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name5}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>
+                     
+                     <span className="block pl-6 sm:pl-7">
                        「這是{' '}
                        <strong
                          onClick={() => {
@@ -2627,7 +2629,7 @@ useEffect(() => {
                        </strong>{' '}
                        的鑰匙，裡面有乾淨的衣服可以更換。」
                      </span>
-                   </p>
+                   </div>
 
                    <p className="pl-6 sm:pl-7">
                      瑪拉正準備付錢，摸了摸口袋才猛然發現，自己除了身上的衣服和一支沒訊號的手機，什麼都沒帶。
@@ -2636,61 +2638,61 @@ useEffect(() => {
                      察覺到瑪拉的窘迫，<strong><em>Iris</em></strong> 露出體貼的微笑。
                    </p>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name5}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name5}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>
+                     
+                     <span className="block pl-6 sm:pl-7">
                        「<strong><em>旅店</em></strong> 現在其實已經打烊了，況且出門在外總有不便，助人為樂是應該的，你就安心住下吧，不收你的費用。」
                      </span>
-                   </p>
+                   </div>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name1}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name1}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>
+                     
+                     <span className="block pl-6 sm:pl-7">
                        「真的萬分感謝您，<strong>里斯女士</strong>！等雨停之後我一定……」
                      </span>
-                   </p>
+                   </div>
 
                    <p className="pl-6 sm:pl-7">
                      話音未落，<strong>瑪拉</strong>的肚子不合時宜地發出一陣咕嚕嚕的飢餓聲。
                    </p>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name5}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name5}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>
+                     
+                     <span className="block pl-6 sm:pl-7">
                        「<strong>瑪拉小姐</strong>，不必客氣。看來你折騰了一路也累了，想必還沒吃晚餐吧？旅店的其他客人也都還沒用餐呢。晚上七點時，歡迎你來<strong>食堂（<em>Cafeteria</em>）</strong> 和我們一起用餐。」
                      </span>
-                   </p>
+                   </div>
 
-                   <p
-                     className="pl-6 sm:pl-7"
-                     style={{ paddingLeft: '2.75rem', textIndent: '-1.5rem' }}
-                   >
-                     <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
-                       {name1}
+                   <div className="relative">
+                     <span className="absolute left-6 sm:left-7 -translate-x-full whitespace-nowrap">
+                       <span className={`font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                         {name1}
+                       </span>
+                       <span>：</span>
                      </span>
-                     <span>：</span>
-                     <span>
+                     
+                     <span className="block pl-6 sm:pl-7">
                        「好的，<strong>里斯女士</strong>。」
                      </span>
-                   </p>
+                   </div>
 
                    <p className="pl-6 sm:pl-7">
                      <strong><em>Mara</em></strong> 離開了大廳。
