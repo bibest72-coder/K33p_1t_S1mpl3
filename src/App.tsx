@@ -3125,31 +3125,49 @@ useEffect(() => {
                         </span>
                       </div>
               
-                      <p>
-                        空曠的 <strong className="font-bold italic">大廳（Lobby）</strong>
-                        裡，<strong className="font-bold italic">Ash</strong>
-                        煩躁地把能找的地方全翻了一遍——從正對大門的櫃台，到角落裡那架被當成桌子堆滿雜物的{' '}
-                        <strong
-                          onClick={() => processCommand('inspect_mu')}
-                          className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
-                            isDark
-                              ? 'text-[#fef08a] hover:text-[#fffbeb]'
-                              : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
-                          }`}
-                          title="可調查物件：點擊或輸入 inspect_mu"
+                      <div className="flex items-start">
+                        <span
+                          aria-hidden="true"
+                          className="shrink-0 whitespace-nowrap font-bold invisible"
                         >
-                          琴譜（Music sheet）
-                        </strong>
-                        ，但 <strong className="font-bold italic">301 號房</strong>
-                        的鑰匙依然沒個影子。
-                      </p>
-              
-                      <p>
-                        <strong className="font-bold italic">Ash</strong>
-                        咬了咬牙，轉身沿著剛才的路大步折返——既然大廳沒有，那肯定是在之前經過
-                        <strong className="font-bold italic">樓梯間</strong>
-                        的時候掉出來的。
-                      </p>
+                          {name2}
+                        </span>
+                        <span aria-hidden="true" className="shrink-0 invisible">：</span>
+                        <p className="min-w-0 flex-1">
+                          空曠的 <strong className="font-bold italic">大廳（Lobby）</strong>
+                          裡，<strong className="font-bold italic">Ash</strong>
+                          煩躁地把能找的地方全翻了一遍——從正對大門的櫃台，到角落裡那架被當成桌子堆滿雜物的{' '}
+                          <strong
+                            onClick={() => processCommand('inspect_mu')}
+                            className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                              isDark
+                                ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                                : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                            }`}
+                            title="可調查物件：點擊或輸入 inspect_mu"
+                          >
+                            琴譜（Music sheet）
+                          </strong>
+                          ，但 <strong className="font-bold italic">301 號房</strong>
+                          的鑰匙依然沒個影子。
+                        </p>
+                      </div>
+
+                      <div className="flex items-start">
+                        <span
+                          aria-hidden="true"
+                          className="shrink-0 whitespace-nowrap font-bold invisible"
+                        >
+                          {name2}
+                        </span>
+                        <span aria-hidden="true" className="shrink-0 invisible">：</span>
+                        <p className="min-w-0 flex-1">
+                          <strong className="font-bold italic">Ash</strong>
+                          咬了咬牙，轉身沿著剛才的路大步折返——既然大廳沒有，那肯定是在之前經過
+                          <strong className="font-bold italic">樓梯間</strong>
+                          的時候掉出來的。
+                        </p>
+                      </div>
                     </div>
               
                     {/* Letter 頁尾 */}
