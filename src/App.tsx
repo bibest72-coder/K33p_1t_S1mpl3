@@ -1353,7 +1353,7 @@ if (saveMessage !== null) {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_09_103_1');
       setHintMessage(null);
-     } else if (cmd === '09_TO_2') {
+     } else if (cmd === '09_to_2') {
       // 劇情文件指令：導向 09_301_2 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_09_to_2');
