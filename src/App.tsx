@@ -6503,7 +6503,7 @@ useEffect(() => {
               <p>鎖頭上刻著：</p>
       
              <p className="pt-8 font-bold tracking-wider">
-                48 30_49 48 51_49
+                48 29_51 48 49_50
               </p>
               
               <p className="pt-8">
