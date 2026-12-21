@@ -5361,6 +5361,66 @@ useEffect(() => {
                   </div>
                 </div>
               )}
+
+      {/* VIEW: 09_103_1 Story Document View */}
+      {currentView === 'doc_09_103_1' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Minimalist Return Button */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+      
+          {/* Letter Envelope Box */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* Top Header */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                09_103_1
+              </span>
+            </div>
+      
+            {/* Letter Content Area */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              <p>
+                我推開了房門——
+                <br />
+                映入眼簾的，竟然是一間寬敞得有些空曠的……<strong><em>病房</em></strong>。
+              </p>
+
+              <p>
+                空氣裡瀰漫著淡淡的消毒水味。可說也奇怪，眼前的這一切非但沒有讓我感到陌生，反而有種說不出的熟悉感，就好像……我曾經在這裡長年生活過一樣。
+              </p>
+
+              <p className="pt-2 opacity-90">
+                接著一陣天旋地轉的眩暈襲來——
+              </p>
+            </div>
+      
+            {/* Bottom Footer */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
