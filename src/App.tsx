@@ -6833,37 +6833,37 @@ useEffect(() => {
                   <br />
                   本不會看到，本不會接觸，
                   <br />
-                  偶然間的相遇，改變了<strong className="font-bold italic">在</strong>一切。
+                  偶然間的相遇，改變了一切。
                   <br />
                   她不像其他星星只顧自己閃耀，
                   <br />
-                  而是先顧慮到別人，<strong className="font-bold italic">第</strong>一次讓人覺得如此特別。
+                  而是先顧慮到別人。
                   <br />
                   這樣的特別，又有幾人發現？
                   <br />
-                  當然不希望有人發現，<strong className="font-bold italic">十</strong>分清楚這份心意有多脆弱。
+                  當然不希望有人發現。
                   <br />
-                  抱歉，人是自私的，<strong className="font-bold italic">四</strong>周再安靜也蓋不住這念頭。
+                  抱歉，人是自私的。
                   <br />
                   我已經得到想要的了，卻還想要更多，
                   <br />
-                  想留住，不想放手，<strong className="font-bold italic">張</strong>開雙手卻怕抓不住。
+                  想留住，不想放手。
                   <br />
                   好想說：「拜託不要離開我，我好害怕。」
                   <br />
-                  我以為這次會不一樣，<strong className="font-bold italic">的</strong>確曾抱著一點奢望。
+                  我以為這次會不一樣。
                   <br />
                   我以為對著流星許願，會得到回應，
                   <br />
-                  是我想多了，也是我想少了，<strong className="font-bold italic">時</strong>間總把答案說得很輕。
+                  是我想多了，也是我想少了。
                   <br />
                   畢竟這世界，真的有「完美」嗎？
                   <br />
-                  流星啊，我愛你，<strong className="font-bold italic">候</strong>在夜色裡靜靜看著你。
+                  流星啊，我愛你。
                   <br />
-                  不是那種愛，<strong className="font-bold italic">瑪</strong>木卻又清醒地明白，
+                  不是那種愛，
                   <br />
-                  只是珍視，以及感謝罷了，<strong className="font-bold italic">拉</strong>扯著心底最後的溫柔。
+                  只是珍視，以及感謝罷了。
                 </p>
   
                 <p className="pl-6 sm:pl-7">
