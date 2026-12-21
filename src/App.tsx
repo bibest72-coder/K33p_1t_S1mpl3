@@ -5515,12 +5515,12 @@ useEffect(() => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
-                  「這裡怎麼會有<strong className="font-bold italic">儲藏室</strong>？這樣不會受潮嗎？」
+                  「這裡怎麼會有儲藏室？這樣不會受潮嗎？」
                 </span>
               </div>
 
               <p className="pl-6 sm:pl-7">
-                好奇心驅使我走近，伸手推開了<strong className="font-bold italic">儲藏室</strong>的門。
+                好奇心驅使我走近，伸手推開了儲藏室的門。
               </p>
 
               {/* Speaker 2 Dialogue */}
