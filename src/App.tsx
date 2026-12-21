@@ -1479,6 +1479,86 @@ if (saveMessage !== null) {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_09_102_5');
       setHintMessage(null);
+      } else if (cmd === '10_103_1') {
+      // 劇情文件指令：導向 10_103_1 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_10_103_1');
+      setHintMessage(null);
+      } else if (cmd === '10_204_3') {
+      // 劇情文件指令：導向 10_204_3 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_10_204_3');
+      setHintMessage(null);
+      } else if (cmd === '10_205_4') {
+      // 劇情文件指令：導向 10_205_4 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_10_205_4');
+      setHintMessage(null);
+      } else if (cmd === '10_102_5') {
+      // 劇情文件指令：導向 10_102_5 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_10_102_5');
+      setHintMessage(null);
+      } else if (cmd === '11_103_1') {
+      // 劇情文件指令：導向 11_103_1 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_11_103_1');
+      setHintMessage(null);
+      } else if (cmd === '11_204_3') {
+      // 劇情文件指令：導向 11_204_3 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_11_204_3');
+      setHintMessage(null);
+      } else if (cmd === '11_ca_45') {
+      // 劇情文件指令：導向 11_ca_45 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_11_ca_45');
+      setHintMessage(null);
+      } else if (cmd === '12_ca_1345') {
+      // 劇情文件指令：導向 12_ca_1345 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_12_ca_1345');
+      setHintMessage(null);
+      } else if (cmd === '13_301_1345') {
+      // 劇情文件指令：導向 13_301_1345 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_13_301_1345');
+      setHintMessage(null);
+      } else if (cmd === '14_to_1') {
+      // 劇情文件指令：導向 14_to_1 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_14_to_1');
+      setHintMessage(null);
+      } else if (cmd === '14_2h_34') {
+      // 劇情文件指令：導向 14_2h_34 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_14_2h_34');
+      setHintMessage(null);
+      } else if (cmd === '14_lo_5') {
+      // 劇情文件指令：導向 14_lo_5 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_14_lo_5');
+      setHintMessage(null);
+      } else if (cmd === '15_2h_1345') {
+      // 劇情文件指令：導向 15_2h_1345 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_15_2h_1345');
+      setHintMessage(null);
+      } else if (cmd === '16_309_1') {
+      // 劇情文件指令：導向 16_309_1 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_16_309_1');
+      setHintMessage(null);
+      } else if (cmd === '16_2h_34') {
+      // 劇情文件指令：導向 16_2h_34 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_16_2h_34');
+      setHintMessage(null);
+      } else if (cmd === '16_ca_5') {
+      // 劇情文件指令：導向 16_ca_5 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_16_ca_5');
+      setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
