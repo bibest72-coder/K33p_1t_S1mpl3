@@ -202,13 +202,13 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     id: '09_103_1',
     cmd: '09_103_1',
     title: '09_103_1',
-    view: 'd103_1',
+    view: 'doc_09_103_1',
   },
   {
     id: '09_to_2',
     cmd: '09_TO_2',
     title: '09_TO_2',
-    view: 'doc_to_2',
+    view: 'doc_09_to_2',
   },
   {
     id: '09_204_3',
