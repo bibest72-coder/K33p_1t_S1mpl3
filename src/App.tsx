@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_301_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_help_67' | 'doc_ouo' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'letter_lyrics' | 'letter_letter' | 'letter_map' |  'list';
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'd103_1' | 'd301_2' | 'd204_3' | 'd205_4' | 'd102_5' | 'doc_help_67' | 'doc_ouo' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'letter_lyrics' | 'letter_letter' | 'letter_map' |  'list';
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -202,31 +202,31 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     id: '09_103_1',
     cmd: '09_103_1',
     title: '09_103_1',
-    view: 'doc_09_103_1',
+    view: 'd103_1',
   },
   {
     id: '09_301_2',
     cmd: '09_301_2',
     title: '09_301_2',
-    view: 'doc_09_301_2',
+    view: 'd301_2',
   },
   {
     id: '09_204_3',
     cmd: '09_204_3',
     title: '09_204_3',
-    view: 'doc_09_204_3',
+    view: 'd204_3',
   },
   {
     id: '09_205_4',
     cmd: '09_205_4',
     title: '09_205_4',
-    view: 'doc_09_205_4',
+    view: 'd205_4',
   },
   {
     id: '09_102_5',
     cmd: '09_102_5',
     title: '09_102_5',
-    view: 'doc_09_102_5',
+    view: 'd102_5',
   },
   {
     id: 'help_67',
@@ -489,11 +489,11 @@ export default function App() {
     else if (currentView === 'doc_08_102_25') recordLetterUnlock('08_102_25');
     else if (currentView === 'doc_08_lo_3') recordLetterUnlock('08_lo_3');
     else if (currentView === 'doc_08_205_4') recordLetterUnlock('08_205_4');
-    else if (currentView === 'doc_09_103_1') recordLetterUnlock('09_103_1');
-    else if (currentView === 'doc_09_301_2') recordLetterUnlock('09_301_2');
-    else if (currentView === 'doc_09_204_3') recordLetterUnlock('09_204_3');
-    else if (currentView === 'doc_09_205_4') recordLetterUnlock('09_205_4');
-    else if (currentView === 'doc_09_102_5') recordLetterUnlock('09_102_5');
+    else if (currentView === 'd103_1') recordLetterUnlock('09_103_1');
+    else if (currentView === 'd301_2') recordLetterUnlock('09_301_2');
+    else if (currentView === 'd204_3') recordLetterUnlock('09_204_3');
+    else if (currentView === 'd205_4') recordLetterUnlock('09_205_4');
+    else if (currentView === 'd102_5') recordLetterUnlock('09_102_5');
     else if (currentView === 'doc_help_67') recordLetterUnlock('help_67');
     else if (currentView === 'doc_ouo') recordLetterUnlock('ouo');
     else if (currentView === 'letter_ridge_lodge') recordLetterUnlock('inspect_ri');
@@ -1351,27 +1351,27 @@ if (saveMessage !== null) {
     } else if (cmd === '09_103_1') {
       // 劇情文件指令：導向 09_103_1 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_09_103_1');
+      setCurrentView('d103_1');
       setHintMessage(null);
      } else if (cmd === '09_301_2') {
       // 劇情文件指令：導向 09_301_2 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_09_301_2');
+      setCurrentView('d301_2');
       setHintMessage(null);
      } else if (cmd === '09_204_3') {
       // 劇情文件指令：導向 09_204_3 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_09_204_3');
+      setCurrentView('d204_3');
       setHintMessage(null);
      } else if (cmd === '09_205_4') {
       // 劇情文件指令：導向 09_205_4 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_09_205_4');
+      setCurrentView('d205_4');
       setHintMessage(null);
      } else if (cmd === '09_102_5') {
       // 劇情文件指令：導向 09_102_5 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_09_102_5');
+      setCurrentView('d102_5');
       setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
@@ -5363,7 +5363,7 @@ useEffect(() => {
               )}
 
       {/* VIEW: 09_103_1 Story Document View */}
-      {currentView === 'doc_09_103_1' && (
+      {currentView === 'doc_09_03_1' && (
         <div
           className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
           onClick={(e) => e.stopPropagation()}
@@ -5411,6 +5411,60 @@ useEffect(() => {
 
               <p className="pt-2 opacity-90">
                 接著一陣天旋地轉的眩暈襲來——
+              </p>
+            </div>
+      
+            {/* Bottom Footer */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* VIEW: 09_204_3 Story Document View */}
+      {currentView === 'doc_09_204_3' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Minimalist Return Button */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+      
+          {/* Letter Envelope Box */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* Top Header */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                09_204_3
+              </span>
+            </div>
+      
+            {/* Letter Content Area */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              <p>
+                迷迷糊糊回到房間後，<strong><em>《小星星》</em></strong>的旋律仍在腦海迴盪，喚起了她對過往與初戀的記憶。
+              </p>
+
+              <p className="pt-2 opacity-85">
+                她躺上冰冷的床，在悲傷中緩緩睡去。
               </p>
             </div>
       
