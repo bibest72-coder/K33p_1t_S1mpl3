@@ -6015,7 +6015,338 @@ useEffect(() => {
           </div>
         </div>
       )}
+      {/* VIEW: 10_204_3 Story Document View */}
+      {currentView === 'doc_10_204_3' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                10_204_3
+              </span>
+            </div>
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊芙</strong>還沉浸在睡眠中~
+              </p>
+            </div>
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       
+      {/* VIEW: 10_205_4 Story Document View */}
+      {currentView === 'doc_10_205_4' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                10_205_4
+              </span>
+            </div>
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">盧米</strong>睜開眼，深了個懶腰。
+              </p>
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「我感覺自己做了個有趣的夢呢！！但我每次醒來都會忘記...QQ」
+                </span>
+              </div>
+              <p className="pl-6 sm:pl-7">
+                邊抱怨著，肚子傳來咕嚕嚕的叫聲。
+              </p>
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「不知道其他人醒沒...先去食堂（Cafeteria）看看有沒有能吃的東西。」
+                </span>
+              </div>
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">Lumi</strong>
+                蹦蹦跳跳地拋下棉被，直直前往食堂（Cafeteria）。
+              </p>
+              <p className="pl-6 sm:pl-7">
+                （<strong className="font-bold italic">彤彤醬</strong>：嘿嘿~ 我又來提示了www 在這一話所有人都在房間裡....除了<strong className="font-bold italic">Ash</strong>….）
+                <br />
+                <span className={isDark ? 'text-black' : 'text-white'}>11_CA_45</span>
+              </p>
+            </div>
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
+      
+      {/* VIEW: 10_102_5 Story Document View */}
+      {currentView === 'doc_10_102_5' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                10_102_5
+              </span>
+            </div>
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">Iris</strong> 睜開眼，看著窗外的大雨好像有什麼心事。
+              </p>
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「一切都會好的...」</span>
+              </div>
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">Iris</strong>
+                起身將被子摺好後，前往了食堂（Cafeteria）。
+              </p>
+            </div>
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
+      {/* VIEW: 10_103_1 Story Document View */}
+      {currentView === 'doc_10_103_1' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+      
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                10_103_1
+              </span>
+            </div>
+      
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              <p className="pl-6 sm:pl-7">
+                一睜開眼，<strong className="font-bold italic">瑪拉</strong>
+                發現自己在一個儲藏室裡，借著門板上方那排狹窄{' '}
+                <strong
+                  onClick={() => processCommand('inspect_wi')}
+                  className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                    isDark
+                      ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                      : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                  }`}
+                  title="可調查物件：點擊或輸入 inspect_wi"
+                >
+                  氣窗（Window）
+                </strong>{' '}
+                透進來的微弱光線，<strong className="font-bold italic">瑪拉</strong>
+                迅速掃視了一圈這間位於走廊盡頭的小儲藏室。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                空間比想像中還要狹窄，空氣裡瀰漫著陳年木頭、粉筆灰與過期清潔劑混雜的悶熱氣味。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                靠牆的角落裡，幾張缺了角、或是桌面刻滿塗鴉的{' '}
+                <strong
+                  onClick={() => processCommand('inspect_de')}
+                  className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                    isDark
+                      ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                      : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                  }`}
+                  title="可調查物件：點擊或輸入 inspect_de"
+                >
+                  廢棄課桌椅（Desk）
+                </strong>{' '}
+                層層疊疊地堆成一座小山，表面積了一層厚厚的灰，看起來已經很久沒人動過。另一側的牆邊則散落著幾把早已開花的舊掃把、生鏽的鐵製畚斗，還有幾個疊在一起的紅色塑膠水桶，旁邊還塞著幾箱蒙塵的{' '}
+                <strong
+                  onClick={() => processCommand('inspect_po')}
+                  className={`inline-block font-bold italic cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+                    isDark
+                      ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                      : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+                  }`}
+                  title="可調查物件：點擊或輸入 inspect_po"
+                >
+                  舊海報（Poster）與雜物
+                </strong>。
+              </p>
+      
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「這是哪……？」</span>
+              </div>
+      
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「有人嗎……？」</span>
+              </div>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">瑪拉</strong>
+                嘗試開門，但門被鎖著，外面也沒有人回應。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                光線在昏暗的室內切出一道斜影，細小的灰塵在光束裡無聲地浮動。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                除了這些被學校遺忘的淘汰品之外，光禿禿的水泥牆面上連個掛鉤或置物架都沒有。在這種平時根本沒人會進來的雜物間裡，要找到備用鑰匙的機率恐怕微乎其微。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                頭頂感覺有什麼涼涼的，像是液體……我伸手摸過去，是血。
+              </p>
+      
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「怎麼回事……」</span>
+              </div>
+      
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「還是先想辦法出去吧……」</span>
+              </div>
+            </div>
+      
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
         <div 
