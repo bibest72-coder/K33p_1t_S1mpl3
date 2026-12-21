@@ -5422,6 +5422,237 @@ useEffect(() => {
         </div>
       )}
 
+      {/* VIEW: 09_TO_2 Story Document View */}
+      {currentView === 'doc_09_to_2' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Minimalist Return Button */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+
+          {/* Letter Envelope Box */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* Top Header */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                09_TO_2
+              </span>
+            </div>
+
+            {/* Letter Content Area */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-4">
+              <p className="pl-6 sm:pl-7">
+                我沒有回到房間，而是穿過空無一人的三樓走廊。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                通往上層的階梯隱沒在濃重的陰影裡。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                我沒有猶豫，拖著沉重的步伐一步步踏了上去。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                通往<strong className="font-bold italic">頂樓（TOP）</strong>的鐵門被鎖住了。
+              </p>
+
+              {/* Speaker 2 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「該死……」</span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                我煩躁地用力推了幾下，正準備放棄轉身時——
+              </p>
+
+              <p className="pl-6 sm:pl-7 font-bold tracking-widest">
+                喀——
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                那枚生鏽的鎖頭硬生生被我撞斷，我也順勢踏上了<strong className="font-bold italic">頂樓</strong>。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                狂風夾雜著刺骨的冰雨迎面撲來，<strong className="font-bold italic">頂樓</strong>邊緣只有一圈生鏽的矮欄杆，在閃電下泛著冷光。
+              </p>
+
+              {/* Speaker 2 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「這裡怎麼會有<strong className="font-bold italic">儲藏室</strong>？這樣不會受潮嗎？」
+                </span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                好奇心驅使我走近，伸手推開了<strong className="font-bold italic">儲藏室</strong>的門。
+              </p>
+
+              {/* Speaker 2 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「……」</span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                畫滿刮痕的舊課桌椅。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                那股潮濕、帶著鐵鏽味的氣息，一下子全湧了上來。
+              </p>
+
+              {/* Speaker 2 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「為什麼……」</span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                砸在身上的雨水，此刻只剩下徹骨的寒冷。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                耳邊突然傳來無數刺耳的嘻笑聲。
+              </p>
+
+              {/* Speaker 2 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「不……不、不，不！滾！都給我滾！！」
+                </span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                不管我喊得多大聲、哭得多慘，樓下的住戶都像是沒聽見一樣。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                而我，也沒力氣去管他們了。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                雙腿一軟，我摔坐在積水的地上。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                這一摔，剛好讓幻影與現實重疊。
+              </p>
+
+              {/* Speaker 2 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「不……」</span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                帶頭的女人掛著微笑，朝我一步步靠近。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                冷風把我的衣服吹得獵獵作響，但胸口那股壓抑了多年的怒火與絕望，比任何時候都要滾燙。
+              </p>
+
+              {/* Speaker 2 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name2}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「……我受夠了。」</span>
+              </div>
+
+              <p className="pl-6 sm:pl-7">
+                我想站起來，雨水卻把地面浸得濕滑無比。
+              </p>
+
+              <p className="pl-6 sm:pl-7">
+                腳下一打滑，整個人又一次往後倒去——
+                <br />
+                背後，是那圈生鏽的矮欄杆，和欄杆外面，深不見底的漆黑。
+              </p>
+
+              <p className="pl-6 sm:pl-7 pt-3 font-bold tracking-widest">
+                碰——
+              </p>
+            </div>
+
+            {/* Bottom Footer */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
+      
       {/* VIEW: 09_204_3 Story Document View */}
       {currentView === 'doc_09_204_3' && (
         <div
