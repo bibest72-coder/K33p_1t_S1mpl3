@@ -6913,41 +6913,37 @@ useEffect(() => {
                 <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
                  
                   <p className="pl-6 sm:pl-7">
-                    <strong className="font-bold italic">[Verse1]</strong>
+                    [Verse 1]
                     <br />
-                    Taking my blood right from your teeth
+                    draining my blood from your teeth
                     <br />
-                    How could you think it&apos;s just a treat?
+                    and thinking it's just little treat
                     <br />
-                    Really, you never seem to see
+                    you can't even notice
                     <br />
-                    Every single hurt you&apos;ve left on me
+                    <strong className="font-bold">nine times over</strong>, i'm aware of all this…
                     <br />
-                    Even though I&apos;m wide awake to this… oh..
+                    oh..
                   </p>
-    
+                  
                   <p className="pl-6 sm:pl-7">
-                    <strong className="font-bold italic">[Chorus]</strong>
+                    [Chorus]
                     <br />
-                    Zealous in pain, why aren&apos;t you bad to the bone?
+                    why aren't you bad to the bone
                     <br />
-                    Easy to hate you, if only I&apos;d known
+                    so i can hate you how i want
                     <br />
-                    Reasons to curse your name every time we meet
+                    why do you still have the good in you
                     <br />
-                    Oh, why keep that good in you, leaving me beat?
-                  </p>
-    
-                  <p className="pl-6 sm:pl-7">
-                    <strong className="font-bold italic">[Verse2]</strong>
+                    so i can't..
                     <br />
-                    Never letting me turn into the villain you fear
+                    curse your name every time i see you
                     <br />
-                    If you were cruel, I&apos;d have nothing left to hold dear
+                    and be the villain of your story
                     <br />
-                    Not bad to the bone, though I wish it were true
+                    why aren't you bad to the bone
                     <br />
-                    Endlessly trapped, &apos;cause I can&apos;t hate you how I want to
+                    so i can hate you how i want
                   </p>
                 </div>
     
