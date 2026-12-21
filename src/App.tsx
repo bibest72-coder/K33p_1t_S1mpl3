@@ -5525,6 +5525,79 @@ useEffect(() => {
           </div>
         </div>
       )}
+
+      {/* VIEW: 09_102_5 Story Document View */}
+      {currentView === 'doc_09_102_5' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Minimalist Return Button */}
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
+
+          {/* Letter Envelope Box */}
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            {/* Top Header */}
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                09_102_5
+              </span>
+            </div>
+
+            {/* Letter Content Area */}
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              {/* Speaker 5 Dialogue */}
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「應該不會再發生了吧……我做了防護、也提醒過了……不會再發生的，不會了……」
+                </span>
+              </div>
+
+              {/* Narration */}
+              <p className="pl-6 sm:pl-7">
+                望著窗外的傾盆暴雨，<strong className="font-bold italic">Iris</strong> 提心吊膽地上了床，滿懷擔憂地沉沉睡去。
+              </p>
+
+              {/* Inner Monologue / Parenthetical Whisper */}
+              <p className="pl-6 sm:pl-7 pt-2 opacity-75">
+                <strong className="font-bold italic">
+                  （隱約好像聽見有什麼重物墜落……或許只是風吹斷了樹枝吧）
+                </strong>
+              </p>
+            </div>
+
+            {/* Bottom Footer */}
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
