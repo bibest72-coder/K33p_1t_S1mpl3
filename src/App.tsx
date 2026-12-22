@@ -7458,7 +7458,7 @@ useEffect(() => {
         </div>
 
         <p className="pl-6 sm:pl-7">
-          眾人分頭行動：<strong className="font-bold">瑪拉</strong>留在三樓繼續找，不過她的腳步，似乎走向了通往 <strong className="font-bold"><em>頂樓（Top）</em></strong> 的樓梯。<strong className="font-bold">伊芙</strong>和<strong className="font-bold">盧米</strong>去 <strong className="font-bold"><em>二樓走廊（2F Hall）</em></strong>，<strong className="font-bold">伊里斯</strong>則到 <strong className="font-bold"><em>一樓大廳（Lobby）</em></strong>。
+          眾人分頭行動：<strong className="font-bold">瑪拉</strong>留在三樓繼續找，不過她的腳步，似乎走向了通往 <strong className="font-bold"><em>頂樓（Top）</em></strong> 的樓梯。<strong className="font-bold">伊芙</strong>和<strong className="font-bold">盧米</strong>去 <strong className="font-bold"><em>二樓走廊（2Hall）</em></strong>，<strong className="font-bold">伊里斯</strong>則到 <strong className="font-bold"><em>一樓大廳（Lobby）</em></strong>。
         </p>
       </div>
 
