@@ -7517,7 +7517,7 @@ useEffect(() => {
       <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm flex justify-center items-center">
         <img
           src={`${import.meta.env.BASE_URL}assets/Ash_poster/${
-            isDark ? 'white_ash' : 'black_ash'
+            isDark ? 'black_ash' : 'white_ash'
           }.png`}
           alt="海報"
           className="w-full h-auto object-contain"
