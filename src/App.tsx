@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
+import { Volume2, VolumeX } from 'lucide-react';
 
 type ThemeMode = 'black' | 'white';
 type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_to_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_10_103_1' | 'doc_10_204_3' | 'doc_10_205_4' | 'doc_10_102_5' | 'doc_11_103_1' | 'doc_11_204_3' | 'doc_11_ca_45' | 'doc_12_ca_1345' | 'doc_13_301_1345' | 'doc_14_to_1' | 'doc_14_2h_34' | 'doc_14_lo_5' | 'doc_15_2h_1345' | 'doc_16_309_1' | 'doc_16_2h_34' | 'doc_16_ca_5' | 'doc_help_67' | 'doc_ouo' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'letter_lyrics' | 'letter_letter' | 'letter_map' | 'letter_window' | 'letter_desk' | 'letter_poster' | 'letter_school_desk_set' | 'list' ;
@@ -485,6 +486,8 @@ export default function App() {
   const [inputValue, setInputValue] = useState('');
   const [miniInputValue, setMiniInputValue] = useState('');
   const [hintMessage, setHintMessage] = useState<string | null>(null);
+  const [isBgmMuted, setIsBgmMuted] = useState(false);
+  const isBgmMutedRef = useRef(false);
 
 
       const [cofferCode, setCofferCode] = useState({
@@ -850,7 +853,7 @@ useEffect(() => {
 
   let starting = false;
   const startBgm = () => {
-    if (!bgm.paused || starting) return;
+    if (isBgmMutedRef.current || !bgm.paused || starting) return;
     starting = true;
 
     void bgm.play()
@@ -876,6 +879,22 @@ useEffect(() => {
     bgmAudioRef.current = null;
   };
 }, []);
+  const toggleBackgroundMusic = () => {
+  const muted = !isBgmMutedRef.current;
+  isBgmMutedRef.current = muted;
+  setIsBgmMuted(muted);
+
+  const bgm = bgmAudioRef.current;
+  if (!bgm) return;
+
+  if (muted) {
+    bgm.pause();
+  } else {
+    void bgm.play().catch((error) => {
+      console.warn('[音樂] 背景音樂無法播放', error);
+    });
+  }
+};
 const startRain = () => {
   const rain = rainAudioRef.current;
   if (rain && rain.paused) {
@@ -2150,6 +2169,29 @@ useEffect(() => {
           title="切換黑白模式 (快捷鍵: Ctrl+T)"
         >
           {isDark ? '[ SWITCH TO WHITE ]' : '[ SWITCH TO BLACK ]'}
+        </button>
+        <button
+          type="button"
+          onPointerDown={(e) => e.stopPropagation()}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') e.stopPropagation();
+          }}
+          onClick={(e) => {
+            e.stopPropagation();
+            toggleBackgroundMusic();
+          }}
+          aria-label={isBgmMuted ? '開啟背景音樂' : '關閉背景音樂'}
+          aria-pressed={isBgmMuted}
+          title={isBgmMuted ? '開啟背景音樂' : '關閉背景音樂'}
+          className={`fixed top-16 right-6 z-50 flex h-10 w-10 items-center justify-center border-2 cursor-pointer ${
+            isDark
+              ? 'border-white bg-black text-white hover:bg-white hover:text-black'
+              : 'border-black bg-white text-black hover:bg-black hover:text-white'
+          }`}
+        >
+          {isBgmMuted
+            ? <VolumeX size={20} aria-hidden="true" />
+            : <Volume2 size={20} aria-hidden="true" />}
         </button>
 
       {/* VIEW 1: Terminal / Input Bar View */}
