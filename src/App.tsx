@@ -7841,6 +7841,167 @@ useEffect(() => {
     </div>
   </div>
 )}
+
+      {/* VIEW: 15_2h_1345 Story Document View */}
+{currentView === 'doc_15_2h_1345' && (
+  <div
+    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+    onClick={(e) => e.stopPropagation()}
+  >
+    <div className="w-full flex justify-start mb-4">
+      <button
+        type="button"
+        onClick={handleBack}
+        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+          isDark
+            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+            : 'border-black hover:bg-black hover:text-white bg-white text-black'
+        }`}
+        title="返回 (Esc)"
+      >
+        [ ◄ 返回 ]
+      </button>
+    </div>
+
+    <div
+      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+        isDark ? 'border-white bg-black' : 'border-black bg-white'
+      }`}
+    >
+      <div className="flex items-center justify-between border-b pb-4 mb-6">
+        <span className="text-xl sm:text-2xl font-bold tracking-wider">
+          15_2H_1345
+        </span>
+      </div>
+
+      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+        <p className="pl-6 sm:pl-7">
+          我趕到時，<strong className="font-bold">盧米</strong>坐在地上摀著臉，<strong className="font-bold">伊芙</strong>臉色蒼白地坐在她旁邊。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「怎麼回事？」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          我靠近了一些。
+          <br />
+          <strong className="font-bold">伊芙</strong>有一瞬看起來想阻止我，但後來放棄了。
+          <br />
+          我往下一看……
+          <br />
+          呼吸猛地一滯，胃裡一陣翻攪，耳邊彷彿又響起夢裡那聲沉悶的撞擊聲。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name3}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「那姿勢……看起來像是從高處——」</span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name4}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「別、別說了……！嗚……」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          我沉默著……想起昨晚的夢。
+          <br />
+          空氣彷彿凝固了，眾人陷入一片死寂，只剩下窗外無止盡的雨聲。
+        </p>
+
+        <p className="pl-6 sm:pl-7">
+          <strong className="font-bold">伊里斯</strong>這時才趕到。
+          <br />
+          她臉色蒼白得嚇人，眼底湧動著濃得化不開的悲傷與自責。
+          <br />
+          她湊近往樓下看，嘴唇微微顫抖。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name5}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「又來不及了……」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          站在一旁的我隱約聽見了這句話。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「『又』……？」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          <strong className="font-bold">Iris</strong> 猛地回過神，迅速掩去眼底的情緒。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name5}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「……沒什麼。你們緩一緩，別再看了，我去處理一下。」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          隨後<strong className="font-bold">伊里斯</strong>往樓下 <strong className="font-bold"><em>大廳（Lobby）</em></strong> 走去。
+          <br />
+          <strong className="font-bold">伊里斯</strong>下樓後，我們其他人也陸續跟了下去。
+        </p>
+
+        <p className="pl-6 sm:pl-7 opacity-80">
+          沒有人想待在那扇窗旁邊……
+        </p>
+      </div>
+
+      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+        <span>END OF LETTER</span>
+      </div>
+    </div>
+  </div>
+)}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
