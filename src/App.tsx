@@ -6381,6 +6381,418 @@ useEffect(() => {
           </div>
         </div>
       )}
+
+      {/* VIEW: 11_103_1 Story Document View */}
+{currentView === 'doc_11_103_1' && (
+  <div
+    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+    onClick={(e) => e.stopPropagation()}
+  >
+    <div className="w-full flex justify-start mb-4">
+      <button
+        type="button"
+        onClick={handleBack}
+        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+          isDark
+            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+            : 'border-black hover:bg-black hover:text-white bg-white text-black'
+        }`}
+        title="返回 (Esc)"
+      >
+        [ ◄ 返回 ]
+      </button>
+    </div>
+
+    <div
+      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+        isDark ? 'border-white bg-black' : 'border-black bg-white'
+      }`}
+    >
+      <div className="flex items-center justify-between border-b pb-4 mb-6">
+        <span className="text-xl sm:text-2xl font-bold tracking-wider">
+          11_103_1
+        </span>
+      </div>
+
+      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+        <p className="pl-6 sm:pl-7">
+          還沒想到怎麼出去，倒是先等來了門把轉動的聲音。
+          <br />
+          門把「喀噠」一聲轉動，刺眼的走廊光線瞬間灌了進來。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「是——」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          話音未落，幾道逆光的身影已經堵住了門口。為首的是個染著淺色頭髮、一臉不耐煩的男生，身旁跟著一個神情刻薄的女生；而躲在他們身後探出半張臉的，是個眼眶紅紅、抱著書本，看起來楚楚可憐的女孩。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生女人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「哎呦，我還以為我們家『大天才』已經自己開鎖出來了呢？怎麼還縮在角落啊，像隻老鼠一樣，真夠噁心的。」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          陌生男人嗤笑一聲，大搖大擺地走進來，一腳踢翻旁邊的紅色水桶。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生男人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「拜託，他要真有本事，也不會連親生爸媽都嫌丟臉不想管他，在班上活得跟過街老鼠一樣了。」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          周圍的跟班立刻爆出一陣哄笑。躲在後面的女孩輕輕拉了拉陌生男人的衣角，聲音軟糯，帶著哭腔：
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            柔弱女
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「算、算了吧……你們別這樣說他了。我知道他不是故意把我的筆記弄髒，也不是故意推我的……都是我不好，我不該靠近他的……」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          說著說著，眼淚就像斷了線的珠子一樣掉了下來。
+          <br />
+          陌生女人立刻心疼地回頭拍拍她的背，轉過頭時，眼神瞬間變得兇狠。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生女人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「妳就是太善良了，才會一直被這種人欺負！幹嘛替這種垃圾說話？」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          <strong className="font-bold">瑪拉</strong>皺緊眉頭，額角滲出的血順著臉頰滑落。
+          <br />
+          我根本不認識眼前這群人，更不知道他們在說什麼，但那股被人聯手栽贓、百口莫辯的窒息感，卻像毒蛇一樣死死纏住了她的心臟。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「我根本不認識你們……你們在胡說八道什麼？」
+          </span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生男人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「哈？你現在是想裝失憶嗎？」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          他往前逼近一步，伸手用力戳著<strong className="font-bold">瑪拉</strong>的額頭，把我推得連連後退。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生男人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「敢做不敢當啊？平時看你一副清高、不屑跟任何人說話的死樣子，背地裡卻專挑軟柿子欺負。你這種人，活著到底有什麼用？」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          柔弱女吸了吸鼻子，怯生生地看著<strong className="font-bold">瑪拉</strong>，一副鼓起很大勇氣的模樣。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            柔弱女
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「沒關係的……只要你現在跟我道個歉，我真的不會跟老師說的，你別生氣好不好……」
+          </span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生女人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「道什麼歉？這種不知感恩的東西，跟他講道理根本是浪費口水！」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7 font-bold tracking-widest">
+          「啪！」
+        </p>
+
+        <p className="pl-6 sm:pl-7">
+          一記狠戾的耳光毫無預警地甩在<strong className="font-bold">瑪拉</strong>臉上，力道大得讓我耳膜嗡嗡作響，嘴角瞬間嚐到濃重的鐵鏽味。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生女人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            （厭惡地甩了甩手，像沾到了什麼髒東西）「聽見沒有？人家那麼善良不跟你計較，你還擺這張臭臉給誰看？」
+          </span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「我憑什麼要道歉——！」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          <strong className="font-bold">瑪拉</strong>剛抬起頭，腹部就挨了陌生男人一記重踢！劇痛讓我整個人蜷縮起來，膝蓋重重砸在冰冷的水泥地上，狼狽得連呼吸都困難。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生男人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「操，還敢頂嘴？」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          他一腳踩在她的肩膀上，居高臨下地冷笑。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生男人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「給我好好跪著！今天不把你這身賤骨頭打服，你還真以為自己是什麼人物了！」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          柔弱女摀住嘴巴，一臉「好可怕、好不忍心」的表情往後退了一步。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            柔弱女
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「呀……別打臉，萬一被老師發現就不好了……」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          聽見這句話，陌生男人笑得更猖狂了，甚至掏出手機，對準跪在地上的<strong className="font-bold">瑪拉</strong>：
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生男人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「放心，有分寸。來，笑一個，這張跪地求饒的帥照一定要發到全年級群組裡，讓大家好好欣賞一下我們班的『大英雄』——」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          看著那支對準自己的鏡頭，看著那幾張扭曲得意的嘴臉，還有角落裡那個低著頭、嘴角卻隱約勾起一絲得逞笑意的女孩——
+          <br />
+          <strong className="font-bold">瑪拉</strong>的瞳孔猛地一縮。心底那股不屬於我、卻積壓了太久的絕望與怒火，在這一瞬間徹底炸開！
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「……去死吧！」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          她雙手猛地撐地，在眾人還沒反應過來之前暴起，像頭被逼到絕境的野獸一樣，朝著拿手機的男人狠狠撞了過去！
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            陌生男人
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「操！你瘋了——！」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7 font-bold tracking-widest">
+          「砰！」
+        </p>
+
+        <p className="pl-6 sm:pl-7">
+          兩人重重撞在一起，手機飛了出去，<strong className="font-bold">儲藏室</strong>裡頓時尖叫與怒罵聲四起。<strong className="font-bold">瑪拉</strong>憑著一股近乎自毀的狠勁，死死揪住對方的衣領揮拳。混亂中，另外幾個人也紅著眼撲了上來，拳腳雨點般落在她背上與肋骨上。
+          <br />
+          在激烈的拉扯與推擠中，<strong className="font-bold">瑪拉</strong>腳下一滑，被人狠狠往前一推——
+          <br />
+          重心徹底失衡，整個人直直往後倒去。
+        </p>
+
+        <p className="pl-6 sm:pl-7 font-bold tracking-widest">
+          「咚！！」
+        </p>
+
+        <p className="pl-6 sm:pl-7">
+          後腦勺結結實實地撞上了身後堆疊的廢棄課桌椅桌角，尖銳的劇痛在顱內瞬間炸開，視野在這一秒徹底陷入黑暗——
+        </p>
+
+        <div className="pt-4 border-t border-dashed border-current/20" />
+
+        <p className="pl-6 sm:pl-7 opacity-80">
+          早上了……
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「那到底是什麼鬼夢……」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          就在此時，他肚子傳來了咕嚕聲……
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「……算了，還是去 <strong className="font-bold"><em>食堂（Cafeteria）</em></strong> 一趟吧。」
+          </span>
+        </div>
+      </div>
+
+      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+        <span>END OF LETTER</span>
+      </div>
+    </div>
+  </div>
+)}
+      
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
         <div 
