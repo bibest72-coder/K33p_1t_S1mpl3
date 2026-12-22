@@ -658,16 +658,19 @@ export default function App() {
   }, [currentView]);
 
       const handleBack = () => {
-      stopStoryAudio();
-    
-      if (currentView === 'list') {
-        setCurrentView('terminal');
-      } else {
-        setCurrentView('list');
-      }
-    
-      setHintMessage(null);
-    };
+        stopStoryAudio();
+      
+        if (currentView === 'list') {
+          setCurrentView('terminal');
+        } else if (currentView.startsWith('letter_')) {
+          // 物件頁返回進入它時記錄的來源：可為話、章節或 list
+          setCurrentView(previousView);
+        } else {
+          setCurrentView('list');
+        }
+      
+        setHintMessage(null);
+      };
 
   // User name state with localStorage persistence (已初始化為預設值 'User')
   const [userName, setUserName] = useState<string>(() => {
