@@ -9250,19 +9250,17 @@ useEffect(() => {
             每天睜開眼就像是一場折磨，什麼時候才能結束……
           </p>
         </div>
-        <p>
-          <span
-    aria-hidden="true"
-    className={`select-none ${isDark ? 'text-black' : 'text-white'}`}
-  >
-    09_TO_2
-  </span>
-        </p>
       </div>
 
       {/* Bottom Letter Footer / Divider */}
       <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
         <span>END OF LETTER</span>
+        <span
+    aria-hidden="true"
+    className={`select-none ${isDark ? 'text-black' : 'text-white'}`}
+  >
+    09_TO_2
+  </span>
       </div>
     </div>
   </div>
