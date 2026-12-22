@@ -5645,9 +5645,29 @@ useEffect(() => {
               <p>
                 空氣裡瀰漫著淡淡的消毒水味.... 說也奇怪，眼前的這一切非但沒有讓我感到陌生，反而有種說不出的熟悉感，就好像……我曾經在這裡長年生活過一樣。
               </p>
+              
+              <p>
+                突然間，病房的模樣變成了一個屋頂
+              </p>
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「……這是？」
+                </span>
+              </div>
+              <p>
+                雨下在身上，瑪拉正要環顧四周結果腳一滑…往後…
+              </p>
 
               <p className="pt-2 opacity-90">
-                接著一陣天旋地轉的眩暈襲來——
+                一陣天旋地轉的眩暈襲來——
               </p>
             </div>
       
