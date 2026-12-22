@@ -784,6 +784,7 @@ export default function App() {
 
   // 音效：雨聲與三下敲門
 const rainAudioRef = useRef<HTMLAudioElement | null>(null);
+const bgmAudioRef = useRef<HTMLAudioElement | null>(null);
 const knockAudioRef = useRef<HTMLAudioElement | null>(null);
 const knockTimersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
 const typewriterAudioContextRef = useRef<AudioContext | null>(null);
@@ -836,7 +837,45 @@ useEffect(() => {
     knockTimersRef.current.forEach(clearTimeout);
   };
 }, []);
+  
+useEffect(() => {
+  const bgm = new Audio(
+    `${import.meta.env.BASE_URL}assets/audio/backgroundmusic.m4a`
+  );
 
+  bgm.loop = true;
+  bgm.volume = 0.1; // 可依實際聽感調整
+  bgm.preload = 'auto';
+  bgmAudioRef.current = bgm;
+
+  let starting = false;
+  const startBgm = () => {
+    if (!bgm.paused || starting) return;
+    starting = true;
+
+    void bgm.play()
+      .then(() => {
+        window.removeEventListener('pointerdown', startBgm);
+        window.removeEventListener('keydown', startBgm);
+      })
+      .catch((error) => {
+        starting = false;
+        console.warn('[音樂] 背景音樂無法播放，等待使用者操作後重試', error);
+      });
+  };
+
+  startBgm();
+  window.addEventListener('pointerdown', startBgm);
+  window.addEventListener('keydown', startBgm);
+
+  return () => {
+    window.removeEventListener('pointerdown', startBgm);
+    window.removeEventListener('keydown', startBgm);
+    bgm.pause();
+    bgm.currentTime = 0;
+    bgmAudioRef.current = null;
+  };
+}, []);
 const startRain = () => {
   const rain = rainAudioRef.current;
   if (rain && rain.paused) {
