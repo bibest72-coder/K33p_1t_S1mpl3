@@ -3,7 +3,7 @@ import { processSaveCommand, updateRemember } from './saveSystem';
 import { Volume2, VolumeX } from 'lucide-react';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_to_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_10_103_1' | 'doc_10_204_3' | 'doc_10_205_4' | 'doc_10_102_5' | 'doc_11_103_1' | 'doc_11_204_3' | 'doc_11_ca_45' | 'doc_12_ca_1345' | 'doc_13_301_1345' | 'doc_14_to_1' | 'doc_14_2h_34' | 'doc_14_lo_5' | 'doc_15_2h_1345' | 'doc_16_309_1' | 'doc_16_2h_34' | 'doc_16_ca_5' | 'doc_help_67' | 'doc_ouo' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'letter_lyrics' | 'letter_letter' | 'letter_map' | 'letter_window' | 'letter_desk' | 'letter_poster' | 'letter_school_desk_set' | 'list' ;
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_to_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_10_103_1' | 'doc_10_204_3' | 'doc_10_205_4' | 'doc_10_102_5' | 'doc_11_103_1' | 'doc_11_204_3' | 'doc_11_ca_45' | 'doc_12_ca_1345' | 'doc_13_301_1345' | 'doc_14_to_1' | 'doc_14_2h_34' | 'doc_14_lo_5' | 'doc_15_2h_1345'| 'doc_16_lo_1345' | 'doc_17_309_1' | 'doc_17_2h_34' | 'doc_17_ca_5' | 'doc_help_67' | 'doc_ouo' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'letter_lyrics' | 'letter_letter' | 'letter_map' | 'letter_window' | 'letter_desk' | 'letter_poster' | 'letter_school_desk_set' | 'list' ;
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -308,22 +308,28 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     view: 'doc_15_2h_1345',
   },
   {
-    id: '16_309_1',
-    cmd: '16_309_1',
-    title: '16_309_1',
-    view: 'doc_16_309_1',
+  id: '16_lo_1345',
+  cmd: '16_LO_1345',
+  title: '16_LO_1345',
+  view: 'doc_16_lo_1345',
+  },
+  {
+    id: '17_309_1',
+    cmd: '17_309_1',
+    title: '17_309_1',
+    view: 'doc_17_309_1',
   },
    {
-    id: '16_2h_34',
-    cmd: '16_2H_34',
-    title: '16_2H_34',
-    view: 'doc_16_2h_34',
+    id: '17_2h_34',
+    cmd: '17_2H_34',
+    title: '17_2H_34',
+    view: 'doc_17_2h_34',
   },
    {
-    id: '16_ca_5',
-    cmd: '16_CA_5',
-    title: '16_CA_5',
-    view: 'doc_16_ca_5',
+    id: '17_ca_5',
+    cmd: '17_CA_5',
+    title: '17_CA_5',
+    view: 'doc_17_ca_5',
   },
   {
     id: 'help_67',
@@ -631,9 +637,10 @@ export default function App() {
     else if (currentView === 'doc_14_2h_34') recordLetterUnlock('14_2h_34');
     else if (currentView === 'doc_14_lo_5') recordLetterUnlock('14_lo_5');
     else if (currentView === 'doc_15_2h_1345') recordLetterUnlock('15_2h_1345');
-    else if (currentView === 'doc_16_309_1') recordLetterUnlock('16_309_1');
-    else if (currentView === 'doc_16_2h_34') recordLetterUnlock('16_2h_34');
-    else if (currentView === 'doc_16_ca_5') recordLetterUnlock('16_ca_5');
+    else if (currentView === 'doc_16_lo_1345') recordLetterUnlock('16_lo_1345');
+    else if (currentView === 'doc_17_309_1') recordLetterUnlock('17_309_1');
+    else if (currentView === 'doc_17_2h_34') recordLetterUnlock('17_2h_34');
+    else if (currentView === 'doc_17_ca_5') recordLetterUnlock('17_ca_5');
     else if (currentView === 'doc_help_67') recordLetterUnlock('help_67');
     else if (currentView === 'doc_ouo') recordLetterUnlock('ouo');
     else if (currentView === 'letter_ridge_lodge') recordLetterUnlock('inspect_ri');
@@ -1640,20 +1647,25 @@ if (saveMessage !== null) {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
       setCurrentView('doc_15_2h_1345');
       setHintMessage(null);
-      } else if (cmd === '16_309_1') {
-      // 劇情文件指令：導向 16_309_1 劇情頁面
+      // 劇情文件指令：導向 16_lo_1345 劇情頁面
+      } else if (cmd === '16_lo_1345') {
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_16_309_1');
+      setCurrentView('doc_16_lo_1345');
+      setHintMessage(null);   
+      } else if (cmd === '17_309_1') {
+      // 劇情文件指令：導向 17_309_1 劇情頁面
+      setPreviousView(currentView === 'list' ? 'list' : 'terminal');
+      setCurrentView('doc_17_309_1');
       setHintMessage(null);
-      } else if (cmd === '16_2h_34') {
-      // 劇情文件指令：導向 16_2h_34 劇情頁面
+      } else if (cmd === '17_2h_34') {
+      // 劇情文件指令：導向 17_2h_34 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_16_2h_34');
+      setCurrentView('doc_17_2h_34');
       setHintMessage(null);
-      } else if (cmd === '16_ca_5') {
-      // 劇情文件指令：導向 16_ca_5 劇情頁面
+      } else if (cmd === '17_ca_5') {
+      // 劇情文件指令：導向 17_ca_5 劇情頁面
       setPreviousView(currentView === 'list' ? 'list' : 'terminal');
-      setCurrentView('doc_16_ca_5');
+      setCurrentView('doc_17_ca_5');
       setHintMessage(null);
     } else if (cmd === 'help_67') {
       // 劇情文件指令：導向 HELP_ˊ˙ 劇情頁面
@@ -8119,7 +8131,148 @@ useEffect(() => {
     </div>
   </div>
 )}
+      {/* VIEW: 16_LO_1345 Story Document View */}
+      {currentView === 'doc_16_lo_1345' && (
+        <div
+          className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="w-full flex justify-start mb-4">
+            <button
+              type="button"
+              onClick={handleBack}
+              className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+                isDark
+                  ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+                  : 'border-black hover:bg-black hover:text-white bg-white text-black'
+              }`}
+              title="返回 (Esc)"
+            >
+              [ ◄ 返回 ]
+            </button>
+          </div>
       
+          <div
+            className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+              isDark ? 'border-white bg-black' : 'border-black bg-white'
+            }`}
+          >
+            <div className="flex items-center justify-between border-b pb-4 mb-6">
+              <span className="text-xl sm:text-2xl font-bold tracking-wider">
+                16_LO_1345
+              </span>
+            </div>
+      
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+              <p className="pl-6 sm:pl-7">
+                在<strong className="font-bold italic">大廳</strong>裡，
+                <strong className="font-bold italic">伊里斯</strong>
+                已經穿好雨衣、提著工具站在
+                <strong className="font-bold italic">大門</strong>前。她握住門把，轉了一下，又轉了一下。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊里斯</strong>：「……」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊芙</strong>：「怎麼了？」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊里斯</strong>：「門鎖好像……壞了……」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">瑪拉</strong>：「什麼？打不開？」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊里斯</strong>：「可能是年久失修……故障了。」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">瑪拉</strong>：（
+                <strong className="font-bold italic">伊里斯</strong>
+                ……該不會是故意的……？）「難不成我們要被困在這裡一輩子？」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊芙</strong>：「可以砸窗啊。」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊里斯</strong>：「可以……等雨小一點，或是完全停的時候。」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">盧米</strong>對著
+                <strong className="font-bold italic">窗外</strong>的
+                <strong className="font-bold italic">艾許</strong>，像是祈禱了一下。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">盧米</strong>：「辛苦了……」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊芙</strong>在
+                <strong className="font-bold italic">沙發</strong>上活動了一下筋骨，緩解緊張。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊芙</strong>：「唉……想那麼多幹嘛，休息一下吧。」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊里斯</strong>看著
+                <strong className="font-bold italic">窗外</strong>的暴雨。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                我默默走到<strong className="font-bold italic">大門</strong>，試著轉動門把。
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">瑪拉</strong>：「真的鎖住了……」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                我用沒有人能聽見的聲音低語……
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊里斯</strong>：「你們還會想吃午餐嗎？」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊芙</strong>：「不是很想。」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">瑪拉</strong>：「我比較想去走走。」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">伊里斯</strong>：「好……那我不準備了。不過我會在
+                <strong className="font-bold italic">食堂</strong>，有需要可以過來，晚餐時間見。」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                <strong className="font-bold italic">盧米</strong>：「好……晚餐時間見！」
+              </p>
+      
+              <p className="pl-6 sm:pl-7">
+                我想起了在<strong className="font-bold italic">頂樓</strong>看到的日記背面的數字。
+              </p>
+            </div>
+      
+            <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+              <span>END OF LETTER</span>
+            </div>
+          </div>
+        </div>
+      )}
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
         <div 
