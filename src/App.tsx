@@ -9256,7 +9256,7 @@ useEffect(() => {
         <div className="pt-2 flex items-center justify-between text-xs font-mono">
           <span
             aria-hidden="true"
-            className={`select-none ${isDark ? 'text-black' : 'text-white'}`}
+            className={isDark ? 'text-black' : 'text-white'}
           >
             14_TO_1
           </span>
