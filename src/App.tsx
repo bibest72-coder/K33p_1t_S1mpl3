@@ -5649,16 +5649,18 @@ useEffect(() => {
               <p>
                 突然間，病房的模樣變成了一個屋頂
               </p>
-              <div className="flex items-baseline">
-                <span
-                  className={`shrink-0 whitespace-nowrap font-bold italic ${
-                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                  }`}
-                >
-                  {name1}
+              <div className="relative pl-6 sm:pl-7">
+                <span className="absolute left-0 whitespace-nowrap">
+                  <span
+                    className={`font-bold italic ${
+                      isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                    }`}
+                  >
+                    {name1}
+                  </span>
+                  <span>：</span>
                 </span>
-                <span className="shrink-0">：</span>
-                <span className="min-w-0 flex-1">「這是…？」</span>
+                <span>「這是…？」</span>
               </div>
               <p>
                 雨下在身上，瑪拉正要環顧四周，結果腳一滑…往後…
