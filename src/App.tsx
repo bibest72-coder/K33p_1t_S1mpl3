@@ -9163,6 +9163,108 @@ useEffect(() => {
     </div>
   </div>
 )}
+
+      {/* VIEW: School Desk Set Inspection View (letter_school_desk_set) */}
+{currentView === 'letter_school_desk_set' && (
+  <div
+    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+    onClick={(e) => e.stopPropagation()}
+  >
+    {/* Minimalist Return Button */}
+    <div className="w-full flex justify-start mb-4">
+      <button
+        type="button"
+        onClick={handleBack}
+        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+          isDark
+            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+            : 'border-black hover:bg-black hover:text-white bg-white text-black'
+        }`}
+        title="返回 (Esc)"
+      >
+        [ ◄ 返回 ]
+      </button>
+    </div>
+
+    {/* Document Box */}
+    <div
+      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+        isDark ? 'border-white bg-black' : 'border-black bg-white'
+      }`}
+    >
+      {/* Top Header */}
+      <div className="flex items-center justify-between border-b pb-4 mb-6">
+        <span className="text-xl sm:text-2xl font-bold tracking-wider">
+          課桌椅（<span className="italic">School Desk Set</span>）
+        </span>
+      </div>
+
+      {/* Document Content Area */}
+      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-5">
+        <p>課桌椅上有兩張紙：</p>
+
+        {/* 第一張 */}
+        <div
+          className={`border border-dashed p-4 sm:p-5 space-y-2.5 ${
+            isDark ? 'border-white/50 bg-white/[0.03]' : 'border-black/40 bg-black/[0.02]'
+          }`}
+        >
+          <div className="flex items-center justify-between border-b border-current/20 pb-1.5">
+            <span className="font-bold">【第一張】</span>
+            <span className="font-bold opacity-80">10 月 14 日</span>
+          </div>
+          <p>
+            今天又被關進舊校舍的<strong className="font-bold">儲藏室</strong>了。其實我早就習慣了。不管怎麼解釋、怎麼忍讓，只要她一掉眼淚，所有人就會理所當然地認定都是我的錯。在他們眼裡，我好像連呼吸都是多餘的。
+          </p>
+          <p>
+            額頭不小心撞到了桌角，流了點血，不過沒關係，只要在回家前洗掉，就不會有人發現，也不會有人多問。
+          </p>
+          <p>
+            只是不知道為什麼，最後我好像失控了。明明知道反抗只會換來更慘的下場，卻還是忍不住動了手。
+          </p>
+          <p className="opacity-80">
+            真是可笑……明明什麼都改變不了。
+          </p>
+        </div>
+
+        {/* 第二張 */}
+        <div
+          className={`border border-dashed p-4 sm:p-5 space-y-2.5 ${
+            isDark ? 'border-white/50 bg-white/[0.03]' : 'border-black/40 bg-black/[0.02]'
+          }`}
+        >
+          <div className="flex items-center justify-between border-b border-current/20 pb-1.5">
+            <span className="font-bold">【第二張】</span>
+            <span className="font-bold opacity-80">10 月 21 日</span>
+          </div>
+          <p>
+            今天的午餐又被倒掉了。班上沒有一個人敢看我，甚至連幫我說句話都不敢。
+          </p>
+          <p>
+            他們總愛在背後指指點點，把我的忍耐當成軟弱，把我的沉默當成默認。有時候我真的很想問，到底做錯了什麼，才要這樣每天活在恐懼跟羞辱裡？
+          </p>
+          <p>
+            放學後又被堵了一次，嘴角破了，身上青一塊紫一塊。回到家只能躲進房間，連父母問起，也只能說是不小心摔的。
+          </p>
+          <p className="opacity-80">
+            每天睜開眼就像是一場折磨，什麼時候才能結束……
+          </p>
+        </div>
+        <span
+    aria-hidden="true"
+    className={`select-none ${isDark ? 'text-black' : 'text-white'}`}
+  >
+    09_TO_2
+  </span>
+      </div>
+
+      {/* Bottom Letter Footer / Divider */}
+      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+        <span>END OF LETTER</span>
+      </div>
+    </div>
+  </div>
+)}
       
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
