@@ -8151,7 +8151,7 @@ useEffect(() => {
               [ ◄ 返回 ]
             </button>
           </div>
-      
+
           <div
             className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
               isDark ? 'border-white bg-black' : 'border-black bg-white'
@@ -8162,111 +8162,180 @@ useEffect(() => {
                 16_LO_1345
               </span>
             </div>
-      
-            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+
+            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
               <p className="pl-6 sm:pl-7">
-                在<strong className="font-bold italic">大廳</strong>裡，
-                <strong className="font-bold italic">伊里斯</strong>
+                在<strong className="font-bold"><em>大廳</em></strong>裡，
+                <strong className="font-bold">伊里斯</strong>
                 已經穿好雨衣、提著工具站在
-                <strong className="font-bold italic">大門</strong>前。她握住門把，轉了一下，又轉了一下。
+                <strong className="font-bold"><em>大門</em></strong>
+                前。她握住門把，轉了一下，又轉了一下。
               </p>
-      
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「……」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「怎麼了？」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「門鎖好像……壞了……」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「什麼？打不開？」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「可能是年久失修……故障了。」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  （<strong className="font-bold">伊里斯</strong>……該不會是故意的……？）「難不成我們要被困在這裡一輩子？」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「可以砸窗啊。」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「可以……等雨小一點，或是完全停的時候。」</span>
+              </div>
+
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊里斯</strong>：「……」
+                <strong className="font-bold">盧米</strong>對著
+                <strong className="font-bold"><em>窗外</em></strong>的
+                <strong className="font-bold">艾許</strong>，像是祈禱了一下。
               </p>
-      
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「辛苦了……」</span>
+              </div>
+
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊芙</strong>：「怎麼了？」
+                <strong className="font-bold">伊芙</strong>在
+                <strong className="font-bold"><em>沙發</em></strong>
+                上活動了一下筋骨緩解緊張。
               </p>
-      
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「唉……想那麼多幹嘛，休息一下吧。」</span>
+              </div>
+
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊里斯</strong>：「門鎖好像……壞了……」
+                <strong className="font-bold">伊里斯</strong>看著
+                <strong className="font-bold"><em>窗外</em></strong>的暴雨。
               </p>
-      
+
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">瑪拉</strong>：「什麼？打不開？」
+                我默默走到<strong className="font-bold"><em>大門</em></strong>，試著轉動門把。
               </p>
-      
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「真的鎖住了……」</span>
+              </div>
+
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊里斯</strong>：「可能是年久失修……故障了。」
+                我用沒有人能聽見的聲音低語...
               </p>
-      
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「你們還會想吃午餐嗎？」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name3}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「不是很想。」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「我比較想去走走。」</span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name5}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">
+                  「好……那我不準備了。不過我會在
+                  <strong className="font-bold"><em>食堂</em></strong>，有需要可以過來，晚餐時間見。」
+                </span>
+              </div>
+
+              <div className="flex items-start">
+                <span className={`shrink-0 whitespace-nowrap font-bold ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
+                  {name4}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「好……晚餐時間見！」</span>
+              </div>
+
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">瑪拉</strong>：（
-                <strong className="font-bold italic">伊里斯</strong>
-                ……該不會是故意的……？）「難不成我們要被困在這裡一輩子？」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊芙</strong>：「可以砸窗啊。」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊里斯</strong>：「可以……等雨小一點，或是完全停的時候。」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">盧米</strong>對著
-                <strong className="font-bold italic">窗外</strong>的
-                <strong className="font-bold italic">艾許</strong>，像是祈禱了一下。
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">盧米</strong>：「辛苦了……」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊芙</strong>在
-                <strong className="font-bold italic">沙發</strong>上活動了一下筋骨，緩解緊張。
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊芙</strong>：「唉……想那麼多幹嘛，休息一下吧。」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊里斯</strong>看著
-                <strong className="font-bold italic">窗外</strong>的暴雨。
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                我默默走到<strong className="font-bold italic">大門</strong>，試著轉動門把。
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">瑪拉</strong>：「真的鎖住了……」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                我用沒有人能聽見的聲音低語……
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊里斯</strong>：「你們還會想吃午餐嗎？」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊芙</strong>：「不是很想。」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">瑪拉</strong>：「我比較想去走走。」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">伊里斯</strong>：「好……那我不準備了。不過我會在
-                <strong className="font-bold italic">食堂</strong>，有需要可以過來，晚餐時間見。」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">盧米</strong>：「好……晚餐時間見！」
-              </p>
-      
-              <p className="pl-6 sm:pl-7">
-                我想起了在<strong className="font-bold italic">頂樓</strong>看到的日記背面的數字。
+                我想起了在<strong className="font-bold"><em>頂樓</em></strong>
+                看到的日記背面的數字。
               </p>
             </div>
-      
+
             <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
               <span>END OF LETTER</span>
             </div>
