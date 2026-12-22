@@ -9250,12 +9250,14 @@ useEffect(() => {
             每天睜開眼就像是一場折磨，什麼時候才能結束……
           </p>
         </div>
-        <span
+        <p>
+          <span
     aria-hidden="true"
     className={`select-none ${isDark ? 'text-black' : 'text-white'}`}
   >
     09_TO_2
   </span>
+        </p>
       </div>
 
       {/* Bottom Letter Footer / Divider */}
