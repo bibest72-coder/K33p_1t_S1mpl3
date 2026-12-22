@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { processSaveCommand, updateRemember } from './saveSystem';
 
 type ThemeMode = 'black' | 'white';
-type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_to_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_10_103_1' | 'doc_10_204_3' | 'doc_10_205_4' | 'doc_10_102_5' | 'doc_11_103_1' | 'doc_11_204_3' | 'doc_11_ca_45' | 'doc_12_ca_1345' | 'doc_13_301_1345' | 'doc_14_to_1' | 'doc_14_2h_34' | 'doc_14_lo_5' | 'doc_15_2h_1345' | 'doc_16_309_1' | 'doc_16_2h_34' | 'doc_16_ca_5' | 'doc_help_67' | 'doc_ouo' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'letter_lyrics' | 'letter_letter' | 'letter_map' |  'list' ;
+type ViewMode = 'terminal' | 'letter' | 'easter_egg' | 'doc_01_gr_1' | 'doc_01_lo_25' | 'doc_01_204_3' | 'doc_01_205_4' | 'doc_02_lo_15' | 'doc_02_tr_234' | 'doc_03_103_1' | 'doc_03_lo_2' | 'doc_03_204_35' | 'doc_03_tr_4' | 'doc_04_2h_125' | 'doc_04_ca_34' | 'doc_05_ca_1345' | 'doc_05_301_2' | 'doc_06_103_1' | 'doc_06_ca_2' | 'doc_06_204_3' | 'doc_06_205_4' | 'doc_06_to_5' | 'doc_07_103_1' | 'doc_07_102_235' | 'doc_07_205_4' | 'doc_08_103_1' | 'doc_08_102_25' | 'doc_08_lo_3' | 'doc_08_205_4' | 'doc_09_103_1' | 'doc_09_to_2' | 'doc_09_204_3' | 'doc_09_205_4' | 'doc_09_102_5' | 'doc_10_103_1' | 'doc_10_204_3' | 'doc_10_205_4' | 'doc_10_102_5' | 'doc_11_103_1' | 'doc_11_204_3' | 'doc_11_ca_45' | 'doc_12_ca_1345' | 'doc_13_301_1345' | 'doc_14_to_1' | 'doc_14_2h_34' | 'doc_14_lo_5' | 'doc_15_2h_1345' | 'doc_16_309_1' | 'doc_16_2h_34' | 'doc_16_ca_5' | 'doc_help_67' | 'doc_ouo' | 'letter_ridge_lodge' | 'letter_shiminaseo' | 'letter_promise_date' | 'letter_room_103' | 'letter_notebook' | 'letter_id' | 'letter_nightstand' | 'letter_padlock' | 'letter_dining_table' | 'letter_musicsheet' | 'letter_student_id' | 'letter_coffer' | 'letter_lyrics' | 'letter_letter' | 'letter_map' | 'letter_window' | 'letter_desk' | 'letter_poster' |  'list' ;
 type IntroPhase = 'typing' | 'hold' | 'fade_out' | 'blank' | 'completed';
 
 interface LetterCatalogItem {
@@ -420,6 +420,25 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
   title: '旅店平面圖（Map）',
   view: 'letter_map',
 },
+
+{
+  id: 'inspect_wi',
+  cmd: 'inspect_wi',
+  title: '氣窗（Window）',
+  view: 'letter_window',
+},
+{
+  id: 'inspect_de',
+  cmd: 'inspect_de',
+  title: '廢棄課桌椅（Desk）',
+  view: 'letter_desk',
+},
+{
+  id: 'inspect_po',
+  cmd: 'inspect_po',
+  title: '舊海報 （Poster）',
+  view: 'letter_poster',
+},
 ];
 
 const INTRO_TEXT = "天暗示意\n是時候找地方落腳了...";
@@ -617,6 +636,9 @@ export default function App() {
     else if (currentView === 'letter_lyrics') recordLetterUnlock('inspect_ly');
     else if (currentView === 'letter_letter') recordLetterUnlock('inspect_le');
     else if (currentView === 'letter_map') recordLetterUnlock('inspect_ma');
+    else if (currentView === 'letter_window') recordLetterUnlock('inspect_wi');
+    else if (currentView === 'letter_desk') recordLetterUnlock('inspect_de');
+    else if (currentView === 'letter_poster') recordLetterUnlock('inspect_po');
   }, [currentView]);
 
       const handleBack = () => {
@@ -1642,6 +1664,18 @@ if (saveMessage !== null) {
       } else if (target === 'ma') {
         setPreviousView(currentView);
         setCurrentView('letter_map');
+        setHintMessage(null);
+      } else if (target === 'wi') {
+        setPreviousView(currentView);
+        setCurrentView('letter_window');
+        setHintMessage(null);
+      } else if (target === 'de') {
+        setPreviousView(currentView);
+        setCurrentView('letter_desk');
+        setHintMessage(null);
+      } else if (target === 'po') {
+        setPreviousView(currentView);
+        setCurrentView('letter_poster');
         setHintMessage(null);
       } else if (target === 'sh') {
         // 成功調查「尸米那誰喔 (Shiminaseo)」
