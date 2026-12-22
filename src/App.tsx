@@ -7469,6 +7469,139 @@ useEffect(() => {
   </div>
 )}
 
+      {/* VIEW: 14_TO_1 Story Document View */}
+{currentView === 'doc_14_to_1' && (
+  <div
+    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+    onClick={(e) => e.stopPropagation()}
+  >
+    {/* Minimalist Return Button */}
+    <div className="w-full flex justify-start mb-4">
+      <button
+        type="button"
+        onClick={handleBack}
+        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+          isDark
+            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+            : 'border-black hover:bg-black hover:text-white bg-white text-black'
+        }`}
+        title="返回 (Esc)"
+      >
+        [ ◄ 返回 ]
+      </button>
+    </div>
+
+    {/* Document Box */}
+    <div
+      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+        isDark ? 'border-white bg-black' : 'border-black bg-white'
+      }`}
+    >
+      {/* Top Header */}
+      <div className="flex items-center justify-between border-b pb-4 mb-6">
+        <span className="text-xl sm:text-2xl font-bold tracking-wider">
+          14_TO_1
+        </span>
+      </div>
+
+      {/* Document Content Area */}
+      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「昨天的夢裡……<strong className="font-bold">艾許</strong>好像是在<strong className="font-bold">頂樓</strong>……」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          我打開通往<strong className="font-bold">頂樓</strong>的門，有點卡，但我沒怎麼在意。
+          <br />
+          雨繼續下著，像是為了沖刷什麼。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「嗯……還真的是一間<strong className="font-bold">儲藏室</strong>在<strong className="font-bold">頂樓</strong>……」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          <strong className="font-bold">儲藏室</strong>裡面好像有一些……
+          <span
+            onClick={() => {
+              setPreviousView('doc_14_TO_1');
+              setCurrentView('inspect_sc');
+            }}
+            className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
+              isDark
+                ? 'text-[#fef08a] hover:text-[#fffbeb]'
+                : 'text-[#854d0e] bg-[#fef9c3] px-1 border border-[#facc15]/60 hover:bg-[#fef08a]'
+            }`}
+            title="可調查物件：點擊或輸入 inspect_sc 進行互動"
+          >
+            課桌椅（<span className="italic">School Desk Set</span>）
+          </span>
+          。
+        </p>
+
+        <p className="pl-6 sm:pl-7">
+          我正要前往時……
+        </p>
+
+        <p className="pl-6 sm:pl-7 font-bold tracking-wider">
+          「啊啊啊啊啊——！！」
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「這是……<strong className="font-bold">盧米</strong>的聲音？發生什麼事了？」
+          </span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「得趕快去會合……」</span>
+        </div>
+      </div>
+
+      {/* Bottom Letter Footer / Divider */}
+      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+        <span>END OF LETTER</span>
+      </div>
+    </div>
+  </div>
+)}
+      
       {/* VIEW: 14_2H_34 Story Document View */}
 {currentView === 'doc_14_2h_34' && (
   <div
