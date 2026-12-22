@@ -4129,10 +4129,6 @@ useEffect(() => {
                 </span>
               </div>
       
-              {/* 旁白 2 */}
-              <p className="pl-4 sm:pl-6 opacity-90">
-                <strong className="font-bold italic">艾許</strong>冷笑了一聲。
-              </p>
       
               {/* 對話 6 */}
               <div className="pt-1 flex items-start gap-1">
@@ -8969,11 +8965,6 @@ useEffect(() => {
                   <br />
                   只是珍視，以及感謝罷了。
                 </p>
-  
-                <p className="pl-6 sm:pl-7">
-                  ――<strong className="font-bold italic">在</strong>這段故事裡，<strong className="font-bold italic">歌</strong>聲落下的地方，<strong className="font-bold italic">詞</strong>句其實早有伏筆，<strong className="font-bold italic">所</strong>以別忘了回頭看看<strong className="font-bold italic">在</strong>哪裡。
-                </p>
-              </div>
   
               <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
                 <span>END OF LETTER</span>
