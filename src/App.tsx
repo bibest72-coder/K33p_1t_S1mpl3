@@ -8965,6 +8965,7 @@ useEffect(() => {
                   <br />
                   只是珍視，以及感謝罷了。
                 </p>
+              </div>
   
               <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
                 <span>END OF LETTER</span>
