@@ -7038,7 +7038,7 @@ useEffect(() => {
 )}
 
       {/* VIEW: 12_CA_1345 Story Document View */}
-{currentView === 'doc_12_CA_1345' && (
+{currentView === 'doc_12_ca_1345' && (
   <div
     className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
     onClick={(e) => e.stopPropagation()}
@@ -7278,6 +7278,187 @@ useEffect(() => {
 
         <p className="pl-6 sm:pl-7">
           吃完飯後，大家一起前往了 <strong className="font-bold">301</strong>。
+        </p>
+      </div>
+
+      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+        <span>END OF LETTER</span>
+      </div>
+    </div>
+  </div>
+)}
+
+      {/* VIEW: 13_301_1345 Story Document View */}
+{currentView === 'doc_13_301_1345' && (
+  <div
+    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+    onClick={(e) => e.stopPropagation()}
+  >
+    <div className="w-full flex justify-start mb-4">
+      <button
+        type="button"
+        onClick={handleBack}
+        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+          isDark
+            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+            : 'border-black hover:bg-black hover:text-white bg-white text-black'
+        }`}
+        title="返回 (Esc)"
+      >
+        [ ◄ 返回 ]
+      </button>
+    </div>
+
+    <div
+      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+        isDark ? 'border-white bg-black' : 'border-black bg-white'
+      }`}
+    >
+      <div className="flex items-center justify-between border-b pb-4 mb-6">
+        <span className="text-xl sm:text-2xl font-bold tracking-wider">
+          13_301_1345
+        </span>
+      </div>
+
+      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+        <p className="pl-6 sm:pl-7">
+          <strong className="font-bold">伊芙</strong>一臉不情願地跟在<strong className="font-bold">伊里斯</strong>和<strong className="font-bold">盧米</strong>身後，<strong className="font-bold">盧米</strong>手裡端著一碗還冒著熱氣的早餐。一行人來到了<strong className="font-bold">艾許</strong>的房門前。
+        </p>
+
+        <p className="pl-6 sm:pl-7 tracking-widest">
+          叩、叩、叩。
+        </p>
+
+        <p className="pl-6 sm:pl-7">
+          門內沒有任何回應。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name5}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「<strong className="font-bold">艾許</strong>……？你在裡面嗎？」
+          </span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          走廊上安靜得有些不合理，只聽得見窗外淅瀝瀝的雨聲。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name3}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「該不會還在睡死吧？要不直接破門算了？」</span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name5}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「嗯……我有備用鑰匙。」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          <strong className="font-bold">伊里斯</strong>掏出鑰匙轉開了門鎖。門推開的瞬間，眾人卻愣住了——房間裡整整齊齊，根本沒有人影。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name4}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「或許……他一大早就出去散心了……？」</span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name5}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「大家分頭找一下吧……」</span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name3}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「什麼？還要找？拜託，這棟破旅館總共也才三層樓，他一個大活人還能出什麼事不成？」
+          </span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name4}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「<strong className="font-bold">伊芙</strong>……」
+          </span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name3}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">
+            「我實話實說而已啊！還有，<strong className="font-bold">瑪拉</strong>，你從剛才開始怎麼一直不講話？」
+          </span>
+        </div>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name1}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「……因為沒什麼好講的。」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          眾人分頭行動：<strong className="font-bold">瑪拉</strong>留在三樓繼續找，不過她的腳步，似乎走向了通往 <strong className="font-bold"><em>頂樓（Top）</em></strong> 的樓梯。<strong className="font-bold">伊芙</strong>和<strong className="font-bold">盧米</strong>去 <strong className="font-bold"><em>二樓走廊（2F Hall）</em></strong>，<strong className="font-bold">伊里斯</strong>則到 <strong className="font-bold"><em>一樓大廳（Lobby）</em></strong>。
         </p>
       </div>
 
