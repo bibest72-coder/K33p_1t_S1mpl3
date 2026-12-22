@@ -6861,7 +6861,7 @@ useEffect(() => {
 )}
 
       {/* VIEW: 11_CA_45 Story Document View */}
-{currentView === 'doc_11_CA_45' && (
+{currentView === 'doc_11_ca_45' && (
   <div
     className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
     onClick={(e) => e.stopPropagation()}
