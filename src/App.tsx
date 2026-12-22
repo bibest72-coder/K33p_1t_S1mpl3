@@ -6792,6 +6792,73 @@ useEffect(() => {
     </div>
   </div>
 )}
+
+      {/* VIEW: 11_204_3 Story Document View */}
+{currentView === 'doc_11_204_3' && (
+  <div
+    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+    onClick={(e) => e.stopPropagation()}
+  >
+    <div className="w-full flex justify-start mb-4">
+      <button
+        type="button"
+        onClick={handleBack}
+        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+          isDark
+            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+            : 'border-black hover:bg-black hover:text-white bg-white text-black'
+        }`}
+        title="返回 (Esc)"
+      >
+        [ ◄ 返回 ]
+      </button>
+    </div>
+
+    <div
+      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+        isDark ? 'border-white bg-black' : 'border-black bg-white'
+      }`}
+    >
+      <div className="flex items-center justify-between border-b pb-4 mb-6">
+        <span className="text-xl sm:text-2xl font-bold tracking-wider">
+          11_204_3
+        </span>
+      </div>
+
+      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+        <p className="pl-6 sm:pl-7">
+          窗外的雨聲還在淅瀝作響，房間裡光線有些昏暗。
+          <br />
+          <strong className="font-bold">伊芙</strong>迷迷糊糊地睜開眼睛，眨了眨眼，好一會兒才從睡意裡慢慢清醒過來。
+          <br />
+          她打了個小小的呵欠，拉開被子坐起身，伸手理了理有些凌亂的頭髮。
+        </p>
+
+        <div className="flex items-start">
+          <span
+            className={`shrink-0 whitespace-nowrap font-bold ${
+              isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+            }`}
+          >
+            {name3}
+          </span>
+          <span className="shrink-0">：</span>
+          <span className="min-w-0 flex-1">「嗯……差不多該起床吃早餐了吧。」</span>
+        </div>
+
+        <p className="pl-6 sm:pl-7">
+          肚子適時地傳來一點微弱的咕嚕聲。
+          <br />
+          <strong className="font-bold">伊芙</strong>下了床，穿好鞋子、隨手整了整衣服，推開房門，打算去 <strong className="font-bold"><em>食堂（Cafeteria）</em></strong> 吃早餐。
+        </p>
+      </div>
+
+      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+        <span>END OF LETTER</span>
+      </div>
+    </div>
+  </div>
+)}
       
       {/* VIEW 5: Interactive Object Letter View (Ridge Lodge / 山脊旅店) */}
       {currentView === 'letter_ridge_lodge' && (
