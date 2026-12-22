@@ -5649,7 +5649,7 @@ useEffect(() => {
               <p>
                 突然間，病房的模樣變成了一個屋頂
               </p>
-              <div className="flex items-start">
+              <div className="flex items-baseline">
                 <span
                   className={`shrink-0 whitespace-nowrap font-bold italic ${
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
@@ -5661,7 +5661,7 @@ useEffect(() => {
                 <span className="min-w-0 flex-1">「這是…？」</span>
               </div>
               <p>
-                雨下在身上，瑪拉正要環顧四周結果腳一滑…往後…
+                雨下在身上，瑪拉正要環顧四周，結果腳一滑…往後…
               </p>
 
               <p className="pt-2 opacity-90">
