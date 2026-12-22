@@ -6271,8 +6271,8 @@ useEffect(() => {
                   }`}
                   title="可調查物件：點擊或輸入 inspect_po"
                 >
-                  舊海報（Poster）與雜物
-                </strong>。
+                  舊海報（Poster）
+                </strong> 與雜物。
               </p>
       
               <div className="flex items-start">
