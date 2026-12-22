@@ -7561,8 +7561,8 @@ useEffect(() => {
           <strong className="font-bold">儲藏室</strong>裡面好像有一些……
           <span
             onClick={() => {
-              setPreviousView('letter_school_desk_set');
-              setCurrentView('inspect_sc');
+              setPreviousView('doc_14_TO_1');
+              setCurrentView('letter_school_desk_set');
             }}
             className={`inline-block font-bold cursor-pointer transition-colors underline decoration-dotted underline-offset-4 ${
               isDark
