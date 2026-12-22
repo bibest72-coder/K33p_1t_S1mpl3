@@ -9252,15 +9252,19 @@ useEffect(() => {
         </div>
       </div>
 
+      {/* 緊接在虛線框框下方、外框內側：黑底黑字 / 白底白字 */}
+        <div className="pt-2 flex items-center justify-between text-xs font-mono">
+          <span
+            aria-hidden="true"
+            className={`select-none ${isDark ? 'text-black' : 'text-white'}`}
+          >
+            14_TO_1
+          </span>
+      </div>
+
       {/* Bottom Letter Footer / Divider */}
       <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
         <span>END OF LETTER</span>
-        <span
-    aria-hidden="true"
-    className={`select-none ${isDark ? 'text-black' : 'text-white'}`}
-  >
-    09_TO_2
-  </span>
       </div>
     </div>
   </div>
