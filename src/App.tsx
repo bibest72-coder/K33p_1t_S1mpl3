@@ -6903,7 +6903,7 @@ useEffect(() => {
               isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
             }`}
           >
-            Iris
+            {name5}
           </span>
           <span className="shrink-0">：</span>
           <span className="min-w-0 flex-1">「謝謝你……」</span>
