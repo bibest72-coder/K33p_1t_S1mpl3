@@ -9258,7 +9258,7 @@ useEffect(() => {
             aria-hidden="true"
             className={isDark ? 'text-black' : 'text-white'}
           >
-            14_TO_1
+            09_TO_2
           </span>
       </div>
 
