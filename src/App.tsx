@@ -7430,6 +7430,57 @@ useEffect(() => {
     </div>
   </div>
 )}
+
+      {/* VIEW: inspect_de View */}
+{currentView === 'letter_desk' && (
+  <div
+    className="readme-page w-full max-w-2xl flex flex-col items-center pt-[10vh] pb-16 px-4 animate-fadeIn"
+    onClick={(e) => e.stopPropagation()}
+  >
+    <div className="w-full flex justify-start mb-4">
+      <button
+        type="button"
+        onClick={handleBack}
+        className={`px-3 py-1 text-xs sm:text-sm border-2 cursor-pointer font-bold tracking-wider uppercase transition-transform active:translate-y-0.5 ${
+          isDark
+            ? 'border-white hover:bg-white hover:text-black bg-black text-white'
+            : 'border-black hover:bg-black hover:text-white bg-white text-black'
+        }`}
+        title="返回 (Esc)"
+      >
+        [ ◄ 返回 ]
+      </button>
+    </div>
+
+    <div
+      className={`w-full border-2 p-6 sm:p-10 relative theme-transition ${
+        isDark ? 'border-white bg-black' : 'border-black bg-white'
+      }`}
+    >
+      <div className="flex items-center justify-between border-b pb-4 mb-6">
+        <span className="text-xl sm:text-2xl font-bold tracking-wider">
+          廢棄課桌椅（<em className="font-bold italic">Desk</em>）
+        </span>
+      </div>
+
+      <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
+        <p className="pl-6 sm:pl-7">
+          我試著翻找了幾張破舊的<strong className="font-bold">課桌椅</strong>，抽屜裡塞滿揉皺的<strong className="font-bold">考卷</strong>和發霉的衛生紙，揚起的灰塵嗆得人忍不住咳嗽。
+        </p>
+
+        <p className="pl-6 sm:pl-7">
+          視線掃過最上層那張桌子的桌角時，我的動作頓了一下。
+          <br />
+          木頭邊緣有一小塊已經發黑的暗紅色印記，旁邊的地上，還散落著幾張被踩得全是鞋印的<strong className="font-bold">筆記本內頁</strong>。
+        </p>
+      </div>
+
+      <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
+        <span>END OF LETTER</span>
+      </div>
+    </div>
+  </div>
+)}
       
       {/* VIEW: 尸米那誰喔 (Shiminaseo) Letter View */}
       {currentView === 'letter_shiminaseo' && (
