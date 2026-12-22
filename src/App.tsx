@@ -8165,11 +8165,9 @@ useEffect(() => {
 
             <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
               <p className="pl-6 sm:pl-7">
-                在<strong className="font-bold"><em>大廳</em></strong>裡，
-                <strong className="font-bold">伊里斯</strong>
-                已經穿好雨衣、提著工具站在
-                <strong className="font-bold"><em>大門</em></strong>
-                前。她握住門把，轉了一下，又轉了一下。
+                在大廳裡，
+                <strong className="font-bold italic">伊里斯</strong>
+                已經穿好雨衣、提著工具站在大門前。她握住門把，轉了一下，又轉了一下。
               </p>
 
               <div className="flex items-start">
@@ -8218,7 +8216,7 @@ useEffect(() => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
-                  （<strong className="font-bold">伊里斯</strong>……該不會是故意的……？）「難不成我們要被困在這裡一輩子？」
+                  （<strong className="font-bold italic">伊里斯</strong>……該不會是故意的……？）「難不成我們要被困在這裡一輩子？」
                 </span>
               </div>
 
@@ -8239,9 +8237,8 @@ useEffect(() => {
               </div>
 
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold">盧米</strong>對著
-                <strong className="font-bold"><em>窗外</em></strong>的
-                <strong className="font-bold">艾許</strong>，像是祈禱了一下。
+                <strong className="font-bold italic">盧米</strong>對著窗外的
+                <strong className="font-bold italic">艾許</strong>，像是祈禱了一下。
               </p>
 
               <div className="flex items-start">
@@ -8253,9 +8250,7 @@ useEffect(() => {
               </div>
 
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold">伊芙</strong>在
-                <strong className="font-bold"><em>沙發</em></strong>
-                上活動了一下筋骨緩解緊張。
+                <strong className="font-bold italic">伊芙</strong>在沙發上活動了一下筋骨緩解緊張。
               </p>
 
               <div className="flex items-start">
@@ -8267,12 +8262,11 @@ useEffect(() => {
               </div>
 
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold">伊里斯</strong>看著
-                <strong className="font-bold"><em>窗外</em></strong>的暴雨。
+                <strong className="font-bold italic">伊里斯</strong>看著窗外的暴雨。
               </p>
 
               <p className="pl-6 sm:pl-7">
-                我默默走到<strong className="font-bold"><em>大門</em></strong>，試著轉動門把。
+                我默默走到大門，試著轉動門把。
               </p>
 
               <div className="flex items-start">
@@ -8317,8 +8311,7 @@ useEffect(() => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
-                  「好……那我不準備了。不過我會在
-                  <strong className="font-bold"><em>食堂</em></strong>，有需要可以過來，晚餐時間見。」
+                  「好……那我不準備了。不過我會在食堂，有需要可以過來，晚餐時間見。」
                 </span>
               </div>
 
@@ -8331,8 +8324,7 @@ useEffect(() => {
               </div>
 
               <p className="pl-6 sm:pl-7">
-                我想起了在<strong className="font-bold"><em>頂樓</em></strong>
-                看到的日記背面的數字。
+                我想起了在頂樓看到的日記背面的數字。
               </p>
             </div>
 
