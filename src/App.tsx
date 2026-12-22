@@ -2258,7 +2258,8 @@ useEffect(() => {
                   />
                   {/* Retro blinking pixel block cursor */}
                   <div
-                    className={`absolute right-4 w-3 h-5 pixel-cursor pointer-events-none ${
+                    aria-hidden="true"
+                    className={`absolute left-4 w-3 h-5 pixel-cursor pointer-events-none ${
                       isDark ? 'bg-white' : 'bg-black'
                     }`}
                   />
