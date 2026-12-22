@@ -6159,7 +6159,7 @@ useEffect(() => {
                 蹦蹦跳跳地拋下棉被，直直前往食堂（Cafeteria）。
               </p>
               <p className="pl-6 sm:pl-7">
-                （<strong className="font-bold italic">彤彤醬</strong>：嘿嘿~ 我又來提示了www 在這一話所有人都在房間裡....除了<strong className="font-bold italic">Ash</strong>….）
+                （   <span className={isDark ? 'text-black' : 'text-white'}> <strong className="font-bold italic">彤彤醬</strong>：嘿嘿~ 我又來提示了www 在這一話所有人都在房間裡....除了<strong className="font-bold italic">Ash</strong>…. </span> ）
                 <br />
                 <span className={isDark ? 'text-black' : 'text-white'}>11_CA_45</span>
               </p>
