@@ -5651,16 +5651,14 @@ useEffect(() => {
               </p>
               <div className="flex items-start">
                 <span
-                  className={`shrink-0 whitespace-nowrap font-bold ${
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
                     isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
                   }`}
                 >
                   {name1}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="min-w-0 flex-1">
-                  「……這是？」
-                </span>
+                <span className="min-w-0 flex-1">「這是…？」</span>
               </div>
               <p>
                 雨下在身上，瑪拉正要環顧四周結果腳一滑…往後…
@@ -6314,6 +6312,21 @@ useEffect(() => {
                 透進來的微弱光線，<strong className="font-bold italic">瑪拉</strong>
                 迅速掃視了一圈這間位於走廊盡頭的小儲藏室。
               </p>
+              <p className="pl-6 sm:pl-7">
+                瑪拉大口喘著粗氣，明顯還未從剛才平復。
+              </p>
+            
+              <div className="flex items-start">
+                <span
+                  className={`shrink-0 whitespace-nowrap font-bold italic ${
+                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
+                  }`}
+                >
+                  {name1}
+                </span>
+                <span className="shrink-0">：</span>
+                <span className="min-w-0 flex-1">「還沒醒嗎…？」</span>
+              </div>
       
               <p className="pl-6 sm:pl-7">
                 空間比想像中還要狹窄，空氣裡瀰漫著陳年木頭、粉筆灰與過期清潔劑混雜的悶熱氣味。
