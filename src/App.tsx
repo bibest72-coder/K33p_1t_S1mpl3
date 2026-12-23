@@ -6462,7 +6462,7 @@ useEffect(() => {
             </div>
             <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">盧米</strong>睜開眼，深了個懶腰。
+                <strong className="font-bold">盧米</strong>睜開眼，深了個懶腰。
               </p>
               <div className="flex items-start">
                 <span
@@ -6490,15 +6490,15 @@ useEffect(() => {
                 </span>
                 <span className="shrink-0">：</span>
                 <span className="min-w-0 flex-1">
-                  「不知道其他人醒沒...先去食堂（Cafeteria）看看有沒有能吃的東西。」
+                  「不知道其他人醒沒...先去<strong className="font-bold">食堂（<span className="italic">Cafeteria</span>）</strong>看看有沒有能吃的東西。」
                 </span>
               </div>
               <p className="pl-6 sm:pl-7">
                 <strong className="font-bold italic">Lumi</strong>
-                蹦蹦跳跳地拋下棉被，直直前往食堂（Cafeteria）。
+                蹦蹦跳跳地拋下棉被，直直前往<strong className="font-bold">食堂（<span className="italic">Cafeteria</span>）</strong>。
               </p>
               <p className="pl-6 sm:pl-7">
-                （   <span className={isDark ? 'text-black' : 'text-white'}> <strong className="font-bold italic">彤彤醬</strong>：嘿嘿~ 我又來提示了www 在這一話所有人都在房間裡....除了<strong className="font-bold italic">Ash</strong>…. </span> ）
+                （   <span className={isDark ? 'text-black' : 'text-white'}> <strong className="font-bold">彤彤醬</strong>：嘿嘿~ 我又來提示了www 在這一話所有人都在房間裡....除了<strong className="font-bold italic">Ash</strong>…. </span> ）
                 <br />
                 <span className={isDark ? 'text-black' : 'text-white'}>11_CA_45</span>
               </p>
