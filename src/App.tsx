@@ -628,7 +628,7 @@ export default function App() {
     else if (currentView === 'doc_10_204_3') recordLetterUnlock('10_204_3');
     else if (currentView === 'doc_10_205_4') recordLetterUnlock('10_205_4');
     else if (currentView === 'doc_10_102_5') recordLetterUnlock('10_102_5');
-    else if (currentView === 'doc_11_103_1') recordLetterUnlock('');
+    else if (currentView === 'doc_11_103_1') recordLetterUnlock('11_103_1');
     else if (currentView === 'doc_11_204_3') recordLetterUnlock('11_204_3');
     else if (currentView === 'doc_11_ca_45') recordLetterUnlock('11_ca_45');
     else if (currentView === 'doc_12_ca_1345') recordLetterUnlock('12_ca_1345');
