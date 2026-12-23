@@ -1253,6 +1253,8 @@ const playDoorSequence = async () => {
       break;
 
     case 'doc_11_103_1': {
+      let groupAudio: HTMLAudioElement | null = null;
+      let laughAudio: HTMLAudioElement | null = null;
     
       void playEffect('open_door.m4a');
 
