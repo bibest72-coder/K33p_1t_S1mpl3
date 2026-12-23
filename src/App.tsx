@@ -1280,7 +1280,7 @@ const playDoorSequence = async () => {
         void fadeAudio(groupAudio, 0.7, 6000);
       });
       
-      later(70000, () => {
+      later(86000, () => {
         void playEffect('pong.m4a', 1);
       });
       
