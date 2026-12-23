@@ -1245,7 +1245,7 @@ const playDoorSequence = async () => {
 
     case 'doc_04_2h_125':
       void playEffect('bump.m4a')
-        .then(() => playEffect('2first.m4a', 0.45));
+        .then(() => playEffect('2first.m4a', 0.3));
       break;
 
     case 'doc_09_103_1':
