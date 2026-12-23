@@ -254,10 +254,10 @@ const LETTER_CATALOG: LetterCatalogItem[] = [
     view: 'doc_10_102_5',
   },
     {
-    id: '11_103_1',
-    cmd: '11_103_1',
-    title: '11_103_1',
-    view: 'doc_11_103_1',
+    id: '',
+    cmd: '',
+    title: '',
+    view: 'doc_',
   },
      {
     id: '11_204_3',
@@ -628,7 +628,7 @@ export default function App() {
     else if (currentView === 'doc_10_204_3') recordLetterUnlock('10_204_3');
     else if (currentView === 'doc_10_205_4') recordLetterUnlock('10_205_4');
     else if (currentView === 'doc_10_102_5') recordLetterUnlock('10_102_5');
-    else if (currentView === 'doc_11_103_1') recordLetterUnlock('11_103_1');
+    else if (currentView === 'doc_') recordLetterUnlock('');
     else if (currentView === 'doc_11_204_3') recordLetterUnlock('11_204_3');
     else if (currentView === 'doc_11_ca_45') recordLetterUnlock('11_ca_45');
     else if (currentView === 'doc_12_ca_1345') recordLetterUnlock('12_ca_1345');
@@ -1245,14 +1245,14 @@ const playDoorSequence = async () => {
 
     case 'doc_04_2h_125':
       void playEffect('bump.m4a')
-        .then(() => playEffect('2first.m4a'));
+        .then(() => playEffect('2first.m4a', 0.45));
       break;
 
     case 'doc_09_103_1':
       later(6000, () => void playEffect('dizzy.m4a'));
       break;
 
-    case 'doc_11_103_1': {
+    case 'doc_': {
       let groupAudio: HTMLAudioElement | null = null;
       let laughAudio: HTMLAudioElement | null = null;
     
@@ -1262,7 +1262,7 @@ const playDoorSequence = async () => {
         void playEffect('bucket.m4a');
       });
       
-      later(84000, () => {
+      later(74000, () => {
         laughAudio = startEffectAudio('laugh.m4a', 0);
         void fadeAudio(laughAudio, 0.65, 2500);
       });
@@ -1275,13 +1275,13 @@ const playDoorSequence = async () => {
         void playEffect('gethit.m4a');
       });
       
-      later(83000, () => {
+      later(73000, () => {
         groupAudio = startEffectAudio('group.m4a', 0);
         void fadeAudio(groupAudio, 0.7, 2500);
       });
       
-      later(87000, () => {
-        void playEffect('pong.m4a');
+      later(70000, () => {
+        void playEffect('pong.m4a', 1);
       });
       
       later(88000, () => {
@@ -1344,7 +1344,7 @@ const playDoorSequence = async () => {
       bgmAudioRef.current?.pause();
     
       const dream = new Audio(audioPath('dreambgm.m4a'));
-      dream.volume = 0.1;
+      dream.volume = 0.3;
       dream.loop = false;
       dream.preload = 'auto';
       dreamAudioRef.current = dream;
@@ -4838,7 +4838,7 @@ useEffect(() => {
                     isDark ? 'text-black' : 'text-white'
                   }`}
                 >
-                  <strong className="font-bold italic">之後 Mara 會一直在這間房間裡作夢 ( ⓛ ω ⓛ *) </strong>
+                  <strong className="font-bold italic">之後 Mara 會一直在這間房間裡作夢到11哦 ( ⓛ ω ⓛ *) </strong>
                 </span>
               </p>
             </div>
