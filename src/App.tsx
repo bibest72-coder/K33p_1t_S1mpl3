@@ -1201,6 +1201,13 @@ const playDoorSequence = async () => {
         }, 1200);
       }
     };
+    useEffect(() => {
+      startTypingSequence();
+    
+      return () => {
+        if (timeoutRef.current) clearTimeout(timeoutRef.current);
+      };
+    }, []);
 
     // 稍候 350ms 後開始流暢打字
     timeoutRef.current = setTimeout(typeNextChar, 350);
