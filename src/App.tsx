@@ -805,6 +805,89 @@ const typewriterTimersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
 const activeStorySoundsRef = useRef<Set<HTMLAudioElement>>(new Set());
 const doorSequenceIdRef = useRef(0);
 const cancelKnocksRef = useRef<(() => void) | null>(null);
+const sceneTimersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
+const playedStoryViewsRef = useRef<Set<string>>(new Set());
+const dreamAudioRef = useRef<HTMLAudioElement | null>(null);
+const musicSoundRef = useRef<HTMLAudioElement | null>(null);
+
+const audioPath = (file: string) =>
+  `${import.meta.env.BASE_URL}assets/audio/${file}`;
+
+const playEffect = (file: string, volume = 0.8): Promise<void> =>
+  new Promise((resolve) => {
+    const sound = new Audio(audioPath(file));
+    sound.volume = volume;
+    activeStorySoundsRef.current.add(sound);
+
+    const finish = () => {
+      activeStorySoundsRef.current.delete(sound);
+      resolve();
+    };
+
+    sound.addEventListener('ended', finish, { once: true });
+    sound.addEventListener('error', () => {
+      console.error(`[音效] 載入失敗：${file}`);
+      finish();
+    }, { once: true });
+
+    void sound.play().catch((error) => {
+      console.error(`[音效] 播放失敗：${file}`, error);
+      finish();
+    });
+  });
+
+const fadeAudio = (
+  audio: HTMLAudioElement | null,
+  targetVolume: number,
+  durationMs: number
+): Promise<void> =>
+  new Promise((resolve) => {
+    if (!audio) {
+      resolve();
+      return;
+    }
+
+    const startVolume = audio.volume;
+    const steps = 20;
+    let step = 0;
+    const timer = setInterval(() => {
+      step += 1;
+      audio.volume =
+        startVolume + (targetVolume - startVolume) * (step / steps);
+
+      if (step >= steps) {
+        clearInterval(timer);
+        if (targetVolume === 0) {
+          audio.pause();
+          audio.currentTime = 0;
+          audio.volume = startVolume;
+        }
+        resolve();
+      }
+    }, durationMs / steps);
+  });
+  const startEffectAudio = (file: string, initialVolume = 0): HTMLAudioElement => {
+  const sound = new Audio(audioPath(file));
+  sound.volume = initialVolume;
+  activeStorySoundsRef.current.add(sound);
+
+  const cleanup = () => {
+    activeStorySoundsRef.current.delete(sound);
+  };
+
+  sound.addEventListener('ended', cleanup, { once: true });
+  sound.addEventListener('error', () => {
+    console.error(`[音效] 載入失敗：${file}`);
+    cleanup();
+  }, { once: true });
+
+  void sound.play().catch((error) => {
+    console.error(`[音效] 播放失敗：${file}`, error);
+    cleanup();
+  });
+
+  return sound;
+};
 // 以瀏覽器合成短促的按鍵聲，不需要額外音效檔
 const playTypewriterKey = () => {
   try {
@@ -1113,26 +1196,142 @@ const playDoorSequence = async () => {
 
   // 組件掛載後啟動打字排程
   useEffect(() => {
-    startTypingSequence();
-    return () => {
-      if (timeoutRef.current) clearTimeout(timeoutRef.current);
-    };
-  }, []);
+  sceneTimersRef.current.forEach(clearTimeout);
+  sceneTimersRef.current = [];
+  stopStoryAudio();
 
+  const later = (ms: number, callback: () => void) => {
+    const timer = setTimeout(callback, ms);
+    sceneTimersRef.current.push(timer);
+  };
 
-  // 只有進入 01_GR_1 時播放雨聲與三下敲門；離開時停止並清除待播放的敲門
-  useEffect(() => {
-  if (currentView !== 'doc_01_gr_1') {
-    stopStoryAudio();
-    return;
+  switch (currentView) {
+    case 'doc_01_gr_1':
+      startRain();
+      void playDoorSequence();
+      break;
+
+    case 'doc_02_lo_15':
+      startRain();
+      void playEffect('open_door.m4a');
+      later(8000, () => {
+        void playEffect('close_door.m4a');
+        void fadeAudio(rainAudioRef.current, 0, 4000);
+      });
+      break;
+
+    case 'letter_notebook': // inspect_no
+      void playEffect('turnpage.m4a');
+      break;
+
+    case 'doc_04_2h_125':
+      void playEffect('bump.m4a')
+        .then(() => playEffect('2first.m4a'));
+      break;
+
+    case 'doc_09_103_1':
+      later(16000, () => void playEffect('dizzy.m4a'));
+      break;
+
+    case 'doc_11_103_1': {
+      if (playedStoryViewsRef.current.has('doc_11_103_1')) break;
+      playedStoryViewsRef.current.add('doc_11_103_1');
+    
+      let groupAudio: HTMLAudioElement | null = null;
+      let laughAudio: HTMLAudioElement | null = null;
+    
+      void playEffect('open_door.m4a');
+      later(17000, () => void playEffect('bucket.m4a'));
+      later(50000, () => void playEffect('slap.m4a'));
+      later(57000, () => void playEffect('gethit.m4a'));
+    
+      // 83 秒：group 與 laugh 從 0 漸進淡入到目標音量（可依聽感微調）
+      later(83000, () => {
+        groupAudio = startEffectAudio('group.m4a', 0);
+        laughAudio = startEffectAudio('laugh.m4a', 0);
+        void fadeAudio(groupAudio, 0.7, 2500);
+        void fadeAudio(laughAudio, 0.65, 2500);
+      });
+    
+      later(87000, () => void playEffect('pong.m4a'));
+    
+      // 88 秒：播 dizzy.m4a，同時 group 與 laugh 漸弱結束，再接 getup + gasp
+      later(88000, () => {
+        void playEffect('dizzy.m4a');
+    
+        void Promise.all([
+          fadeAudio(groupAudio, 0, 2000),
+          fadeAudio(laughAudio, 0, 2000),
+        ]).then(() => {
+          groupAudio?.pause();
+          laughAudio?.pause();
+          if (groupAudio) activeStorySoundsRef.current.delete(groupAudio);
+          if (laughAudio) activeStorySoundsRef.current.delete(laughAudio);
+    
+          return Promise.all([
+            playEffect('getup.m4a'),
+            playEffect('gasp.m4a'),
+          ]);
+        }).then(async () => {
+          await fadeAudio(dreamAudioRef.current, 0, 4000);
+          if (!isBgmMutedRef.current) {
+            void bgmAudioRef.current?.play().catch((error) => {
+              console.warn('[音樂] 背景音樂無法播放', error);
+            });
+          }
+        });
+      });
+      break;
+    }
+
+    case 'doc_13_301_1345':
+      void playEffect('knockdoor.m4a');
+      break;
+
+    case '14_2H_34':
+      later(7000, () => void playEffect('scream.m4a', 0.8));
+      break;
   }
 
-  startRain();
-  void playDoorSequence();
-
   return () => {
+    sceneTimersRef.current.forEach(clearTimeout);
+    sceneTimersRef.current = [];
     stopStoryAudio();
   };
+}, [currentView]);
+  useEffect(() => {
+  if (currentView === 'doc_06_103_1') {
+    const bgm = bgmAudioRef.current;
+    if (bgm) {
+      bgm.pause();
+      bgm.currentTime = 0;
+    }
+
+    const dream = new Audio(audioPath('dreambgm.m4a'));
+    dream.volume = 0.1;
+    dreamAudioRef.current = dream;
+    void dream.play().catch((error) => {
+      console.warn('[音樂] dreambgm 播放失敗', error);
+    });
+  }
+
+  if (currentView === 'doc_07_103_1') {
+    const music = new Audio(audioPath('musicsound.m4a'));
+    music.loop = true;
+    music.volume = 0;
+    musicSoundRef.current = music;
+
+    void music.play()
+      .then(() => fadeAudio(music, 0.35, 4000))
+      .catch((error) => {
+        console.warn('[音樂] musicsound 播放失敗', error);
+      });
+  }
+
+  if (currentView === 'doc_09_103_1') {
+    void fadeAudio(musicSoundRef.current, 0, 4000);
+    musicSoundRef.current = null;
+  }
 }, [currentView]);
   // README 逐字打出；Enter / Space 可直接完成。指令框在自身文字打完後才繪製。
   useEffect(() => {
