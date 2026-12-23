@@ -1281,7 +1281,7 @@ const playDoorSequence = async () => {
       });
       
       later(86000, () => {
-        void playEffect('pong.m4a', 1);
+        void playEffect('pong.m4a', 3);
       });
       
       later(88000, () => {
