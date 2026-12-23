@@ -1288,7 +1288,7 @@ const playDoorSequence = async () => {
       void playEffect('knockdoor.m4a');
       break;
 
-    case '14_2H_34':
+    case 'doc_14_2H_34':
       later(7000, () => void playEffect('scream.m4a', 0.8));
       break;
   }
