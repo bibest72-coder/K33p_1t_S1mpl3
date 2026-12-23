@@ -806,7 +806,6 @@ const activeStorySoundsRef = useRef<Set<HTMLAudioElement>>(new Set());
 const doorSequenceIdRef = useRef(0);
 const cancelKnocksRef = useRef<(() => void) | null>(null);
 const sceneTimersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
-const playedStoryViewsRef = useRef<Set<string>>(new Set());
 const dreamAudioRef = useRef<HTMLAudioElement | null>(null);
 const musicSoundRef = useRef<HTMLAudioElement | null>(null);
 
@@ -1254,46 +1253,60 @@ const playDoorSequence = async () => {
       break;
 
     case 'doc_11_103_1': {
-      if (playedStoryViewsRef.current.has('doc_11_103_1')) break;
-      playedStoryViewsRef.current.add('doc_11_103_1');
-    
-      let groupAudio: HTMLAudioElement | null = null;
-      let laughAudio: HTMLAudioElement | null = null;
     
       void playEffect('open_door.m4a');
-      later(17000, () => void playEffect('bucket.m4a'));
-      later(50000, () => void playEffect('slap.m4a'));
-      later(57000, () => void playEffect('gethit.m4a'));
-    
-      // 83 秒：group 與 laugh 從 0 漸進淡入到目標音量（可依聽感微調）
-      later(83000, () => {
-        groupAudio = startEffectAudio('group.m4a', 0);
+
+      later(17000, () => {
+        void playEffect('bucket.m4a');
+      });
+      
+      later(20000, () => {
         laughAudio = startEffectAudio('laugh.m4a', 0);
-        void fadeAudio(groupAudio, 0.7, 2500);
         void fadeAudio(laughAudio, 0.65, 2500);
       });
-    
-      later(87000, () => void playEffect('pong.m4a'));
-    
-      // 88 秒：播 dizzy.m4a，同時 group 與 laugh 漸弱結束，再接 getup + gasp
+      
+      later(50000, () => {
+        void playEffect('slap.m4a');
+      });
+      
+      later(57000, () => {
+        void playEffect('gethit.m4a');
+      });
+      
+      later(83000, () => {
+        groupAudio = startEffectAudio('group.m4a', 0);
+        void fadeAudio(groupAudio, 0.7, 2500);
+      });
+      
+      later(87000, () => {
+        void playEffect('pong.m4a');
+      });
+      
       later(88000, () => {
         void playEffect('dizzy.m4a');
-    
+      
         void Promise.all([
           fadeAudio(groupAudio, 0, 2000),
           fadeAudio(laughAudio, 0, 2000),
         ]).then(() => {
           groupAudio?.pause();
           laughAudio?.pause();
-          if (groupAudio) activeStorySoundsRef.current.delete(groupAudio);
-          if (laughAudio) activeStorySoundsRef.current.delete(laughAudio);
-    
+      
+          if (groupAudio) {
+            activeStorySoundsRef.current.delete(groupAudio);
+          }
+          if (laughAudio) {
+            activeStorySoundsRef.current.delete(laughAudio);
+          }
+      
           return Promise.all([
             playEffect('getup.m4a'),
             playEffect('gasp.m4a'),
           ]);
         }).then(async () => {
           await fadeAudio(dreamAudioRef.current, 0, 4000);
+          dreamAudioRef.current = null;
+      
           if (!isBgmMutedRef.current) {
             void bgmAudioRef.current?.play().catch((error) => {
               console.warn('[音樂] 背景音樂無法播放', error);
@@ -1320,27 +1333,34 @@ const playDoorSequence = async () => {
   };
 }, [currentView]);
   useEffect(() => {
-  if (currentView === 'doc_06_103_1') {
-    const bgm = bgmAudioRef.current;
-    if (bgm) {
-      bgm.pause();
-      bgm.currentTime = 0;
+    if (currentView === 'doc_06_103_1') {
+      if (dreamAudioRef.current) {
+        dreamAudioRef.current.pause();
+        dreamAudioRef.current.currentTime = 0;
+      }
+    
+      bgmAudioRef.current?.pause();
+    
+      const dream = new Audio(audioPath('dreambgm.m.m4a'));
+      dream.volume = 0.1;
+      dream.loop = false;
+      dream.preload = 'auto';
+      dreamAudioRef.current = dream;
+    
+      void dream.play().catch((error) => {
+        console.warn('[音樂] dreambgm 播放失敗', error);
+      });
     }
 
-    const dream = new Audio(audioPath('dreambgm.m4a'));
-    dream.volume = 0.1;
-    dreamAudioRef.current = dream;
-    void dream.play().catch((error) => {
-      console.warn('[音樂] dreambgm 播放失敗', error);
-    });
-  }
-
   if (currentView === 'doc_07_103_1') {
+    musicSoundRef.current?.pause();
+  
     const music = new Audio(audioPath('musicsound.m4a'));
     music.loop = true;
     music.volume = 0;
+    music.preload = 'auto';
     musicSoundRef.current = music;
-
+  
     void music.play()
       .then(() => fadeAudio(music, 0.35, 4000))
       .catch((error) => {
@@ -1349,10 +1369,14 @@ const playDoorSequence = async () => {
   }
 
   if (currentView === 'doc_09_103_1') {
-    void fadeAudio(musicSoundRef.current, 0, 4000);
-    musicSoundRef.current = null;
+    const music = musicSoundRef.current;
+  
+    void fadeAudio(music, 0, 4000).then(() => {
+      if (musicSoundRef.current === music) {
+        musicSoundRef.current = null;
+      }
+    });
   }
-}, [currentView]);
   // README 逐字打出；Enter / Space 可直接完成。指令框在自身文字打完後才繪製。
   useEffect(() => {
     typewriterTimersRef.current.forEach(clearTimeout);
