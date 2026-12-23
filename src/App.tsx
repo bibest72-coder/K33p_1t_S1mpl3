@@ -1341,7 +1341,7 @@ const playDoorSequence = async () => {
     
       bgmAudioRef.current?.pause();
     
-      const dream = new Audio(audioPath('dreambgm.m.m4a'));
+      const dream = new Audio(audioPath('dreambgm.m4a'));
       dream.volume = 0.1;
       dream.loop = false;
       dream.preload = 'auto';
@@ -1377,6 +1377,7 @@ const playDoorSequence = async () => {
       }
     });
   }
+}, [currentView]);
   // README 逐字打出；Enter / Space 可直接完成。指令框在自身文字打完後才繪製。
   useEffect(() => {
     typewriterTimersRef.current.forEach(clearTimeout);
