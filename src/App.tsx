@@ -1275,9 +1275,9 @@ const playDoorSequence = async () => {
         void playEffect('gethit.m4a');
       });
       
-      later(73000, () => {
+      later(67000, () => {
         groupAudio = startEffectAudio('group.m4a', 0);
-        void fadeAudio(groupAudio, 0.7, 2500);
+        void fadeAudio(groupAudio, 0.7, 6000);
       });
       
       later(70000, () => {
