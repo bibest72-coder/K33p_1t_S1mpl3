@@ -1079,7 +1079,17 @@ const playDoorOpen = () => {
   );
 
   sound.volume = 0.3;
+  activeStorySoundsRef.current.add(sound);
+
+  const cleanup = () => {
+    activeStorySoundsRef.current.delete(sound);
+  };
+
+  sound.addEventListener('ended', cleanup, { once: true });
+  sound.addEventListener('error', cleanup, { once: true });
+
   void sound.play().catch((error) => {
+    cleanup();
     console.error('[音效] 木門開啟聲播放失敗：', error);
   });
 };
@@ -1122,6 +1132,8 @@ const playFootsteps = (): Promise<void> => {
 
     void sound.play().catch((error) => {
       if (fallbackTimer) clearTimeout(fallbackTimer);
+      finished = true;
+      activeStorySoundsRef.current.delete(sound);
       reject(error);
     });
   });
@@ -1288,7 +1300,7 @@ const playDoorSequence = async () => {
       void playEffect('knockdoor.m4a');
       break;
 
-    case 'doc_14_2H_34':
+    case 'doc_14_2h_34':
       later(7000, () => void playEffect('scream.m4a', 0.8));
       break;
   }
