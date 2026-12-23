@@ -1249,7 +1249,7 @@ const playDoorSequence = async () => {
       break;
 
     case 'doc_09_103_1':
-      later(16000, () => void playEffect('dizzy.m4a'));
+      later(6000, () => void playEffect('dizzy.m4a'));
       break;
 
     case 'doc_11_103_1': {
@@ -1262,7 +1262,7 @@ const playDoorSequence = async () => {
         void playEffect('bucket.m4a');
       });
       
-      later(20000, () => {
+      later(84000, () => {
         laughAudio = startEffectAudio('laugh.m4a', 0);
         void fadeAudio(laughAudio, 0.65, 2500);
       });
