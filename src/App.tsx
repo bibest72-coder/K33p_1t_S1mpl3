@@ -6567,26 +6567,26 @@ useEffect(() => {
                 10_102_5
               </span>
             </div>
-            <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-loose text-xs sm:text-sm space-y-5">
+                       <div className="min-h-[220px] sm:min-h-[280px] w-full font-mono text-left leading-relaxed text-xs sm:text-sm space-y-3.5">
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">Iris</strong> 睜開眼，看著窗外的大雨好像有什麼心事。
+                <strong><em>Iris</em></strong> 睜開眼，看著窗外的大雨好像有什麼心事。
               </p>
+
               <div className="flex items-start">
-                <span
-                  className={`shrink-0 whitespace-nowrap font-bold italic ${
-                    isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'
-                  }`}
-                >
+                <span className={`shrink-0 ${isDark ? 'text-[#7dd3fc]' : 'text-[#1d4ed8]'}`}>
                   {name5}
                 </span>
                 <span className="shrink-0">：</span>
-                <span className="min-w-0 flex-1">「一切都會好的...」</span>
+                <span className="min-w-0 flex-1">
+                  「一切都會好的...」
+                </span>
               </div>
+
               <p className="pl-6 sm:pl-7">
-                <strong className="font-bold italic">Iris</strong>
-                起身將被子摺好後，前往了食堂（Cafeteria）。
+                <strong><em>Iris</em></strong> 起身將被子摺好後，前往了<strong>食堂（<em>Cafeteria</em>）</strong>。
               </p>
             </div>
+
             <div className="readme-footer readme-footer-hidden pt-6 border-t mt-6 flex justify-between items-center text-xs opacity-50">
               <span>END OF LETTER</span>
             </div>
